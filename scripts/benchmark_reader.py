@@ -78,7 +78,7 @@ def write_benchmark(site, data):
     atomic(site / 'data.js', 'window.TCS_ATLAS=' + jsdump(data).replace('</', '<\\/') + ';\n')
     fields = ['id', 'number', 'title', 'area', 'summary', 'formal', 'definitions', 'answer_criterion',
               'lean_url', 'lean_declaration', 'prove2me_url', 'lean_proof_url', 'lean_proof_date', 'public_solution_likely', 'probability_solved', 'probability_solved_upper_bound',
-              'reviewed_on', 'public_date', 'solution_url', 'references', 'related_problem_ids']
+              'reviewed_on', 'public_date', 'solution_url', 'references', 'related_problem_ids', 'private_lean_check_date']
     rows = []
     for card in cards:
         a = card['solution_assessment']

@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const math = window.ATLAS_MATH, definitions = window.ATLAS_DEFINITIONS;
   const state = {matches: []};
-  const {labels: statusLabels, status, problemNumber} = window.ATLAS_SOLUTION;
+  const {statusLabel, status, problemNumber} = window.ATLAS_SOLUTION;
   let data, byId, labels, searchable, subsets, browsingOrder, fetching = false;
   const esc = text => String(text ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const normalize = text => math.plain(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -97,7 +97,7 @@
   function renderCard(card) {
     const id = esc(card.id), key = status(card);
     return '<article class="problem-card" id="' + id + '"><div class="card-meta"><span class="category">' +
-      esc(labels.get(card.area) || card.area) + '</span><span class="status ' + key + '">' + statusLabels[key] +
+      esc(labels.get(card.area) || card.area) + '</span><span class="status ' + key + '">' + statusLabel(card) +
       '</span></div><h2><button type="button" class="card-toggle" aria-label="Problem ' + card.number + ' · ' + esc(math.plain(card.title)) + '" aria-expanded="false" aria-controls="detail-' + id +
       '"><span><span class="problem-number">#' + card.number + '</span> ' + esc(card.title) + '</span><span class="toggle-icon" aria-hidden="true"></span></button></h2>' +
       '<div class="excerpt">' + math.paragraphs(summary(card)) + '</div><div class="card-detail" id="detail-' + id + '" hidden></div></article>';

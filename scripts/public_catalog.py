@@ -116,7 +116,7 @@ def public_card(raw):
         card['problem_origin'] = dict(keep(origin, 'year end_year precision note reviewed_on'), references=references(origin.get('references', [])))
     if 'solution_assessment' in raw:
         a = raw['solution_assessment']
-        assessment = keep(a, 'solved probability_solved reviewed_on reason area_at_review public_date date_basis date_source solution_url')
+        assessment = keep(a, 'solved probability_solved reviewed_on reason area_at_review public_date date_basis date_source solution_url private_lean_check_date')
         if a['solved'] is False and a['probability_solved'] == .05:
             assessment['probability_solved'] = None
             assessment['probability_solved_upper_bound'] = .05

@@ -75,7 +75,7 @@
     if(changed||preview.hidden){
       const c=node.card,a=areas.get(c.area),description=savedDescription(c);
       preview.dataset.id=c.id;
-      $('map-preview-meta').textContent=problemLabel(c)+' · '+(a?.label||c.area)+' · '+solution.labels[node.status];
+      $('map-preview-meta').textContent=problemLabel(c)+' · '+(a?.label||c.area)+' · '+solution.statusLabel(c);
       $('map-preview-title').textContent=c.title;
       $('map-preview-text').innerHTML=math.paragraphs(description.text);
       math.render($('map-preview-title'));

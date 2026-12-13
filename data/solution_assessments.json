@@ -11267,8 +11267,12 @@
       "solved": null,
       "probability_solved": null,
       "reviewed_on": "2026-12-12",
-      "reason": "Yes. We independently checked a proof of the full existence statement in Lean 4.30.0. For each terminal count and positive error, the proof gives a uniform vertex bound. Each input graph has a single replacement graph that preserves all terminal demands within the required factor. Anas Kournif submitted the proof and reports that GPT-6.3 generated it. A public proof link is pending.",
+      "reason": "The answer is yes. We checked the proof against the official TCS500 statement in Lean 4.30.0. For any fixed number of terminals and positive error tolerance, each input graph admits one replacement graph that preserves congestion for all terminal demands within the required factor. Its vertex bound is independent of the input graph and its capacities. Anas Kournif submitted the proof and reports that GPT-6.3 generated it. We will add the result to the timeline once we can link to a public copy of the proof.",
       "sources": [
+        {
+          "title": "TCS500 verification of the affirmative answer · December 12, 2026",
+          "url": "https://github.com/vaclavrozhon/atlas/blob/5e38772598282b7a0540952738a1307c909961ea/editorial/solution-review-2026-12-12.md"
+        },
         {
           "title": "TCS500 Lean statement for problem #72",
           "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
@@ -11287,7 +11291,11 @@
         }
       ],
       "area_at_review": "Algorithms & data structures",
-      "search_query": "Size-bounded approximate multicommodity-flow sparsifiers new result theorem conjecture 2026"
+      "search_query": "Size-bounded approximate multicommodity-flow sparsifiers new result theorem conjecture 2026",
+      "private_lean_check": {
+        "date": "2026-12-12",
+        "statement_sha256": "50df5d79a6d35e0ecd7711f047a3e78c005b875faf7cae3cf77cf335844e7d76"
+      }
     },
     "TCS-7381": {
       "solved": false,

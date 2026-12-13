@@ -61,11 +61,19 @@ def attach_solution_assessments(data):
             record = records[card['id']]
             card['solution_assessment'] = record
             proof = proofs.get(card['id'])
-            if proof and record['solved'] is True:
+            pending = record.get('private_lean_check')
+            if pending or (proof and record['solved'] is True):
                 statement = dict(card)
                 for key in ('formal', 'definitions', 'answer_criterion'):
                     statement[key] = public_wording(card[key])
-                if proof['statement_sha256'] != statement_hash(statement, glossary):
+                digest = statement_hash(statement, glossary)
+                if pending:
+                    if (record['solved'] is not None or pending['statement_sha256'] != digest
+                            or datetime.date.fromisoformat(pending['date']) > datetime.date.fromisoformat(record['reviewed_on'])):
+                        raise ValueError(f"{card['id']}: review the private Lean check before publication")
+                    card['solution_assessment'] = dict(record, private_lean_check_date=pending['date'])
+                    continue
+                if proof['statement_sha256'] != digest:
                     continue
                 if proof['date'] < record['public_date']:
                     raise ValueError(f"{card['id']}: Lean proof predates the earliest recorded public solution")
@@ -84,7 +92,7 @@ def write_solution_exports(site, cards, atomic, csvtext):
     atomic(site / 'solution-assessments.json', json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
     fields = ['id', 'title', 'area_at_review', 'solved', 'probability_solved', 'probability_solved_upper_bound', 'reviewed_on', 'public_date',
               'date_basis', 'date_source', 'solution_url', 'lean_proof_url', 'lean_proof_date', 'solver_group', 'solver_credit', 'attribution_source',
-              'attribution_basis', 'reason', 'sources']
+              'attribution_basis', 'reason', 'sources', 'private_lean_check_date']
     export = [dict(row, solved={True: 'true', False: 'false', None: 'uncertain'}[row['solved']],
                    lean_proof_url=row.get('lean_proof', {}).get('url', ''),
                    lean_proof_date=row.get('lean_proof', {}).get('date', ''),
