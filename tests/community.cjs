@@ -18,7 +18,7 @@ const http=require('node:http');
     const context=await browser.newContext(),errors=[];let fetched=0;
     await context.route('https://api.github.com/**',route=>{fetched++;return route.fulfill({json:[]});});
     await context.route('https://atlas-public-notes.vaclavrozhon.chatgpt.site/**',route=>{fetched++;return route.abort();});
-    await context.route('https://github.com/vaclavrozhon/atlas/issues/new?**',route=>route.fulfill({contentType:'text/html',body:'<title>Local submission fixture</title>'}));
+    await context.route('https://github.com/vaclavrozhon/TCS500/issues/new?**',route=>route.fulfill({contentType:'text/html',body:'<title>Local submission fixture</title>'}));
     await context.addInitScript(()=>{
       localStorage.setItem('tcs-atlas-notes',JSON.stringify({'TCS-6575':'PRIVATE TEXT — must not be shared'}));
       localStorage.setItem('tcs-atlas-public-notes-cache-v1',JSON.stringify([{id:'abcd',text:'CACHED PUBLIC FEEDBACK'}]));

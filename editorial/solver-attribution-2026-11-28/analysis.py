@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 
-SNAPSHOT = "https://raw.githubusercontent.com/vaclavrozhon/atlas/e323427b4e75f78a1bcf7dea9087693221585b0f/catalog.json"
+SNAPSHOT = "https://raw.githubusercontent.com/vaclavrozhon/TCS500/e323427b4e75f78a1bcf7dea9087693221585b0f/catalog.json"
 FOCUS = {"learning", "crypto"}
 PROPERTY_TESTING = "testing"
 FOUR_AREAS = FOCUS | {PROPERTY_TESTING, "optimization"}

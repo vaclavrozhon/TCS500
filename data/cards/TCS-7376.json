@@ -34,7 +34,7 @@
       "title": "Community proposal: Streaming Euclidean MST to constant factor in space polylogarithmic in the number of points",
       "authors": "Pavel Veselý (GitHub: PavelVesely)",
       "year": 2026,
-      "url": "https://github.com/vaclavrozhon/atlas/issues/2",
+      "url": "https://github.com/vaclavrozhon/TCS500/issues/2",
       "locator": "Issue #2, submitted 14 September 2026; insertion-only, one pass, cost estimation and poly(d log n) space."
     },
     {

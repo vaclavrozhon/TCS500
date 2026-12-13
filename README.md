@@ -1,9 +1,9 @@
 # TCS500 benchmark
 
 The TCS500 benchmark tracks progress on 500 selected open problems in theoretical
-computer science. The selection contains questions open on January 1, 2026. [Live progress](https://vaclavrozhon.github.io/atlas/progress.html)
+computer science. The selection contains questions open on January 1, 2026. [Live progress](https://vaclavrozhon.github.io/TCS500/progress.html)
 
-As of December 12, 2026, **101 of 500 problems (20.2%)** have a likely public solution. Of these, 38 have a documented Lean proof and 63 have other public solution evidence. Of the remaining problems, 394 are likely open and five have an uncertain public-solution assessment. [December 12 sparsifier review](editorial/solution-review-2026-12-12.md) · [December 8 solution review](editorial/solution-review-2026-12-08.md)
+As of December 13, 2026, **102 of 500 problems (20.4%)** have a likely public solution. Of these, 39 have a documented Lean proof and 63 have other public solution evidence. Of the remaining problems, 394 are likely open and four have an uncertain public-solution assessment. [December 13 sparsifier proof and verification](editorial/solution-review-2026-12-12.md) · [December 8 solution review](editorial/solution-review-2026-12-08.md)
 
 The December 8 selection adds exact reachability for one-dimensional rational piecewise-affine maps (TCS-5682). The archive preserves the negative answer to concurrent Kleene refinement (TCS-6359). The first public date of that deduction remains unverified, so the selection correction contributes no solution to the timeline. The benchmark has 25 green problems in each of ten large categories and 10 in each of twenty-five small categories. The source library has 32 yellow reserves, 622 red cards and 33 shared definitions. [December 8 selection and formulations](editorial/selection-2026-12-08.md) · [December 6 selection and evidence](editorial/selection-2026-12-06.md) · [December 3 edition](editorial/selection-2026-12-03.md) · [November 20 edition](editorial/final-500-2026-11-20/README.md)
 
@@ -85,7 +85,7 @@ builds `definitions.html`, and writes `selected-green.json` and the three `selec
 
 ## Deployment
 
-The reader is published at [TCS500 benchmark](https://vaclavrozhon.github.io/atlas/).
+The reader is published at [TCS500 benchmark](https://vaclavrozhon.github.io/TCS500/).
 `make deploy` copies `build/` into a temporary checkout and pushes an ordinary
 commit to `origin`'s `gh-pages` branch. The source checkout and index stay unchanged.
 In GitHub Settings → Pages, use branch `gh-pages`, directory `/`.

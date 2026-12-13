@@ -5,7 +5,7 @@ export default {
     const headers = {'Cache-Control': 'no-store'};
     if (request.method === 'GET' && (path === '/' || path === '/health')) {
       return Response.json(path === '/health' ? {ok: true} : {
-        website: 'https://vaclavrozhon.github.io/atlas/', read_only: true
+        website: 'https://vaclavrozhon.github.io/TCS500/', read_only: true
       }, {headers});
     }
     return Response.json({error: 'This service is retired.'}, {status: 410, headers});

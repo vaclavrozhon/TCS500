@@ -17,7 +17,7 @@
     try { localStorage.setItem(key, JSON.stringify(draft)); return true; } catch { return false; }
   }
   function issueURL(title, body) {
-    const url = new URL('https://github.com/vaclavrozhon/atlas/issues/new');
+    const url = new URL('https://github.com/vaclavrozhon/TCS500/issues/new');
     url.searchParams.set('title', '[Problem] ' + title.trim());
     if (body) url.searchParams.set('body', body);
     return url.href;

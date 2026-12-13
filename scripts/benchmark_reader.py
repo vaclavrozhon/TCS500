@@ -57,7 +57,7 @@ def benchmark(data, now):
             raise ValueError(f'Invalid former benchmark card: {identifier}')
         meta['former_card_sources'][identifier] = dict(
             title=record['title'], disposition=record['disposition'],
-            url=f'https://github.com/vaclavrozhon/atlas/blob/{revision}/data/cards/{identifier}.json')
+            url=f'https://github.com/vaclavrozhon/TCS500/blob/{revision}/data/cards/{identifier}.json')
         if record['disposition'] == 'archived':
             replacement = record['replacement']
             if replacement not in ids or not record['reason'].strip():

@@ -1,7 +1,7 @@
 /* New public comments are isolated from archived feedback and private drafts. */
 (() => {
   'use strict';
-  const repository='vaclavrozhon/atlas';
+  const repository='vaclavrozhon/TCS500';
   const github=`https://github.com/${repository}`;
   const notesAPI='https://atlas-public-notes.vaclavrozhon.chatgpt.site/api/comments';
   const data=window.TCS_ATLAS;

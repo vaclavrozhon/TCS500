@@ -13,7 +13,7 @@ def public_url(url):
     if host in {'chatgpt.com', 'chat.openai.com'} and parts.path.startswith(('/c/', '/share/', '/g/')):
         return False
     return not (host in {'github.com', 'api.github.com'} and
-                re.search(r'/vaclavrozhon/atlas/(?:issues|discussions|pull)(?:/|$)', parts.path, re.I))
+                re.search(r'/vaclavrozhon/(?:atlas|TCS500)/(?:issues|discussions|pull)(?:/|$)', parts.path, re.I))
 
 
 def references(items):

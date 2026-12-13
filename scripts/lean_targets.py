@@ -8,7 +8,7 @@ from pathlib import Path
 
 from paths import DATA
 
-PROJECT = 'https://github.com/vaclavrozhon/atlas'
+PROJECT = 'https://github.com/vaclavrozhon/TCS500'
 MANIFEST = DATA / 'lean_release.json'
 
 
@@ -105,7 +105,7 @@ def build_manifest(repo, ref):
     directory = 'Atlas500/PROVE2ME.md'
     if read_git(repo, 'ls-tree', '--name-only', revision, directory).strip():
         page_id = r'[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}'
-        links = re.findall(r'\(https://vaclavrozhon\.github\.io/atlas/#(TCS-\d+)\) \| '
+        links = re.findall(r'\(https://vaclavrozhon\.github\.io/(?:atlas|TCS500)/#(TCS-\d+)\) \| '
                            rf'\[(?:Theorem|Answer criterion)\]\((https://prove2\.me/theorems/{page_id})\)', source(directory))
         hosted = dict(links)
         if (len(links) != len(cards) or set(hosted) != {c['id'] for c in cards}

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -11211,7 +11211,7 @@
         },
         {
           "title": "Community proposal: Streaming Euclidean MST to constant factor in space polylogarithmic in the number of points",
-          "url": "https://github.com/vaclavrozhon/atlas/issues/2"
+          "url": "https://github.com/vaclavrozhon/TCS500/issues/2"
         }
       ],
       "area_at_review": "Distributed, parallel and sublinear algorithms",
@@ -11264,18 +11264,22 @@
       "search_query": "Polynomial-time exact optimization of random asymmetric TSP new result theorem conjecture 2026"
     },
     "TCS-7380": {
-      "solved": null,
-      "probability_solved": null,
-      "reviewed_on": "2026-12-12",
-      "reason": "The answer is yes. We checked the proof against the official TCS500 statement in Lean 4.30.0. For any fixed number of terminals and positive error tolerance, each input graph admits one replacement graph that preserves congestion for all terminal demands within the required factor. Its vertex bound is independent of the input graph and its capacities. Anas Kournif submitted the proof and reports that GPT-6.3 generated it. We will add the result to the timeline once we can link to a public copy of the proof.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-13",
+      "reason": "The answer is yes. For each number of terminals and each positive error tolerance, a single replacement graph preserves congestion for all terminal demands within the required factor. Its vertex bound depends only on the terminal count and the tolerance. Anas Kournif directed the research and credits GPT-6.3 with generating the formal proof.",
       "sources": [
         {
-          "title": "TCS500 verification of the affirmative answer · December 12, 2026",
-          "url": "https://github.com/vaclavrozhon/atlas/blob/5e38772598282b7a0540952738a1307c909961ea/editorial/solution-review-2026-12-12.md"
+          "title": "Anas Kournif · A Formal Lean 4 Proof of the Approximate Multicommodity Flow Sparsifier Conjecture",
+          "url": "https://doi.org/10.5281/zenodo.25161782"
+        },
+        {
+          "title": "TCS500 verification of the Lean proof and public archive",
+          "url": "https://github.com/vaclavrozhon/TCS500/blob/dc56e7bc4980ce4061fe5e8c6f68cd3c19f4c859/editorial/solution-review-2026-12-12.md"
         },
         {
           "title": "TCS500 Lean statement for problem #72",
-          "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
+          "url": "https://github.com/vaclavrozhon/TCS500/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
         },
         {
           "title": "Lower Bounds on Flow Sparsifiers with Steiner Nodes",
@@ -11292,9 +11296,15 @@
       ],
       "area_at_review": "Algorithms & data structures",
       "search_query": "Size-bounded approximate multicommodity-flow sparsifiers new result theorem conjecture 2026",
-      "private_lean_check": {
-        "date": "2026-12-12",
-        "statement_sha256": "50df5d79a6d35e0ecd7711f047a3e78c005b875faf7cae3cf77cf335844e7d76"
+      "public_date": "2026-12-13",
+      "solution_url": "https://doi.org/10.5281/zenodo.25161782",
+      "date_source": "https://zenodo.org/api/records/25161782",
+      "date_basis": "Zenodo lists December 12 as the date of the work. The public record was created on December 13 at 18:13 UTC. Kournif confirmed that he made the archive public on December 13.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Anas Kournif (research direction) and GPT-6.3 (formal proof)",
+        "basis": "The Zenodo record credits Kournif with directing the research and GPT-6.3 with generating the formal proof.",
+        "source_url": "https://doi.org/10.5281/zenodo.25161782"
       }
     },
     "TCS-7381": {

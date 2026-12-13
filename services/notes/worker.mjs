@@ -164,7 +164,7 @@ export default {
         await env.DB.prepare('SELECT seq FROM notes LIMIT 1').first();
         return reply({ok: true});
       }
-      if (url.pathname === '/' && request.method === 'GET') return reply({service: 'TCS500 benchmark public notes', website: 'https://vaclavrozhon.github.io/atlas/'});
+      if (url.pathname === '/' && request.method === 'GET') return reply({service: 'TCS500 benchmark public notes', website: 'https://vaclavrozhon.github.io/TCS500/'});
       if (url.pathname === '/api/selection/auth' && request.method === 'POST') {
         // Compatibility with older readers; selection editing is now public.
         return reply({can_edit: true, version: selectionManifest.version});

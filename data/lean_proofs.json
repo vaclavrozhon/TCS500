@@ -244,6 +244,13 @@
     "date_source": "https://github.com/openai/math/commit/adc7f1241b42e322a6451854ab7e4b4c146bf78a",
     "note": "One deterministic polynomial-bit-time algorithm produces a common superstring within a factor of two of the optimum for every finite input list."
   },
+  "TCS-7380": {
+    "statement_sha256": "50df5d79a6d35e0ecd7711f047a3e78c005b875faf7cae3cf77cf335844e7d76",
+    "url": "https://zenodo.org/records/25161782/files/TCS7380-reproduction.zip?download=1",
+    "date": "2026-12-13",
+    "date_source": "https://zenodo.org/api/records/25161782",
+    "note": "In TCS7380.lean, TCS500.Atlas.TCS7380 proves the published statement and AtlasA.Paths.card gives the congestion inequalities for all terminal demands. We checked both in Lean 4.30.0. The public ZIP matches the archive we verified byte for byte."
+  },
   "TCS-7518": {
     "statement_sha256": "288aee58258f1957f406700455b244d82414f874e6728c3b40e1f45286894cd7",
     "url": "https://github.com/boonsuan/nivat/blob/da92ad4536f9f63e4f0d304f8e3955ba02278ad6/Nivat/Main.lean",

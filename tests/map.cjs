@@ -13,14 +13,14 @@ const {pathToFileURL}=require('node:url');
     const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.woff2':'font/woff2'};
     server=http.createServer((req,res)=>{
       const pathname=new URL(req.url,'http://localhost').pathname;
-      const filename=path.resolve(site,decodeURIComponent(pathname.slice('/atlas/'.length))||'index.html');
-      if(!pathname.startsWith('/atlas/')||!filename.startsWith(site+path.sep)||!fs.existsSync(filename)||!fs.statSync(filename).isFile()){
+      const filename=path.resolve(site,decodeURIComponent(pathname.slice('/TCS500/'.length))||'index.html');
+      if(!pathname.startsWith('/TCS500/')||!filename.startsWith(site+path.sep)||!fs.existsSync(filename)||!fs.statSync(filename).isFile()){
         res.writeHead(404);res.end();return;
       }
       res.writeHead(200,{'content-type':mime[path.extname(filename)]||'text/plain'});fs.createReadStream(filename).pipe(res);
     });
     await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-    const base=`http://127.0.0.1:${server.address().port}/atlas/`;
+    const base=`http://127.0.0.1:${server.address().port}/TCS500/`;
     browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH,headless:true,args:['--no-sandbox']});
     const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
     page.on('pageerror',e=>errors.push(e.message));
