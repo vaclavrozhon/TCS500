@@ -1,6 +1,6 @@
 # TCS-7519 · Erdős’s distinct subset sums conjecture
 
-**The answer is no.** For every positive real number $c$, there is a strictly increasing sequence of positive integers with distinct subset sums whose largest entry is strictly smaller than $c\,2^n$. Here $n$ is the length of that sequence. This package checks the full counterexample theorem against the sequence used by TCS500. [Benchmark card](https://vaclavrozhon.github.io/atlas/index.html#TCS-7519) · [Pinned benchmark data](https://github.com/vaclavrozhon/atlas/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
+**The answer is no.** For every positive real number $c$, there is a strictly increasing sequence of positive integers with distinct subset sums whose largest entry is strictly smaller than $c\,2^n$. Here $n$ is the length of that sequence. This package checks the full counterexample theorem against the sequence used by TCS500. [Benchmark card](https://vaclavrozhon.github.io/TCS500/index.html#TCS-7519) · [Pinned benchmark data](https://github.com/vaclavrozhon/TCS500/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
 
 ## What Lean checks
 

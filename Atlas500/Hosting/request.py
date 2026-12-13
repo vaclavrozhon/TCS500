@@ -76,7 +76,7 @@ def render(card_id, env, host_module, *, answer=None, approval=None, review_only
                     moves.append(f"{int(write)}, {'R' if right else 'L'}, {dest}")
                 description += f"\n| {label} | {moves[0]} | {moves[1]} |"
         description += "\n\nProve the positive statement for these specific choices.\n\n" + card["answer_criterion"]
-    url = "https://vaclavrozhon.github.io/atlas/index.html#" + card_id
+    url = "https://vaclavrozhon.github.io/TCS500/index.html#" + card_id
     title = card["title"] + " (" + card_id + ")"
     if len(title) > 200:
         title = card["title"]
@@ -86,7 +86,7 @@ def render(card_id, env, host_module, *, answer=None, approval=None, review_only
     if isinstance(definitions, list):
         definitions = "\n\n".join(definitions)
     natural = card["formal"].strip() + "\n\n" + definitions.strip() + description
-    natural = natural.replace("](definitions.html#", "](https://vaclavrozhon.github.io/atlas/definitions.html#")
+    natural = natural.replace("](definitions.html#", "](https://vaclavrozhon.github.io/TCS500/definitions.html#")
     if review["verdict"] == "qualified":
         natural += "\n\nScope of this Lean formulation. " + review["check"]
     problem = {

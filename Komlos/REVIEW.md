@@ -1,10 +1,10 @@
 # TCS-7314 · Komlós conjecture
 
-**Yes, with $C=36$.** The local theorem `TCS500.Komlos.viaDahia` proves the benchmark's positive answer for every admissible real matrix. It uses Gabriel Dahia's formalization of the elementary proof by Sankeerth Rao Karingula and Shachar Lovett, already accepted on Prove2Me. [Benchmark card](https://vaclavrozhon.github.io/atlas/index.html#TCS-7314) · [Paper](https://arxiv.org/abs/2609.20979) · [Accepted proof](https://prove2.me/submissions/92f578cd-393a-4970-8acd-a02be60067dc)
+**Yes, with $C=36$.** The local theorem `TCS500.Komlos.viaDahia` proves the benchmark's positive answer for every admissible real matrix. It uses Gabriel Dahia's formalization of the elementary proof by Sankeerth Rao Karingula and Shachar Lovett, already accepted on Prove2Me. [Benchmark card](https://vaclavrozhon.github.io/TCS500/index.html#TCS-7314) · [Paper](https://arxiv.org/abs/2609.20979) · [Accepted proof](https://prove2.me/submissions/92f578cd-393a-4970-8acd-a02be60067dc)
 
 ## What the matrix statement says
 
-[KomlosCard.lean](KomlosCard.lean) declares `TCS500.Komlos.P`. First choose one positive real constant $C$. For every pair of positive dimensions $m,n$, take any real $m\times n$ matrix $A$ whose columns each satisfy $\sum_i A_{ij}^2\le 1$. There must be one vector $x$ with every coordinate equal to $1$ or $-1$ such that every row satisfies $|\sum_j A_{ij}x_j|\le C$. Bounding each row is equivalent to the benchmark's bound on their maximum because $m>0$. The same choice of $x$ serves all rows. The claim concerns existence and places no computational restrictions on $A$ or $x$. [Pinned benchmark data](https://github.com/vaclavrozhon/atlas/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
+[KomlosCard.lean](KomlosCard.lean) declares `TCS500.Komlos.P`. First choose one positive real constant $C$. For every pair of positive dimensions $m,n$, take any real $m\times n$ matrix $A$ whose columns each satisfy $\sum_i A_{ij}^2\le 1$. There must be one vector $x$ with every coordinate equal to $1$ or $-1$ such that every row satisfies $|\sum_j A_{ij}x_j|\le C$. Bounding each row is equivalent to the benchmark's bound on their maximum because $m>0$. The same choice of $x$ serves all rows. The claim concerns existence and places no computational restrictions on $A$ or $x$. [Pinned benchmark data](https://github.com/vaclavrozhon/TCS500/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
 
 ## Reuse from Prove2Me
 

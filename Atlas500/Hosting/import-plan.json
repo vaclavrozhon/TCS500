@@ -1,7 +1,7 @@
 {
   "format": "tcs500-prove2me-handoff-v1",
   "edition": "cards.json",
-  "catalog_sha256": "517a0664d70f75e9049cce269b8043a2908911c057a280b3e0a0817c78c32390",
+  "catalog_sha256": "af09df26843fbc9bb0f30286866825f99e2c55146afa7a259a54df5826d0f7dd",
   "shared_lean_toolchain": "leanprover/lean4:v4.30.0",
   "shared_mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
   "platform_compatibility": {

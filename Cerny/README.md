@@ -1,6 +1,6 @@
 # Černý conjecture
 
-Every synchronizing complete deterministic automaton on $n$ states has a reset word of length at most $(n-1)^2$. A reset word sends every starting state to a single common state. The conjecture is open. [TCS500 card TCS-6558](https://vaclavrozhon.github.io/atlas/index.html#TCS-6558)
+Every synchronizing complete deterministic automaton on $n$ states has a reset word of length at most $(n-1)^2$. A reset word sends every starting state to a single common state. The conjecture is open. [TCS500 card TCS-6558](https://vaclavrozhon.github.io/TCS500/index.html#TCS-6558)
 
 [Statement.lean](Statement.lean) defines the proposition `TCS500.Cerny.Statement`. A positive solution proves this proposition. A negative solution proves its negation, for example by exhibiting a synchronizing automaton and ruling out every word up to the bound.
 
@@ -29,7 +29,7 @@ LEAN_PATH="$builddir" lean -o "$builddir/Cerny/Examples.olean" Cerny/Examples.le
 
 The imported `run` uses `word.foldl step start`, so the leftmost letter acts first and every next letter acts on the resulting state. Its `IsSyncWord` fixes one target before quantifying over all starting states. Its `IsSynchronizing` asks for at least one such word. With these definitions unfolded, the proposed theorem has the same type as `TCS500.Cerny.Statement`. The platform can try to prove it or disprove it.
 
-On December 6, 2026, the full hosting check compiled the public JSON theorem with Lean 4.33.1 and the original Formalpedia module, including its complete `import Mathlib` dependency tree. Its `Iff.rfl` proof identifies the hosted statement with `TCS500.Cerny.Statement`. Lean reported `propext` for this equivalence. The open-problem template produced the expected `sorry` warning. Prove2Me server acceptance remains unverified. [Verified public payload](https://raw.githubusercontent.com/vaclavrozhon/atlas/e6b2b6c1eb77bfab563682ea27a2546dff8e2945/Cerny/Hosting/problem.json) · [Check script](Hosting/check.py)
+On December 6, 2026, the full hosting check compiled the public JSON theorem with Lean 4.33.1 and the original Formalpedia module, including its complete `import Mathlib` dependency tree. Its `Iff.rfl` proof identifies the hosted statement with `TCS500.Cerny.Statement`. Lean reported `propext` for this equivalence. The open-problem template produced the expected `sorry` warning. Prove2Me server acceptance remains unverified. [Verified public payload](https://raw.githubusercontent.com/vaclavrozhon/TCS500/e6b2b6c1eb77bfab563682ea27a2546dff8e2945/Cerny/Hosting/problem.json) · [Check script](Hosting/check.py)
 
 To replay the full Černý and EFX checks, start in the directory containing both pilots. A fresh Mathlib checkout selects the hosting toolchain through its own `lean-toolchain` file.
 

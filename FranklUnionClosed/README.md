@@ -1,6 +1,6 @@
 # TCS-7514 · Frankl's union-closed sets conjecture
 
-**Status.** The unrestricted TCS500 question is open. Lean checks the exact half-frequency conclusion whenever the family contains a set of size one or two. It also checks that the remaining case is equivalent to the full conjecture. [TCS500 card](https://vaclavrozhon.github.io/atlas/index.html#TCS-7514) · [Pinned benchmark text](https://github.com/vaclavrozhon/atlas/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
+**Status.** The unrestricted TCS500 question is open. Lean checks the exact half-frequency conclusion whenever the family contains a set of size one or two. It also checks that the remaining case is equivalent to the full conjecture. [TCS500 card](https://vaclavrozhon.github.io/TCS500/index.html#TCS-7514) · [Pinned benchmark text](https://github.com/vaclavrozhon/TCS500/blob/8e150bfe9627a1ecbc85ea437ff92637881c4360/selected-green.json)
 
 ## What Lean checks
 

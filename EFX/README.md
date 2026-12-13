@@ -1,6 +1,6 @@
 # Complete EFX allocations · TCS-0011
 
-For any number of agents $n≥4$, any number of indivisible goods $m≥0$, and any table of nonnegative real item values, can all the goods be allocated so that the following holds? Choose two agents $i,j$ and a good in $j$'s bundle that $i$ values positively. Removing that good must leave a bundle that $i$ values at most as much as their own. A single allocation must satisfy this condition for every such choice. The general existence question is open. [TCS500 card](https://vaclavrozhon.github.io/atlas/index.html#TCS-0011) · [Survey, Definition 5 and Open Problem 2](https://arxiv.org/abs/2202.07551)
+For any number of agents $n≥4$, any number of indivisible goods $m≥0$, and any table of nonnegative real item values, can all the goods be allocated so that the following holds? Choose two agents $i,j$ and a good in $j$'s bundle that $i$ values positively. Removing that good must leave a bundle that $i$ values at most as much as their own. A single allocation must satisfy this condition for every such choice. The general existence question is open. [TCS500 card](https://vaclavrozhon.github.io/TCS500/index.html#TCS-0011) · [Survey, Definition 5 and Open Problem 2](https://arxiv.org/abs/2202.07551)
 
 ## Model and reusable definitions
 
@@ -16,7 +16,7 @@ A published special case covers four agents with at most nine goods using the al
 
 ## Verify or host
 
-On December 6, 2026, the exact public JSON target compiled with Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. The check imported the complete published `Definitions.Def_ParetoEFX296_Approx_Setting` module with its original `import Mathlib`, proved that the hosted statement and `TCS500.EFX.Statement` agree by `Iff.rfl`, and checked all three auxiliary results. Only the open theorem template produced a `sorry` warning. Prove2Me server acceptance remains unverified. [Public payload](https://raw.githubusercontent.com/vaclavrozhon/atlas/e6b2b6c1eb77bfab563682ea27a2546dff8e2945/EFX/problem.json) · [Reproduce the full hosting checks](../Cerny/README.md#prove2me-hosting)
+On December 6, 2026, the exact public JSON target compiled with Lean 4.33.1 and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. The check imported the complete published `Definitions.Def_ParetoEFX296_Approx_Setting` module with its original `import Mathlib`, proved that the hosted statement and `TCS500.EFX.Statement` agree by `Iff.rfl`, and checked all three auxiliary results. Only the open theorem template produced a `sorry` warning. Prove2Me server acceptance remains unverified. [Public payload](https://raw.githubusercontent.com/vaclavrozhon/TCS500/e6b2b6c1eb77bfab563682ea27a2546dff8e2945/EFX/problem.json) · [Reproduce the full hosting checks](../Cerny/README.md#prove2me-hosting)
 
 The [included upstream file](Upstream/Def_ParetoEFX296_Approx_Setting.lean) is a byte-for-byte copy of @mikedeng1’s Formalpedia export. Its source header and Apache 2.0 license are included. The check verifies its SHA-256 hash and runs offline after Mathlib is available. From the pilot root, use the shared Lean 4.30.0 Mathlib project. [Pinned export](https://github.com/prove2me/formalpedia/blob/1c722fbb72f12f5c9755891f9b71eba9c2d52fff/envs/0df444a/Definitions/hex_c8/hex_9f/Def_ParetoEFX296_Approx_Setting.lean) · [License](Upstream/LICENSE)
     

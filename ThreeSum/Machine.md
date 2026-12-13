@@ -1,6 +1,6 @@
 # Reading the TCS500 3SUM target
 
-For some fixed positive exponent saving, each fixed integer universe exponent $B\ge1$ admits one finite program. On every permitted triple of lists, every verdict it returns must correctly decide whether $a+b=c$ over the integers. The program terminates almost surely. The expected number of instructions, for each input, is $O(n^{2-\varepsilon})$. The program and time constant may depend on $B$. The exponent saving is shared by every $B$. [TCS-0557](https://vaclavrozhon.github.io/atlas/index.html#TCS-0557) · [Lean statement](Card.lean)
+For some fixed positive exponent saving, each fixed integer universe exponent $B\ge1$ admits one finite program. On every permitted triple of lists, every verdict it returns must correctly decide whether $a+b=c$ over the integers. The program terminates almost surely. The expected number of instructions, for each input, is $O(n^{2-\varepsilon})$. The program and time constant may depend on $B$. The exponent saving is shared by every $B$. [TCS-0557](https://vaclavrozhon.github.io/TCS500/index.html#TCS-0557) · [Lean statement](Card.lean)
 
 ## Input and instruction choices
 

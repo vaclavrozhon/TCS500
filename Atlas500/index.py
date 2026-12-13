@@ -78,7 +78,7 @@ counts = collections.Counter(r["status"] for r in rows)
 index.extend(["| Review status | Cards |", "|---|---:|",
               *(f"| {labels[s]} | {counts[s]} |" for s in ("formalized", "adapted", "pilot", "partial", "skipped"))])
 def card_url(card_id):
-    return "https://vaclavrozhon.github.io/atlas/index.html#" + urllib.parse.quote(card_id)
+    return "https://vaclavrozhon.github.io/TCS500/index.html#" + urllib.parse.quote(card_id)
 for state in ("skipped", "partial"):
     group = [row["id"] for row in rows if row["status"] == state]
     if group:
