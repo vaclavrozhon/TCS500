@@ -51,7 +51,10 @@ def main():
         assert flat['id'] == row['id']
         assert flat['area_at_review'] == record['area_at_review']
         assert flat['solved'] == {True: 'true', False: 'false', None: 'uncertain'}[record['solved']]
-        if record['probability_solved'] == .05:
+        if record['probability_solved'] is None:
+            assert row['solved'] is None and row['probability_solved'] is None
+            assert not flat['probability_solved'] and not flat['probability_solved_upper_bound']
+        elif record['probability_solved'] == .05:
             assert row['probability_solved'] is None and row['probability_solved_upper_bound'] == .05
             assert flat['probability_solved'] == '' and float(flat['probability_solved_upper_bound']) == .05
         else:
@@ -77,14 +80,14 @@ def main():
     undecided = dict(next(iter(records.values())), solved=None)
     for key in ('solution_url', 'public_date', 'date_basis', 'date_source', 'attribution'):
         undecided.pop(key, None)
-    for probability in (.10, .90):
+    for probability in (None, .10, .90):
         validate_assessment('boundary', dict(undecided, probability_solved=probability))
         try:
             validate_assessment('boundary', dict(undecided, probability_solved=probability, solved=False))
         except ValueError:
             pass
         else:
-            raise AssertionError('The review interval includes both endpoints')
+            raise AssertionError('An unestimated probability or one in the review interval must remain uncertain')
 
 
 if __name__ == '__main__':

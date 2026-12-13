@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-12",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
-  "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise.",
+  "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
   "date_definition": "Earliest dated public evidence located for the matching result. An arXiv submission date is a proxy when an announcement date is unavailable. Revisions are dated separately when they first add the required theorem.",
   "assessments": {
     "TCS-0001": {
@@ -11264,11 +11264,15 @@
       "search_query": "Polynomial-time exact optimization of random asymmetric TSP new result theorem conjecture 2026"
     },
     "TCS-7380": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Further size-quality lower bounds are given for contraction-based sparsifiers with Steiner vertices. The current search found no result settling the full statement.",
+      "solved": null,
+      "probability_solved": null,
+      "reviewed_on": "2026-12-12",
+      "reason": "Yes. We independently checked a proof of the full existence statement in Lean 4.30.0. For each terminal count and positive error, the proof gives a uniform vertex bound. Each input graph has a single replacement graph that preserves all terminal demands within the required factor. Anas Kournif submitted the proof and reports that GPT-6.3 generated it. A public proof link is pending.",
       "sources": [
+        {
+          "title": "TCS500 Lean statement for problem #72",
+          "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
+        },
         {
           "title": "Lower Bounds on Flow Sparsifiers with Steiner Nodes",
           "url": "https://arxiv.org/abs/2602.12645"

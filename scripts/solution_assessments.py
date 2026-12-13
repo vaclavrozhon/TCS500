@@ -19,8 +19,10 @@ def validate_assessment(card_id, record):
         return parts.scheme in {'http', 'https'} and bool(parts.netloc)
 
     probability = record['probability_solved']
-    require(type(probability) in (int, float) and 0 <= probability <= 1, 'invalid probability')
-    expected = True if probability > .90 else False if probability < .10 else None
+    expected = None
+    if probability is not None:
+        require(type(probability) in (int, float) and 0 <= probability <= 1, 'invalid probability')
+        expected = True if probability > .90 else False if probability < .10 else None
     require(record['solved'] is expected, 'probability and solved flag disagree')
     reviewed = datetime.date.fromisoformat(record['reviewed_on'])
     require(bool(record['reason'].strip()), 'missing assessment reason')
