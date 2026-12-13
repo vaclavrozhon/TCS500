@@ -558,7 +558,7 @@
           "check": "The proposition states NP ⊆ P for all bit-string languages. Binary choices implement nondeterminism and Class bounds the halting time of every path by one polynomial per language."
         },
         "prove2me_url": "https://prove2.me/theorems/ce0466dc-ac82-5206-8fe8-255fbc7a0d51",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Computation.lean#L115"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Computation.lean#L115"
       },
       "effective_selection": {
         "color": "green",
@@ -773,7 +773,7 @@
           "check": "A single FP transducer is length preserving, and every constant and starting length are followed by a violating length against every B2 circuit computing all outputs. Integer constants are cofinal in the positive reals."
         },
         "prove2me_url": "https://prove2.me/theorems/44ce84d2-bf9f-5545-9570-e93fd40af223",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Circuits.lean#L63"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Circuits.lean#L63"
       },
       "effective_selection": {
         "color": "green",
@@ -1013,7 +1013,7 @@
           "fix": "Replaced abstract L/NL class inclusion with the card’s concrete matrix reachability target."
         },
         "prove2me_url": "https://prove2.me/theorems/149226d8-b26a-522a-b391-526201d2460f",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Finite.lean#L22"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Finite.lean#L22"
       },
       "effective_selection": {
         "color": "green",
@@ -1223,7 +1223,7 @@
           "check": "The P decider recognizes exactly two encoded finite simple graphs admitting a vertex bijection preserving adjacency; malformed binary strings fail the existential decoding and lie outside the language."
         },
         "prove2me_url": "https://prove2.me/theorems/a633c1a9-7fd0-5734-b657-e85eedf36611",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Machines.lean#L59"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Machines.lean#L59"
       },
       "effective_selection": {
         "color": "green",
@@ -1459,7 +1459,7 @@
           "check": "Nonnegative closed walks encode the no-negative-cycle promise. Unreachable outputs carry a separate tag, reachable outputs are exact minimum walk weights, and the worst-case clock applies to every random tape with two-thirds joint correctness."
         },
         "prove2me_url": "https://prove2.me/theorems/39c0472e-8d31-5144-bcf5-559590464129",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Arithmetic.lean#L82"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Arithmetic.lean#L82"
       },
       "effective_selection": {
         "color": "green",
@@ -1663,7 +1663,7 @@
           "check": "Every terminating path must output a sorted permutation. Bounding every capped expected lifetime gives finite expectation and almost-sure termination. The program can read n and w, use bounded multiword addresses and high multiplication, and only generate independent uniform words."
         },
         "prove2me_url": "https://prove2.me/theorems/8e4c1efb-39e0-576d-9833-720c43b1ba08",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/RAM.lean#L173"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/RAM.lean#L173"
       },
       "effective_selection": {
         "color": "green",
@@ -1898,7 +1898,7 @@
           "check": "The transition function is total over every nonempty finite alphabet. Synchronization requires a common endpoint for all starting states. At one state the empty word is valid and meets the squared bound."
         },
         "prove2me_url": "https://prove2.me/theorems/76ceae6a-eb8b-52da-be11-bac9fd8c56ca",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Cerny/Statement.lean#L17"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Cerny/Statement.lean#L17"
       },
       "effective_selection": {
         "color": "green",
@@ -2129,7 +2129,7 @@
           "check": "One read-only head begins at position zero, which is the left endmarker. Finite reachability of a final state accepts, off-end moves are unavailable, and the same two constants bound deterministic state count for every alphabet and word."
         },
         "prove2me_url": "https://prove2.me/theorems/529cf8b5-0f77-535a-b200-ca5d17d1130f",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Automata.lean#L64"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Automata.lean#L64"
       },
       "effective_selection": {
         "color": "green",
@@ -2349,7 +2349,7 @@
           "check": "Vocabulary arities are positive, the labelled structures nonempty, and invariance covers all relabelings. A common deterministic evaluator plus a computable sentence-dependent clock supplies a specialized polynomial evaluator. Every polynomial-time invariant property must agree with some valid sentence on each structure."
         },
         "prove2me_url": "https://prove2.me/theorems/534ef70e-dc26-5a74-bd29-a395714f826d",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Models.lean#L17"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Models.lean#L17"
       },
       "effective_selection": {
         "color": "green",
@@ -2565,7 +2565,7 @@
           "check": "A positive input order, signed initial values and all integer coefficients are encoded; the recurrence determines one infinite sequence and the zero may occur at any nonnegative index."
         },
         "prove2me_url": "https://prove2.me/theorems/f6fb13ce-367d-553f-a4be-c8f690421f3e",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Logic.lean#L140"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Logic.lean#L140"
       },
       "effective_selection": {
         "color": "green",
@@ -2749,7 +2749,7 @@
           "check": "A deterministic logspace transducer on unary n produces the whole circuit; the output contains a flag and an incidence matrix. Every simple graph is covered, including the empty graph, and nonmatching suffix bits are unconstrained when the flag is false."
         },
         "prove2me_url": "https://prove2.me/theorems/a7d40542-716f-51ca-9d17-8b3113727fbc",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Uniform.lean#L13"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Uniform.lean#L13"
       },
       "effective_selection": {
         "color": "green",
@@ -2960,7 +2960,7 @@
           "check": "Events share exactly the named independent variables in their local tables, with rational distributions and incident ports encoded at each node. The output must glue to a single avoiding assignment with global probability at least 1−n⁻³ for each fixed degree bound."
         },
         "prove2me_url": "https://prove2.me/theorems/4e0e7bb3-5bf6-5321-b8e3-54e6b5ec8bd3",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/More.lean#L79"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/More.lean#L79"
       },
       "effective_selection": {
         "color": "green",
@@ -3245,7 +3245,7 @@
           "check": "The rational arithmetic machine produces a rational optimizer or a distinct infeasible or unbounded tag. Every state up to the combinatorial clock, including stored rational numerators/denominators and indices, must stay polynomial in total input bits."
         },
         "prove2me_url": "https://prove2.me/theorems/121907e8-bbac-54f3-bb7e-ab0e1805b469",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Arithmetic.lean#L112"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/Arithmetic.lean#L112"
       },
       "effective_selection": {
         "color": "green",
@@ -3477,7 +3477,7 @@
           "check": "One constant is chosen before either dimension. Each column has squared Euclidean norm at most one and a single shared sign vector must bound every row sum in absolute value."
         },
         "prove2me_url": "https://prove2.me/theorems/cbd05fed-23db-57eb-9483-118f898903d3",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Komlos/KomlosCard.lean#L9"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Komlos/KomlosCard.lean#L9"
       },
       "effective_selection": {
         "color": "green",
@@ -3696,7 +3696,7 @@
           "fix": "Corrected on-wire row/column indices and documented the actual self-delimiting rational encoding."
         },
         "prove2me_url": "https://prove2.me/theorems/3d7cf5e1-0bde-554b-b99d-48df2999fae2",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/RAM.lean#L185"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupA/RAM.lean#L185"
       },
       "effective_selection": {
         "color": "green",
@@ -3947,7 +3947,7 @@
           "check": "The compact-set inequality encodes log-concavity; unit covariance and zero mean give isotropy. A locally Lipschitz function and its almost-everywhere Euclidean differential enter the dimension-free variance bound with the required square integrability."
         },
         "prove2me_url": "https://prove2.me/theorems/ad11b472-3c4f-58da-bad4-8d87918f1e4b",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Oracles.lean#L12"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Oracles.lean#L12"
       },
       "effective_selection": {
         "color": "green",
@@ -4200,7 +4200,7 @@
           "fix": "Added the actual named outer sector and ambient isotopy in the one-point compactification of three-space."
         },
         "prove2me_url": "https://prove2.me/theorems/9b69d284-1ada-5d87-b8da-13b1e316ca88",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/KnotDiagrams.lean#L72"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/KnotDiagrams.lean#L72"
       },
       "effective_selection": {
         "color": "green",
@@ -4412,7 +4412,7 @@
           "check": "Nonzero linear functionals with strict separation count distinct subsets of the required size. No-three-collinear and injectivity are both enforced. One coefficient works for all n and k; the requested tolerance is precisely 1/100."
         },
         "prove2me_url": "https://prove2.me/theorems/a5aabe7f-a6ca-5727-b7d9-3d25b9f0cb3b",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Geometry.lean#L13"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Geometry.lean#L13"
       },
       "effective_selection": {
         "color": "green",
@@ -4644,7 +4644,7 @@
           "check": "The kernel is an unordered finite subset of labelled records and separate fixed side bits both count toward Cd. Reconstruction need only agree on realizable samples and can be improper. VC dimension is certified by both an upper bound and a shattered witness."
         },
         "prove2me_url": "https://prove2.me/theorems/9d533ab1-1ebe-575f-be2e-d5cd0c724944",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Learning.lean#L13"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Learning.lean#L13"
       },
       "effective_selection": {
         "color": "green",
@@ -4886,7 +4886,7 @@
           "check": "Conditioning on every secret and fixed rational noise rate gives the explicit product law for independent uniform inputs and noisy labels. A uniform polynomial-time sampler must return exactly the secret with probability two thirds; batching samples is equivalent to an IID example oracle."
         },
         "prove2me_url": "https://prove2.me/theorems/65318a0a-7214-561a-a016-5ff0cc1efeea",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Learning.lean#L104"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Learning.lean#L104"
       },
       "effective_selection": {
         "color": "green",
@@ -5098,7 +5098,7 @@
           "check": "The total FP evaluator precedes the inverter quantifiers. The false length flag deliberately allows a preimage of a different length, as in this card's success event. Fresh coins, the unary parameter and input distribution are explicit."
         },
         "prove2me_url": "https://prove2.me/theorems/b92108f0-9f1a-58e6-9337-a0b4a1286991",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Circuits.lean#L64"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Circuits.lean#L64"
       },
       "effective_selection": {
         "color": "green",
@@ -5332,7 +5332,7 @@
           "check": "Uniform bit PKE averages separate errors for each bit over independent key-generation and encryption coins; deterministic decryption permits failure. The two ciphertext distributions are compared with no advice. Their difference is twice the usual uniform challenge-bit guessing advantage, preserving negligibility."
         },
         "prove2me_url": "https://prove2.me/theorems/562a627b-697f-5d3c-a67c-023b610268cb",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Circuits.lean#L94"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Circuits.lean#L94"
       },
       "effective_selection": {
         "color": "green",
@@ -5560,7 +5560,7 @@
           "fix": "Encoded the card's length-uniform gate sequence directly and required every classical random tape to return a bit."
         },
         "prove2me_url": "https://prove2.me/theorems/965925c8-12a2-5896-be2d-44afc8344810",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Quantum.lean#L58"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Quantum.lean#L58"
       },
       "effective_selection": {
         "color": "green",
@@ -5818,7 +5818,7 @@
           "check": "Every QMA promise problem gets a single deterministic FP map to bounded rational k-local effects on n qubits. On yes/no instances the Rayleigh quotient uses thresholds multiplied by m, exactly yielding the normalized Hamiltonian with constant gap on averaging. Positive k,d and rational ε are fixed first."
         },
         "prove2me_url": "https://prove2.me/theorems/7706e496-488f-5cda-ab05-ffef0c2419b5",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Hamiltonians.lean#L84"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Hamiltonians.lean#L84"
       },
       "effective_selection": {
         "color": "green",
@@ -6047,7 +6047,7 @@
           "check": "Open square-lattice boundary counts each nearest-neighbour crossing once; support uses maximum-coordinate diameter. The J norm and g incidence bounds apply per term/site. Uniqueness and gap follow directly from the orthogonal-complement energy bound, and the entropic constant is fixed before sizes, interactions and regions."
         },
         "prove2me_url": "https://prove2.me/theorems/b843d410-52a6-5ee3-a86a-60d5607e7380",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Hamiltonians.lean#L15"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Hamiltonians.lean#L15"
       },
       "effective_selection": {
         "color": "green",
@@ -6266,7 +6266,7 @@
           "fix": "Selected the universal conjunction from the positive branch of the earlier checker."
         },
         "prove2me_url": "https://prove2.me/theorems/44666d42-266b-549f-89b6-e4d90e8cefd2",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupB/Determinacy.lean#L118"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupB/Determinacy.lean#L118"
       },
       "effective_selection": {
         "color": "green",
@@ -6497,7 +6497,7 @@
           "fix": "Installed the publication’s actual paired-extension rule and exact binary formula/proof lengths independently of the older Frege formalization."
         },
         "prove2me_url": "https://prove2.me/theorems/e3d8dcc9-3119-548b-87e8-f9d263bb6052",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/ProofSystems.lean#L89"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/ProofSystems.lean#L89"
       },
       "effective_selection": {
         "color": "green",
@@ -6754,7 +6754,7 @@
           "check": "Rank is the minimum inner dimension of a real factorization of the zero-one matrix. A binary protocol for each total function must be correct and respect the same polynomial in log(rank+2) on every input pair, including rank zero."
         },
         "prove2me_url": "https://prove2.me/theorems/abce8e24-d412-5e37-8368-979e5ef2be01",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Cube.lean#L78"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Cube.lean#L78"
       },
       "effective_selection": {
         "color": "green",
@@ -6972,17 +6972,17 @@
           "fix": "Made the original RawSETH proposition the primary target in the collection."
         },
         "prove2me_url": "https://prove2.me/theorems/342ec197-4b4c-5517-8e50-f36aab17afb5",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/SAT/BenchmarkSAT.lean#L85",
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/SAT/BenchmarkSAT.lean#L85",
         "alternatives": [
           {
             "declaration": "TCS500.SAT.AlignedSETH",
             "note": "The published proof uses a finite-stack machine on well-formed formulas with distinct clauses. Its time bound uses the declared number of variables.",
             "role": "adapted",
-            "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/SAT/AlignedSAT.lean#L8",
+            "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/SAT/AlignedSAT.lean#L8",
             "proof": {
               "declaration": "TCS500.SAT.refuteAlignedSETH",
               "label": "Proof of the negative answer",
-              "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/SAT/PublishedAnswers.lean#L10"
+              "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/SAT/PublishedAnswers.lean#L10"
             }
           }
         ]
@@ -7219,7 +7219,7 @@
           "check": "The universal language inclusion uses a polynomial cap on every random branch and samples a uniformly random padded bit tape; success is evaluated separately on each input against its membership bit."
         },
         "prove2me_url": "https://prove2.me/theorems/c2055211-21ec-5c14-9cdd-fbf8b7fea672",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Machines.lean#L34"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Machines.lean#L34"
       },
       "effective_selection": {
         "color": "green",
@@ -7433,7 +7433,7 @@
           "fix": "Added polynomial-time rejection for strings outside the stipulated graph-plus-binary-parameter encoding directly to the verifier objective."
         },
         "prove2me_url": "https://prove2.me/theorems/3357eba4-3319-506d-ad37-5b30ebeaafe1",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Machines.lean#L62"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Machines.lean#L62"
       },
       "effective_selection": {
         "color": "green",
@@ -7762,7 +7762,7 @@
           "check": "A polynomial-time reduction on explicit width-three CNFs outputs a nonempty list of loopless constraints, each a stated alphabet permutation. Repeated records count separately. Rational completeness and soundness thresholds precede the choice of alphabet and reduction."
         },
         "prove2me_url": "https://prove2.me/theorems/de710bb9-e24e-57b9-9859-d67a31775989",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Reductions.lean#L9"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Reductions.lean#L9"
       },
       "effective_selection": {
         "color": "green",
@@ -8034,7 +8034,7 @@
           "check": "Request histories determine one chosen server per miss in an arbitrary metric, and hits cost zero. Comparing against every offline choice on each finite sequence realizes its minimum. The additive allowance depends only on the metric, initial configuration and server count."
         },
         "prove2me_url": "https://prove2.me/theorems/b625384a-0f0f-551a-bf53-c8eda07280d9",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Online.lean#L13"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Online.lean#L13"
       },
       "effective_selection": {
         "color": "green",
@@ -8271,7 +8271,7 @@
           "check": "Independent fair choices on unordered edges follow by restricting a uniform random subset of ordered pairs to the upper triangle. Planting forces only internal clique edges, then averages uniformly over size-k subsets. The two hypotheses have equal weight and average success must reach two thirds eventually."
         },
         "prove2me_url": "https://prove2.me/theorems/2d8bc263-a58b-55e7-9705-abc7c40920af",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Average.lean#L37"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Average.lean#L37"
       },
       "effective_selection": {
         "color": "green",
@@ -8499,7 +8499,7 @@
           "check": "The one-vertex heat-bath update samples uniformly from the colors absent at its neighbors, including its own old color. One pair of polynomial constants bounds worst-start variation from the uniform proper-coloring law for all graphs and palettes at slack two."
         },
         "prove2me_url": "https://prove2.me/theorems/39684a77-4af4-5aa1-ae29-710a75e87a33",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Chains.lean#L18"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Chains.lean#L18"
       },
       "effective_selection": {
         "color": "green",
@@ -8698,7 +8698,7 @@
           "check": "A numerical function counts satisfying witnesses of a polynomially fixed length for one polynomial-time verifier. A separate FP transducer per function must return its exact binary count, including zero."
         },
         "prove2me_url": "https://prove2.me/theorems/9df330f3-5f3d-5099-ae92-18940f3f2daf",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Machines.lean#L56"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Machines.lean#L56"
       },
       "effective_selection": {
         "color": "green",
@@ -8903,7 +8903,7 @@
           "check": "For each finite simple graph chromatic number at least t requires t pairwise disjoint connected nonempty branch sets, with an edge between each pair. This is the ordinary clique minor and includes t equal to one."
         },
         "prove2me_url": "https://prove2.me/theorems/8dce2d52-627b-5533-aee6-9153ef12d756",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Hadwiger/Card.lean#L9"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Hadwiger/Card.lean#L9"
       },
       "effective_selection": {
         "color": "green",
@@ -9124,7 +9124,7 @@
           "check": "The deterministic bit-polynomial decider must test a perfect matching with exactly k red edges. Canonical orientation of unordered edge records prevents double counting; the zero-vertex graph and zero-red-edge case remain in scope."
         },
         "prove2me_url": "https://prove2.me/theorems/50293779-bef4-57ec-8837-06d3b98e8f6f",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupC/Algorithms.lean#L78"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupC/Algorithms.lean#L78"
       },
       "effective_selection": {
         "color": "green",
@@ -9343,7 +9343,7 @@
           "check": "Bottom-up zig, zig-zig and zig-zag rotations are tied to the accessed key. The comparator ranges over every legitimate rotation execution and every initial tree, equivalent to comparison with the best offline execution. One unit is charged per access on both sides."
         },
         "prove2me_url": "https://prove2.me/theorems/4f2a6a1a-54c6-539e-a29f-ae83c3c6dc7f",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Splay.lean#L44"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Splay.lean#L44"
       },
       "effective_selection": {
         "color": "green",
@@ -9570,7 +9570,7 @@
           "check": "The fixed deterministic RAM starts on the empty graph, rejects illegal update sequences from the specification, and faces a separate clock for every update and query. The query compares exact reachability for the requested pair."
         },
         "prove2me_url": "https://prove2.me/theorems/12e17380-2b88-527b-8f36-f4daf914fab2",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Online.lean#L73"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Online.lean#L73"
       },
       "effective_selection": {
         "color": "green",
@@ -9832,7 +9832,7 @@
           "check": "Mask products model independent deletions across every coordinate and trace. A decoder is a probability law for each observed tuple and must recover each whole word with two-thirds probability. Polynomial constants may depend on the deletion rate; no computation bound is imposed."
         },
         "prove2me_url": "https://prove2.me/theorems/e6061b8c-15b3-53f4-88d7-844654a5579b",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Codes.lean#L37"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Codes.lean#L37"
       },
       "effective_selection": {
         "color": "green",
@@ -10061,7 +10061,7 @@
           "check": "An owner function allocates every good exactly once, with arbitrarily many goods including zero and at least four agents. Removal is required only for a good positively valued by the envying agent, matching the card's EFX convention."
         },
         "prove2me_url": "https://prove2.me/theorems/9c617c65-df74-515a-9107-406a459c90b7",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/EFX/Card.lean#L15"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/EFX/Card.lean#L15"
       },
       "effective_selection": {
         "color": "green",
@@ -10311,7 +10311,7 @@
           "check": "A single nonuniform circuit supplies every matrix-product entry for a given size and slack. Multiplication reuses exact arithmetic subexpressions, and the cost counts operation gates. The epsilon quantifier asks for exponent two without demanding a quadratic algorithm."
         },
         "prove2me_url": "https://prove2.me/theorems/84b41f4f-c38d-5c32-8483-ed8de5cfc411",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Circuits.lean#L38"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Circuits.lean#L38"
       },
       "effective_selection": {
         "color": "green",
@@ -10582,7 +10582,7 @@
           "check": "The output is the permanent as an exact complex polynomial, with binary division-free gates and reusable intermediate values. Polynomial-size choices may depend on dimension. This is the positive VP=VNP side of the permanent criterion."
         },
         "prove2me_url": "https://prove2.me/theorems/c87686fa-b46f-574c-9e48-9eb0f2df24bd",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Circuits.lean#L43"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Circuits.lean#L43"
       },
       "effective_selection": {
         "color": "green",
@@ -10805,7 +10805,7 @@
           "fix": "Made every malformed input emit the single failure bit on every random tape."
         },
         "prove2me_url": "https://prove2.me/theorems/a6345ca4-cdfa-53fa-9531-58cdb8721fd5",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Arithmetic.lean#L68"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Arithmetic.lean#L68"
       },
       "effective_selection": {
         "color": "green",
@@ -11044,7 +11044,7 @@
           "check": "The limsup of the maximum bit rate includes nonlinear, nonempty codes at every length. Hamming distances are integers, so the real lower bound implements the ceiling. A submitted rate function must be independent of the optimization and meet the tolerance at every interior distance."
         },
         "prove2me_url": "https://prove2.me/theorems/b907148c-75d3-54f0-a641-ea5e45ce4177",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Codes.lean#L20"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Codes.lean#L20"
       },
       "effective_selection": {
         "color": "green",
@@ -11285,7 +11285,7 @@
           "check": "Each input is a finite list of forbidden induced graphs. Far graphs are compared with every valid graph on the same vertices; the empty property yields a vacuous comparison as required. The inequality counts uniform subsets of the truncated sample size with an exact two-thirds threshold."
         },
         "prove2me_url": "https://prove2.me/theorems/226a9272-f583-51df-a791-437df0c78858",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/GraphTargets.lean#L75"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/GraphTargets.lean#L75"
       },
       "effective_selection": {
         "color": "green",
@@ -11576,7 +11576,7 @@
           "check": "For A mapping to B the promise separates instances mapping to A from instances not mapping to B. Polynomial deciders may complete the gap arbitrarily. NP-hardness reductions must send positive and negative inputs to the two promised sides."
         },
         "prove2me_url": "https://prove2.me/theorems/2084a78c-7719-5679-bbaa-1f864928f9e1",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Relational.lean#L39"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Relational.lean#L39"
       },
       "effective_selection": {
         "color": "green",
@@ -11705,7 +11705,7 @@
           "check": "Repairs are inclusion-maximal key-consistent subsets. The fixed query and schema give a language over set-valued databases. The hard alternative applies NP-hardness to the complement, with the corresponding membership condition."
         },
         "prove2me_url": "https://prove2.me/theorems/ad59ea80-42b8-5a84-bc0d-948400e54eaa",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Databases.lean#L31"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Databases.lean#L31"
       },
       "effective_selection": {
         "color": "green",
@@ -11867,7 +11867,7 @@
           "check": "Ramsey numbers minimize over both-colorings of unordered pairs. The answer type separates divergence from convergence; a proposed numerical base is validated against an actual limit, with additive tolerance 0.01."
         },
         "prove2me_url": "https://prove2.me/theorems/e55a22b4-e53b-5565-ac04-40428b161e9c",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupD/Extremal.lean#L32"
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/b8c7c680650176a0e5b4a613c7f16a5b1df24065/Atlas500/GroupD/Extremal.lean#L32"
       },
       "effective_selection": {
         "color": "green",

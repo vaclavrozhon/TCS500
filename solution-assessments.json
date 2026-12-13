@@ -3599,6 +3599,57 @@
     }
   },
   {
+    "id": "TCS-7380",
+    "title": "Size-bounded approximate multicommodity-flow sparsifiers",
+    "solved": true,
+    "probability_solved": 0.99,
+    "reviewed_on": "2026-12-13",
+    "reason": "The answer is yes. For each number of terminals and each positive error tolerance, a single replacement graph preserves congestion for all terminal demands within the required factor. Its vertex bound depends only on the terminal count and the tolerance. Anas Kournif directed the research and credits GPT-6.3 with generating the formal proof.",
+    "area_at_review": "Algorithms & data structures",
+    "public_date": "2026-12-13",
+    "date_basis": "Zenodo lists December 12 as the date of the work. The public record was created on December 13 at 18:13 UTC. Kournif confirmed that he made the archive public on December 13.",
+    "date_source": "https://zenodo.org/api/records/25161782",
+    "solution_url": "https://doi.org/10.5281/zenodo.25161782",
+    "sources": [
+      {
+        "title": "Anas Kournif · A Formal Lean 4 Proof of the Approximate Multicommodity Flow Sparsifier Conjecture",
+        "url": "https://doi.org/10.5281/zenodo.25161782"
+      },
+      {
+        "title": "TCS500 verification of the Lean proof and public archive",
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/dc56e7bc4980ce4061fe5e8c6f68cd3c19f4c859/editorial/solution-review-2026-12-12.md"
+      },
+      {
+        "title": "TCS500 Lean statement for problem #72",
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
+      },
+      {
+        "title": "Lower Bounds on Flow Sparsifiers with Steiner Nodes",
+        "url": "https://arxiv.org/abs/2602.12645"
+      },
+      {
+        "title": "Towards (1+ε)-Approximate Flow Sparsifiers",
+        "url": "https://arxiv.org/abs/1310.3252"
+      },
+      {
+        "title": "On (1+ε)-Approximate Flow Sparsifiers",
+        "url": "https://arxiv.org/abs/2310.07857"
+      }
+    ],
+    "lean_proof": {
+      "url": "https://zenodo.org/records/25161782/files/TCS7380-reproduction.zip?download=1",
+      "date": "2026-12-13",
+      "note": "In TCS7380.lean, TCS500.Atlas.TCS7380 proves the published statement and AtlasA.Paths.card gives the congestion inequalities for all terminal demands. We checked both in Lean 4.30.0. The public ZIP matches the archive we verified byte for byte.",
+      "date_source": "https://zenodo.org/api/records/25161782"
+    },
+    "attribution": {
+      "group": "academic",
+      "credit": "Anas Kournif (research direction) and GPT-6.3 (formal proof)",
+      "basis": "The Zenodo record credits Kournif with directing the research and GPT-6.3 with generating the formal proof.",
+      "source_url": "https://doi.org/10.5281/zenodo.25161782"
+    }
+  },
+  {
     "id": "TCS-0001",
     "title": "P versus NP",
     "solved": false,
@@ -11716,38 +11767,6 @@
       {
         "title": "Solving a Random Asymmetric TSP Exactly in Quasi-Polynomial Time w.h.p.",
         "url": "https://arxiv.org/abs/2308.02946v15"
-      }
-    ]
-  },
-  {
-    "id": "TCS-7380",
-    "title": "Size-bounded approximate multicommodity-flow sparsifiers",
-    "solved": null,
-    "probability_solved": null,
-    "reviewed_on": "2026-12-12",
-    "reason": "The answer is yes. We checked the proof against the official TCS500 statement in Lean 4.30.0. For any fixed number of terminals and positive error tolerance, each input graph admits one replacement graph that preserves congestion for all terminal demands within the required factor. Its vertex bound is independent of the input graph and its capacities. Anas Kournif submitted the proof and reports that GPT-6.3 generated it. We will add the result to the timeline once we can link to a public copy of the proof.",
-    "area_at_review": "Algorithms & data structures",
-    "private_lean_check_date": "2026-12-12",
-    "sources": [
-      {
-        "title": "TCS500 verification of the affirmative answer · December 12, 2026",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/5e38772598282b7a0540952738a1307c909961ea/editorial/solution-review-2026-12-12.md"
-      },
-      {
-        "title": "TCS500 Lean statement for problem #72",
-        "url": "https://github.com/vaclavrozhon/atlas/blob/e920544ee63c5033425ab18c5c3f44ab244b6300/Atlas500/GroupA/Graphs.lean#L43"
-      },
-      {
-        "title": "Lower Bounds on Flow Sparsifiers with Steiner Nodes",
-        "url": "https://arxiv.org/abs/2602.12645"
-      },
-      {
-        "title": "Towards (1+ε)-Approximate Flow Sparsifiers",
-        "url": "https://arxiv.org/abs/1310.3252"
-      },
-      {
-        "title": "On (1+ε)-Approximate Flow Sparsifiers",
-        "url": "https://arxiv.org/abs/2310.07857"
       }
     ]
   },
