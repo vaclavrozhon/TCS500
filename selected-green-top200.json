@@ -7270,13 +7270,36 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-12-08",
-        "reason": "On December 7, Levent Alpöge announced joint work with an unnamed collaborator, assisted by Claude. The released Lean statement asserts decidability for integer recurrences of arbitrary order. Its SkolemDecidable conjunct covers this card after reversing the coefficient list to match the order of the recurrence. The public file SkolemProblem.lean ends with a proof placeholder (sorry). The December 8 review found no public proof of that assertion.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-20",
+        "reason": "Yes. One computable procedure decides whether an integer recurrence ever vanishes, with no bound on its order and no restriction on repeated roots. Reverse the coefficient list to match recStep, keep the initial values in order and reject malformed inputs before running the procedure. The same proof gives a finite description of the entire zero set.",
         "area_at_review": "Semantics, logic and verification",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-13",
+        "date_basis": "The December 7 release had declarations only. Sutherland received the proofs on December 12. His public project report dated December 13 links the proof archives and the verification logs. The readable edition followed on December 16.",
+        "date_source": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
+        "solution_url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
         "sources": [
+          {
+            "title": "SkolemProblem · Original proof, statement and verification by Andrew Sutherland",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved"
+          },
+          {
+            "title": "Readable Lean proof of SkolemProblem.Statement",
+            "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/Statements/SkolemProblemProved.lean"
+          },
+          {
+            "title": "Original Lean definitions and statement",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/logs/SkolemProblem.lean"
+          },
+          {
+            "title": "Original proof archives",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html"
+          },
+          {
+            "title": "Wenjie Jian and Kun He · Decidability of the Skolem Problem for Integer Linear Recurrence Sequences",
+            "url": "https://arxiv.org/abs/2612.20482v1"
+          },
           {
             "title": "A Survey of the Skolem and Positivity Problems for Linear Recurrence Sequences",
             "url": "https://people.mpi-sws.org/~joel/publications/skolem_and_positivity_survey26.pdf"
@@ -7297,7 +7320,19 @@
             "title": "Public Lean statements, including SkolemProblem.lean",
             "url": "https://alpo.ge/statements_only.tar.gz"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/Statements/SkolemProblemProved.lean",
+          "date": "2026-12-13",
+          "note": "SkolemProblemProof.theoremProved includes SkolemDecidable. Andrew Sutherland reports that all statement comparisons and kernel checks for this target passed on the original release. The linked file is the readable edition.",
+          "date_source": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved"
+        },
+        "attribution": {
+          "group": "ai_lab",
+          "credit": "Levent Alpöge, an anonymous collaborator and Claude",
+          "basis": "Sutherland attributes the released files to Alpöge, an anonymous collaborator and Claude. The verification is credited separately to Sutherland.",
+          "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved"
+        }
       },
       "number": 4,
       "lean": {
@@ -12729,13 +12764,24 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "The October paper bounds the running time in terms of the magnitude of the largest constraint coefficient and the number of equality constraints in a bounded standard-form program. This leaves the card’s single-exponential dependence on the number of variables and polynomial dependence on the binary input length unresolved.",
+        "solved": true,
+        "probability_solved": 0.98,
+        "reviewed_on": "2026-12-20",
+        "reason": "Yes. Aggarwal and Morolia give a deterministic algorithm with single-exponential dependence on dimension. Luo’s mixed-integer algorithm also gives the stated bit bound by declaring every variable integral and using the feasibility case. Neither requires bounded coefficients beyond the input encoding.",
         "area_at_review": "Optimization and numerics",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-14",
+        "date_basis": "Hexagon dates the first public version to 2026-12-14 UTC.",
+        "date_source": "https://hexagonmath.org/2612.01866v1",
+        "solution_url": "https://hexagonmath.org/2612.01866v1",
         "sources": [
+          {
+            "title": "Integer Programming in Deterministic 2^O(n) Time",
+            "url": "https://hexagonmath.org/2612.01866v1"
+          },
+          {
+            "title": "Jason Luo · Integer Programming in Deterministic Singly Exponential Time",
+            "url": "https://arxiv.org/abs/2612.22721v1"
+          },
           {
             "title": "Integer Programing: An Algorithm with Exponent Linear in the Dimension",
             "url": "https://arxiv.org/abs/2610.25955v2"
@@ -12752,7 +12798,13 @@
             "title": "From approximate to exact integer programming",
             "url": "https://link.springer.com/article/10.1007/s10107-024-02084-1"
           }
-        ]
+        ],
+        "attribution": {
+          "group": "academic",
+          "credit": "Divesh Aggarwal and Aditya Morolia · Jason Luo",
+          "basis": "Two December 14 manuscripts give deterministic algorithms. The Hexagon paper lists Aggarwal and Morolia. Luo’s paper gives the bit bound for mixed-integer programs.",
+          "source_url": "https://hexagonmath.org/2612.01866v1"
+        }
       },
       "number": 146,
       "lean": {
@@ -17908,13 +17960,28 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "New graph-class theorems confirm special cases, while greedy-construction lower bounds do not refute the conjecture.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-20",
+        "reason": "No. For arbitrarily large VC dimension d, every concept in the constructed finite class needs at least a constant times d² labeled examples to distinguish it. Even the first step of recursive teaching therefore exceeds any universal linear bound.",
         "area_at_review": "Learning theory",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-12",
+        "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-12.",
+        "date_source": "https://arxiv.org/abs/2612.20212v1",
+        "solution_url": "https://arxiv.org/abs/2612.20212v1",
         "sources": [
+          {
+            "title": "Quadratic Lower Bound for Recursive Teaching Dimension of Finite VC Classes",
+            "url": "https://arxiv.org/abs/2612.20212v1"
+          },
+          {
+            "title": "Benevides, da Cunha, Ibiapina and Moura · A second construction with Lean proofs",
+            "url": "https://arxiv.org/abs/2612.21318v1"
+          },
+          {
+            "title": "Quadratic.main · Formal construction and lower bound",
+            "url": "https://github.com/ArthurWalraven/quadratic-no-clash-teaching/blob/390bdb0f2e65104ff21b48f1a8429ed73cb2dcec/Quadratic.lean#L18"
+          },
           {
             "title": "Lower Bounds for Greedy Teaching Set Constructions",
             "url": "https://arxiv.org/abs/2505.03223"
@@ -17927,7 +17994,19 @@
             "title": "RTD-Conjecture and Concept Classes Induced by Graphs",
             "url": "https://arxiv.org/abs/2502.09453"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/ArthurWalraven/quadratic-no-clash-teaching/blob/390bdb0f2e65104ff21b48f1a8429ed73cb2dcec/Quadratic.lean#L18",
+          "date": "2026-12-14",
+          "note": "Fabricio Benevides, Arthur da Cunha, Allen Ibiapina and Rafael Fernandes Moura give a separate formal construction. Every concept requires quadratically many examples. The earlier paper is credited separately.",
+          "date_source": "https://arxiv.org/abs/2612.21318v1"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Zhengbin Chen, Yunsen Liang and Xinyu Wang",
+          "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+          "source_url": "https://arxiv.org/abs/2612.20212v1"
+        }
       },
       "number": 448,
       "lean": {
@@ -40941,13 +41020,16 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
+        "solved": null,
         "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Huang–Liu–Liu v1 claims a finite unconstrained counterexample to full one-letter Marton optimality, including an explicit rational enlarged channel. This narrower claim is not an independently verified capacity solution. The current search found no result settling the full statement.",
+        "reviewed_on": "2026-12-20",
+        "reason": "Salek and Smith characterize the region by a stationary single-letter formula. Their construction allows auxiliary alphabets of unbounded size. The paper explicitly leaves open an effective bound on this size for a requested accuracy. We have not established that this meets the card’s exclusion of unevaluated limiting characterizations.",
         "area_at_review": "Coding and information theory",
-        "probability_solved_upper_bound": 0.05,
         "sources": [
+          {
+            "title": "Farzin Salek and Graeme Smith · A Single-Letter Characterization of the Broadcast Channel Capacity Region",
+            "url": "https://arxiv.org/abs/2612.20853v1"
+          },
           {
             "title": "Sub-optimality of Marton’s Inner Bound for the Two-Receiver Broadcast Channel",
             "url": "https://arxiv.org/abs/2608.19869v1"
@@ -41390,13 +41472,28 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-24",
-        "reason": "The validity of one unconditional linear inequality over all finite joint distributions is still recorded as open. Undecidability with conditional premises and undecidability of membership in the closure of the entropic cone address different decision problems.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-20",
+        "reason": "No. A machine and its input can be encoded in one homogeneous inequality with integer coefficients. The inequality holds for all joint laws of finite-valued variables exactly when the computation does not halt. Integer coefficients are a special case of the allowed rational coefficients. No conditional premises are needed.",
         "area_at_review": "Coding and information theory",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-12",
+        "date_basis": "The December 12 repository commit contains the dated paper, its source and the formal reduction. The later arXiv manuscript was submitted on December 15.",
+        "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+        "solution_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf",
         "sources": [
+          {
+            "title": "Ruiyang Chen · Undecidability of bag containment and linear information inequalities",
+            "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+          },
+          {
+            "title": "Theorem 2 and the formalization scope in Section 10",
+            "url": "https://arxiv.org/abs/2612.24918v1"
+          },
+          {
+            "title": "Lean declarations for entropy and query containment",
+            "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean"
+          },
           {
             "title": "Information Inequality Problem over Set Functions",
             "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
@@ -41413,7 +41510,19 @@
             "title": "On the recognition problem for limits of entropy functions",
             "url": "https://arxiv.org/abs/2509.06302"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean#L23",
+          "date": "2026-12-12",
+          "note": "Amplify.entropy_complete establishes co-r.e.-completeness for EncodedInequality.Valid. The integer tests suffice for the negative result with rational input.",
+          "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Ruiyang Chen",
+          "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+          "source_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+        }
       },
       "number": 241,
       "lean": {
@@ -43857,13 +43966,32 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Finite witness bounds are proposed for equivalence under combined semantics, a different target. The current search found no result settling the full statement.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-20",
+        "reason": "No. Containment is undecidable already for Boolean queries, where the answer is the multiplicity of the empty output tuple. Such queries are allowed on this card, so a decider here would solve that restricted problem. Reijo Jaakkola also supplied a direct Lean proof against the benchmark machine model.",
         "area_at_review": "Database theory and finite model theory",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-12",
+        "date_basis": "The December 12 repository commit contains the dated paper, its source and the formal reduction. The later arXiv manuscript was submitted on December 15.",
+        "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+        "solution_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf",
         "sources": [
+          {
+            "title": "Ruiyang Chen · Undecidability of bag containment and linear information inequalities",
+            "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+          },
+          {
+            "title": "Reijo Jaakkola · Proof against the TCS500 declaration",
+            "url": "https://github.com/ReijoJaakkola/ReijoJaakkola.github.io/blob/8fc5b8b906334d809d98173125695b61a042a1ed/cqc-lean/CQC/Final/Main.lean#L43"
+          },
+          {
+            "title": "Jaakkola · Manuscript",
+            "url": "https://github.com/ReijoJaakkola/ReijoJaakkola.github.io/blob/8fc5b8b906334d809d98173125695b61a042a1ed/cqc-lean/note.pdf"
+          },
+          {
+            "title": "Ruiyang Chen · Revised proof and formalization guide",
+            "url": "https://arxiv.org/abs/2612.24918v1"
+          },
           {
             "title": "Few Rows Tell Them Apart: Equivalence of Queries Mixing Set and Bag Semantics",
             "url": "https://arxiv.org/abs/2609.09978v1"
@@ -43876,7 +44004,19 @@
             "title": "Time to Move on: Querying without Nulls and Bags",
             "url": "https://arxiv.org/abs/2608.10863"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean#L26",
+          "date": "2026-12-12",
+          "note": "Amplify.main includes completeness for Boolean bag containment. The TCS500 review also compiled Jaakkola’s CQC.not_bagContainment on Lean 4.37.0-rc2 and replayed the 53 modules including the final type check. The result uses only propext, Classical.choice and Quot.sound.",
+          "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Ruiyang Chen",
+          "basis": "Chen’s dated manuscript contains both reductions. Jaakkola published a separate formal proof for the precise benchmark language on December 14.",
+          "source_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+        }
       },
       "number": 34,
       "lean": {
