@@ -271,5 +271,54 @@
     "date": "2026-07-27",
     "date_source": "https://arxiv.org/html/2607.23980v1",
     "note": "For the same strict event and means at most one, the proof gives the stronger finite-dimensional probability bound (n/(n+1))ⁿ, which is at least 1/e for every positive n."
+  },
+  "TCS-5773": {
+    "statement_sha256": "f3c3a95314720587218bb4a94b030c991dcdc2cf0862fb96a0e40969b12b778a",
+    "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/Statements/SkolemProblemProved.lean",
+    "date": "2026-12-13",
+    "date_source": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
+    "note": "SkolemProblemProof.theoremProved includes SkolemDecidable. Andrew Sutherland reports that all statement comparisons and kernel checks for this target passed on the original release. The linked file is the readable edition."
+  },
+  "TCS-0492": {
+    "statement_sha256": "e404106ac9b16d50d6c6600fc887a1420260277eb84bdb978e7b292919a63c28",
+    "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean#L26",
+    "date": "2026-12-12",
+    "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+    "note": "Amplify.main includes completeness for Boolean bag containment. The TCS500 review also compiled Jaakkola’s CQC.not_bagContainment on Lean 4.37.0-rc2 and replayed the 53 modules including the final type check. The result uses only propext, Classical.choice and Quot.sound."
+  },
+  "TCS-6608": {
+    "statement_sha256": "507400772b09a7238c291051fd0f166e0cfdea0bc33a65a82ef827bb3e3f55b3",
+    "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean#L23",
+    "date": "2026-12-12",
+    "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+    "note": "Amplify.entropy_complete establishes co-r.e.-completeness for EncodedInequality.Valid. The integer tests suffice for the negative result with rational input."
+  },
+  "TCS-2339": {
+    "statement_sha256": "e2bd970217b98528e4166e76cab5f0159fbd090e3fe06363d24009ac804fecea",
+    "url": "https://github.com/ArthurWalraven/quadratic-no-clash-teaching/blob/390bdb0f2e65104ff21b48f1a8429ed73cb2dcec/Quadratic.lean#L18",
+    "date": "2026-12-14",
+    "date_source": "https://arxiv.org/abs/2612.21318v1",
+    "note": "Fabricio Benevides, Arthur da Cunha, Allen Ibiapina and Rafael Fernandes Moura give a separate formal construction. Every concept requires quadratically many examples. The earlier paper is credited separately."
+  },
+  "TCS-0441": {
+    "statement_sha256": "55c07ca888313fdad7eedfe61b5d684e8cad10f34dd83e70e7922f7ce8dfee0c",
+    "url": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/220504b0ffce7c69818164b97cac07d4a76c7921/LogBound.lean#L271",
+    "date": "2026-12-13",
+    "date_source": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/commit/220504b0ffce7c69818164b97cac07d4a76c7921",
+    "note": "The all_large_strong integer bound gives an unbounded ratio of indispensable constraints to variables. The December 16 formalization also gives the asymptotic constants."
+  },
+  "TCS-3416": {
+    "statement_sha256": "00bb3a07c1218b48c7eeac8855fad87b890bb3d6b928612178c1059b2602e243",
+    "url": "https://arxiv.org/src/2612.22825v1/anc/lean.zip",
+    "date": "2026-12-14",
+    "date_source": "https://arxiv.org/abs/2612.22825v1",
+    "note": "The arXiv ancillary package proves common2 and the fixed-process implementation. A second proof, CommonTwoCheck.solves, directly targets AtlasA.Shared.TCS3416. Palomar verifies Tanaka’s standalone queue construction."
+  },
+  "TCS-0417": {
+    "statement_sha256": "21305ebaf2b41e250c38b2c23a79fbadc711b00b87977831be87eab178fef272",
+    "url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/TCS0417.lean#L121",
+    "date": "2026-12-14",
+    "date_source": "https://github.com/mglisse/math/commit/8e3808ce7c1b7f516a86aa4c46e7d756fe49d938",
+    "note": "Atlas500.B.tcs0417_yes uses the benchmark module GroupB.Continuous unchanged and derives its conclusion from Voronoi.line_voronoi_upper. We compared the source against the statement without running a local replay."
   }
 }

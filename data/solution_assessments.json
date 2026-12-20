@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-20",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -858,11 +858,15 @@
       "search_query": "Primitive words and context-freeness new result theorem conjecture 2026"
     },
     "TCS-0300": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "See-Saw Theorem 1 achieves \\(O(\\log n(\\log\\log n)^3)\\) at constant slack, while the recorded general randomized lower bound is \\(\\Omega(\\log n)\\). The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. Set the slack parameter in Theorem 1 to one. Starting empty, at most n items occupy 2n slots and the expected amortized movement cost is O(log n) per insertion or deletion against a fixed update sequence. Charging a constant for the update itself preserves the claimed total bound.",
       "sources": [
+        {
+          "title": "Optimal List Labeling",
+          "url": "https://hexagonmath.org/2612.02563v1"
+        },
         {
           "title": "Nearly Optimal List Labeling",
           "url": "https://arxiv.org/abs/2405.00807"
@@ -873,7 +877,17 @@
         }
       ],
       "area_at_review": "Data structures",
-      "search_query": "Logarithmic randomized online labeling new result theorem conjecture 2026"
+      "search_query": "Logarithmic randomized online labeling new result theorem conjecture 2026",
+      "public_date": "2026-12-16",
+      "solution_url": "https://hexagonmath.org/2612.02563v1",
+      "date_source": "https://hexagonmath.org/2612.02563v1",
+      "date_basis": "Hexagon dates the first public version to 2026-12-16 UTC.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Michael A. Bender, Alex Conway, Hanna Komlós, Michal Koucký, William Kuszmaul and Michael E. Saks",
+        "basis": "The six authors describe an algorithm developed from their research notes in conversation with GPT, with GPT and Claude assisting in the write-up.",
+        "source_url": "https://hexagonmath.org/2612.02563v1"
+      }
     },
     "TCS-0318": {
       "solved": false,
@@ -1096,11 +1110,27 @@
       "search_query": "Polygon visibility graph recognition new result theorem conjecture 2026"
     },
     "TCS-0417": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The quadratic diagram bound is proved for lines on a particular surface with geometric restrictions. Arbitrary regular line configurations remain outside that result.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. For every ε > 0 the number of connected components of exact nearest-line strata is Oε(n^(2+ε)), including unbounded components. The proof covers arbitrary lines. The benchmark comparison maps its representatives injectively into the counted features, so imposing regularity preserves the bound.",
       "sources": [
+        {
+          "title": "Voronoi diagrams of lines in three dimensions",
+          "url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/README.md"
+        },
+        {
+          "title": "Proof of the published TCS500 declaration",
+          "url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/TCS0417.lean#L121"
+        },
+        {
+          "title": "Guide to the geometric argument",
+          "url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/GUIDE.tex"
+        },
+        {
+          "title": "Marc Glisse · TCS500 submission",
+          "url": "https://github.com/vaclavrozhon/TCS500/issues/7"
+        },
         {
           "title": "Quadratic Complexity of Voronoi Diagrams in $\\mathbb{R}^3$ for Lines in a Single Ruling of a Regulus",
           "url": "https://arxiv.org/abs/2608.27114"
@@ -1111,7 +1141,17 @@
         }
       ],
       "area_at_review": "Computational geometry and metric spaces",
-      "search_query": "Near-quadratic Voronoi complexity of lines in three dimensions new result theorem conjecture 2026"
+      "search_query": "Near-quadratic Voronoi complexity of lines in three dimensions new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/README.md",
+      "date_source": "https://github.com/mglisse/math/commit/8e3808ce7c1b7f516a86aa4c46e7d756fe49d938",
+      "date_basis": "Glisse posted the manuscript and Lean sources on December 14 and updated the comparison file the same day.",
+      "attribution": {
+        "group": "academic",
+        "credit": "GPT-6.3-Astra, published by Marc Glisse",
+        "basis": "The manuscript explicitly credits GPT-6.3-Astra. Marc Glisse published the files and submitted the comparison. The public record does not identify a lab-directed project.",
+        "source_url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/README.md"
+      }
     },
     "TCS-0427": {
       "solved": false,
@@ -1136,11 +1176,23 @@
       "search_query": "homeomorphism problem compact triangulated 3-manifolds polynomial certificates NP Schleimer Jackson 2026"
     },
     "TCS-0441": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-08",
-      "reason": "The October 2026 preprint proves an O(n^{4/3}) upper bound for this five-tuple predicate and discusses the remaining linear question.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. There are instances on n variables with order n log n / log log n constraints, each with a private witness. Removing any one constraint admits its witness as a new solution. The predicate consists of exactly the five nonidentity permutations on the card.",
       "sources": [
+        {
+          "title": "BCK non-redundancy is not linear",
+          "url": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/690fc55ba8ea65151879bbd76f1f1ee1ec91ff0f/bck-is-not-linear.md"
+        },
+        {
+          "title": "Superlinear lower bounds for BCK and BoolBCK non-redundancy",
+          "url": "https://hexagonmath.org/2612.02819v1"
+        },
+        {
+          "title": "Real-valued asymptotic bounds in Lean",
+          "url": "https://github.com/a1gaoshanlaiyige/math-research-notes/blob/92b901ac954a8ddaae78a10a2baea3fa4357868f/third-look/RealBounds.lean#L194"
+        },
         {
           "title": "Redundancy Is All You Need",
           "url": "https://arxiv.org/html/2411.03451v1#S7.SS1"
@@ -1151,7 +1203,17 @@
         }
       ],
       "area_at_review": "Constraint satisfaction",
-      "search_query": "Linear non-redundancy for the BCK predicate 2026 results"
+      "search_query": "Linear non-redundancy for the BCK predicate 2026 results",
+      "public_date": "2026-12-13",
+      "solution_url": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/690fc55ba8ea65151879bbd76f1f1ee1ec91ff0f/bck-is-not-linear.md",
+      "date_source": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/commit/690fc55ba8ea65151879bbd76f1f1ee1ec91ff0f",
+      "date_basis": "The original manuscript and the formal construction were posted on December 13. The shorter proof appeared on Hexagon on December 16.",
+      "attribution": {
+        "group": "academic",
+        "credit": "a1gaoshanlaiyige",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://github.com/a1gaoshanlaiyige/bck-nonredundancy/blob/690fc55ba8ea65151879bbd76f1f1ee1ec91ff0f/bck-is-not-linear.md"
+      }
     },
     "TCS-0465": {
       "solved": true,
@@ -1252,9 +1314,17 @@
     "TCS-0488": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Mengel and Romashchenko explicitly retain general entropic-bound computability as unknown while obtaining new results for acyclic constraints and projections. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-20",
+      "reason": "Undecidability of exact validity for an unrestricted linear entropy inequality does not by itself settle approximation of the optimum under degree constraints. In particular, deciding an exact sign is stronger than producing approximations with a prescribed positive error.",
       "sources": [
+        {
+          "title": "Ruiyang Chen · Universal linear images of entropy and rank cones",
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/universal-images/paper.pdf"
+        },
+        {
+          "title": "Ruiyang Chen · Undecidability of bag containment and linear information inequalities",
+          "url": "https://arxiv.org/abs/2612.24918v1"
+        },
         {
           "title": "Size Bounds for CQs Under Acyclic Constraints",
           "url": "https://arxiv.org/abs/2608.26775v1"
@@ -1296,11 +1366,31 @@
       }
     },
     "TCS-0492": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Finite witness bounds are proposed for equivalence under combined semantics, a different target. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. Containment is undecidable already for Boolean queries, where the answer is the multiplicity of the empty output tuple. Such queries are allowed on this card, so a decider here would solve that restricted problem. Reijo Jaakkola also supplied a direct Lean proof against the benchmark machine model.",
       "sources": [
+        {
+          "title": "Ruiyang Chen · Undecidability of bag containment and linear information inequalities",
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+        },
+        {
+          "title": "Reijo Jaakkola · Proof against the TCS500 declaration",
+          "url": "https://github.com/ReijoJaakkola/ReijoJaakkola.github.io/blob/8fc5b8b906334d809d98173125695b61a042a1ed/cqc-lean/CQC/Final/Main.lean#L43"
+        },
+        {
+          "title": "Jaakkola · Manuscript",
+          "url": "https://github.com/ReijoJaakkola/ReijoJaakkola.github.io/blob/8fc5b8b906334d809d98173125695b61a042a1ed/cqc-lean/note.pdf"
+        },
+        {
+          "title": "Ruiyang Chen · Revised proof and formalization guide",
+          "url": "https://arxiv.org/abs/2612.24918v1"
+        },
+        {
+          "title": "Proof submission and build details",
+          "url": "https://github.com/vaclavrozhon/TCS500/issues/6"
+        },
         {
           "title": "Few Rows Tell Them Apart: Equivalence of Queries Mixing Set and Bag Semantics",
           "url": "https://arxiv.org/abs/2609.09978v1"
@@ -1315,7 +1405,17 @@
         }
       ],
       "area_at_review": "Database theory and finite model theory",
-      "search_query": "Conjunctive-query containment under bag semantics new result theorem conjecture 2026"
+      "search_query": "Conjunctive-query containment under bag semantics new result theorem conjecture 2026",
+      "public_date": "2026-12-12",
+      "solution_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf",
+      "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+      "date_basis": "The December 12 repository commit contains the dated paper, its source and the formal reduction. The later arXiv manuscript was submitted on December 15.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Ruiyang Chen",
+        "basis": "Chen’s dated manuscript contains both reductions. Jaakkola published a separate formal proof for the precise benchmark language on December 14.",
+        "source_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+      }
     },
     "TCS-0494": {
       "solved": false,
@@ -1526,11 +1626,15 @@
       "search_query": "Efficient characterization of instance-optimal identity testing new result theorem conjecture 2026"
     },
     "TCS-0673": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-01",
-      "reason": "Hu and Simchi-Levi prove local convergence at nondegenerate calm local minimax points. Their global guarantee assumes every stationary point is nondegenerate and a calm local minimax point exists. This card requires soundness of finite limits on every objective with a Lipschitz gradient.",
+      "solved": true,
+      "probability_solved": 0.97,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. Theorem 10 gives a deterministic gradient method with the supplied Lipschitz bound. Every convergent run ends at a strict local minimax point and every such point attracts a neighborhood. Each round produces two iterates with finitely many gradient queries and arithmetic operations. This is stronger than the almost-everywhere requirement.",
       "sources": [
+        {
+          "title": "First-Order Convergence to Local Minimax Points",
+          "url": "https://arxiv.org/abs/2612.22308v1"
+        },
         {
           "title": "Beyond Second-Order Stationarity: Finding Local Minimax Points with Gradient and Comparison Oracles",
           "url": "https://arxiv.org/abs/2611.38362v1"
@@ -1549,7 +1653,17 @@
         }
       ],
       "area_at_review": "Optimization and numerics",
-      "search_query": "first order local minimax all stationary points nondegenerate calm gradient comparison Hu Simchi-Levi November 2026"
+      "search_query": "first order local minimax all stationary points nondegenerate calm gradient comparison Hu Simchi-Levi November 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://arxiv.org/abs/2612.22308v1",
+      "date_source": "https://arxiv.org/abs/2612.22308v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-14.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Yixuan Chen, Kangning Cui, Jeonseong Kim and Wei Tang",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.22308v1"
+      }
     },
     "TCS-0687": {
       "solved": true,
@@ -2014,9 +2128,13 @@
     "TCS-1004": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Servedio and Tan give stronger relative-error counting algorithms for read-k DNFs, with complexity depending on the occurrence bound. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-20",
+      "reason": "The December counting algorithm gives additive accuracy inverse-polylogarithmic in the input size. A DNF can have exponentially small positive acceptance probability. The additive estimate does not provide the required relative approximation for those inputs.",
       "sources": [
+        {
+          "title": "Polynomial-Time Deterministic Approximate Counting and Improved Fourier Concentration for DNFs",
+          "url": "https://hexagonmath.org/2612.02266v1"
+        },
         {
           "title": "Pseudorandomness for read-k DNF formulas",
           "url": "https://www.cs.columbia.edu/~rocco/Public/read-k.pdf"
@@ -2524,11 +2642,23 @@
       }
     },
     "TCS-2339": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "New graph-class theorems confirm special cases, while greedy-construction lower bounds do not refute the conjecture.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. For arbitrarily large VC dimension d, every concept in the constructed finite class needs at least a constant times d² labeled examples to distinguish it. Even the first step of recursive teaching therefore exceeds any universal linear bound.",
       "sources": [
+        {
+          "title": "Quadratic Lower Bound for Recursive Teaching Dimension of Finite VC Classes",
+          "url": "https://arxiv.org/abs/2612.20212v1"
+        },
+        {
+          "title": "Benevides, da Cunha, Ibiapina and Moura · A second construction with Lean proofs",
+          "url": "https://arxiv.org/abs/2612.21318v1"
+        },
+        {
+          "title": "Quadratic.main · Formal construction and lower bound",
+          "url": "https://github.com/ArthurWalraven/quadratic-no-clash-teaching/blob/390bdb0f2e65104ff21b48f1a8429ed73cb2dcec/Quadratic.lean#L18"
+        },
         {
           "title": "Lower Bounds for Greedy Teaching Set Constructions",
           "url": "https://arxiv.org/abs/2505.03223"
@@ -2543,7 +2673,17 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "Recursive teaching dimension conjecture new result theorem conjecture 2026"
+      "search_query": "Recursive teaching dimension conjecture new result theorem conjecture 2026",
+      "public_date": "2026-12-12",
+      "solution_url": "https://arxiv.org/abs/2612.20212v1",
+      "date_source": "https://arxiv.org/abs/2612.20212v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-12.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Zhengbin Chen, Yunsen Liang and Xinyu Wang",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.20212v1"
+      }
     },
     "TCS-2753": {
       "solved": true,
@@ -2662,11 +2802,31 @@
       "search_query": "Efficient learning of well-separated Gaussian mixtures new result theorem conjecture 2026"
     },
     "TCS-3416": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Published strong-linearizability impossibilities establish a different consistency boundary and do not rule out an ordinary linearizable wait-free queue.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. For n processes, a deterministic algorithm implements an exact wait-free queue with O(n) steps per call using registers and test-and-set bits. Any process can enqueue or dequeue. The order of overlapping calls may depend on later events, as ordinary linearizability permits. Toru Tanaka also supplies a direct proof against the TCS500 declaration.",
       "sources": [
+        {
+          "title": "The FIFO Queue Is in Common2",
+          "url": "https://arxiv.org/abs/2612.22825v1"
+        },
+        {
+          "title": "Toru Tanaka · Wait-free FIFO queues from registers and test-and-set",
+          "url": "https://hexagonmath.org/2612.02981v1"
+        },
+        {
+          "title": "Tanaka · Check against AtlasA.Shared.TCS3416",
+          "url": "https://github.com/tomato414941/truth-mines/blob/ecdf5b842fadd8c0838d3d60b77165b2375c49c7/papers/common-two-queue/external-check.md#L654"
+        },
+        {
+          "title": "Palomar · Separate verification of Tanaka’s queue construction",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000050&version=1"
+        },
+        {
+          "title": "TCS500 submission",
+          "url": "https://github.com/vaclavrozhon/TCS500/issues/8"
+        },
         {
           "title": "Impossibility Results for Strong Linearizability: The Difficulty of Consistent Refereeing",
           "url": "https://doi.org/10.1145/3796701.3815906"
@@ -2681,7 +2841,17 @@
         }
       ],
       "area_at_review": "Distributed, parallel and sublinear algorithms",
-      "search_query": "Wait-free exact FIFO queues in Common_2 new result theorem conjecture 2026"
+      "search_query": "Wait-free exact FIFO queues in Common_2 new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://arxiv.org/abs/2612.22825v1",
+      "date_source": "https://arxiv.org/abs/2612.22825v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-14.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Laxman Dhulipala, Matěj Kripner and Goran Žužić",
+        "basis": "The arXiv authors describe human-directed AI work. Tanaka’s separate repository followed on December 15 and includes the direct TCS500 comparison.",
+        "source_url": "https://arxiv.org/abs/2612.22825v1"
+      }
     },
     "TCS-3678": {
       "solved": false,
@@ -2706,11 +2876,15 @@
       "search_query": "Polynomial-time tractability testing for core crisp CSP languages new result theorem conjecture 2026"
     },
     "TCS-3691": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The full version retains the question and explicitly displays the iid-order finite-VC sample complexity following Theorem 5.3. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.97,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. Theorem 1.1 uses total variation, the maximum incoming row sum, a common marginal and measurability of the uniform deviation on the full product space. It proves the stated VC bound with a constant proportional to 1/√(1−a), without a factor depending on the class size.",
       "sources": [
+        {
+          "title": "Uniform Convergence for VC Classes under Dobrushin Dependence",
+          "url": "https://arxiv.org/abs/2612.24970v1"
+        },
         {
           "title": "Learning from Weakly Dependent Data under Dobrushin’s Condition",
           "url": "https://arxiv.org/abs/1906.09247"
@@ -2721,7 +2895,17 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "Uniform convergence under Dobrushin dependence new result theorem conjecture 2026"
+      "search_query": "Uniform convergence under Dobrushin dependence new result theorem conjecture 2026",
+      "public_date": "2026-12-15",
+      "solution_url": "https://arxiv.org/abs/2612.24970v1",
+      "date_source": "https://arxiv.org/abs/2612.24970v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-15.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Zhengbin Chen, Yunsen Liang and Xinyu Wang",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.24970v1"
+      }
     },
     "TCS-3709": {
       "solved": false,
@@ -2830,11 +3014,23 @@
       "search_query": "Planar graphs from local neighborhoods new result theorem conjecture 2026"
     },
     "TCS-4524": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Recovered the exact unique-decoding target, specified the infinitely-many-blocklength convention and rounding, audited the numerical tolerance, and checked later results within a bounded search. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-20",
+      "reason": "The threshold is √2 − 1. Hamai proves subexponential code size even at the threshold, with the deletion budget rounded down. The earlier construction of Bukh, Guruswami and Håstad gives positive rate for every strictly smaller fraction. Together these identify the supremum exactly.",
       "sources": [
+        {
+          "title": "The zero-rate threshold for adversarial binary deletions",
+          "url": "https://arxiv.org/abs/2612.22047v1"
+        },
+        {
+          "title": "Bukh, Guruswami and Håstad · An improved bound on the fraction of correctable deletions",
+          "url": "https://arxiv.org/abs/1507.01719"
+        },
+        {
+          "title": "Hamai · Lean proof of the converse only",
+          "url": "https://arxiv.org/src/2612.22047v1/anc/Review.lean"
+        },
         {
           "title": "The zero-rate threshold for adversarial bit-deletions is less than \\(1/2\\)",
           "url": "https://arxiv.org/abs/2106.05250v2"
@@ -2849,7 +3045,17 @@
         }
       ],
       "area_at_review": "Coding and information theory",
-      "search_query": "Positive-rate binary codes against adversarial deletions new result theorem conjecture 2026"
+      "search_query": "Positive-rate binary codes against adversarial deletions new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://arxiv.org/abs/2612.22047v1",
+      "date_source": "https://arxiv.org/abs/2612.22047v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-14.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Rikuya Hamai",
+        "basis": "Hamai credits ChatGPT with the new converse and Lean files. The matching construction is by Bukh, Guruswami and Håstad.",
+        "source_url": "https://arxiv.org/abs/2612.22047v1"
+      }
     },
     "TCS-4592": {
       "solved": false,
@@ -3656,11 +3862,31 @@
       "search_query": "Small Implicit Graph Conjecture new result theorem conjecture 2026"
     },
     "TCS-5773": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-08",
-      "reason": "On December 7, Levent Alpöge announced joint work with an unnamed collaborator, assisted by Claude. The released Lean statement asserts decidability for integer recurrences of arbitrary order. Its SkolemDecidable conjunct covers this card after reversing the coefficient list to match the order of the recurrence. The public file SkolemProblem.lean ends with a proof placeholder (sorry). The December 8 review found no public proof of that assertion.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. One computable procedure decides whether an integer recurrence ever vanishes, with no bound on its order and no restriction on repeated roots. Reverse the coefficient list to match recStep, keep the initial values in order and reject malformed inputs before running the procedure. The same proof gives a finite description of the entire zero set.",
       "sources": [
+        {
+          "title": "SkolemProblem · Original proof, statement and verification by Andrew Sutherland",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved"
+        },
+        {
+          "title": "Readable Lean proof of SkolemProblem.Statement",
+          "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/03-effective-mordell-skolem-ridout/src/Statements/SkolemProblemProved.lean"
+        },
+        {
+          "title": "Original Lean definitions and statement",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/logs/SkolemProblem.lean"
+        },
+        {
+          "title": "Original proof archives",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html"
+        },
+        {
+          "title": "Wenjie Jian and Kun He · Decidability of the Skolem Problem for Integer Linear Recurrence Sequences",
+          "url": "https://arxiv.org/abs/2612.20482v1"
+        },
         {
           "title": "A Survey of the Skolem and Positivity Problems for Linear Recurrence Sequences",
           "url": "https://people.mpi-sws.org/~joel/publications/skolem_and_positivity_survey26.pdf"
@@ -3683,7 +3909,17 @@
         }
       ],
       "area_at_review": "Semantics, logic and verification",
-      "search_query": "Skolem problem new result theorem conjecture 2026"
+      "search_query": "Skolem problem new result theorem conjecture 2026",
+      "public_date": "2026-12-13",
+      "solution_url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
+      "date_source": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
+      "date_basis": "The December 7 release had declarations only. Sutherland received the proofs on December 12. His public project report dated December 13 links the proof archives and the verification logs. The readable edition followed on December 16.",
+      "attribution": {
+        "group": "ai_lab",
+        "credit": "Levent Alpöge, an anonymous collaborator and Claude",
+        "basis": "Sutherland attributes the released files to Alpöge, an anonymous collaborator and Claude. The verification is credited separately to Sutherland.",
+        "source_url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved"
+      }
     },
     "TCS-5793": {
       "solved": false,
@@ -3752,11 +3988,23 @@
       "search_query": "Decidability of stochastic resolvability for omega-automata new result theorem conjecture 2026"
     },
     "TCS-5892": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "A preprint claims a global-error amortization characterization and relation counterexamples, while retaining a total-function question. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.92,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. Theorem 1 constructs total Boolean functions whose block cost divided by the number of copies times their single-copy cost tends to zero. The public-coin protocol caps communication on every execution and recovers the whole output vector with worst-case error tending to zero. This defeats any constant uniform over functions and block lengths.",
       "sources": [
+        {
+          "title": "Uniform direct sum fails for total Boolean functions in randomized communication",
+          "url": "https://hexagonmath.org/2612.04917v1"
+        },
+        {
+          "title": "Paper, finite checks and scope of the Lean certificate",
+          "url": "https://doi.org/10.5281/zenodo.25455783"
+        },
+        {
+          "title": "Scope of the finite Lean checks",
+          "url": "https://github.com/shiwei-math/total-boolean-uniform-direct-sum-disproof/blob/main/lean/LEAN_SCOPE.md"
+        },
         {
           "title": "Zero-error information equals amortized communication complexity",
           "url": "https://arxiv.org/abs/2608.04141"
@@ -3771,7 +4019,17 @@
         }
       ],
       "area_at_review": "Communication complexity and Boolean function analysis",
-      "search_query": "Constant-factor randomized direct sums for total Boolean functions new result theorem conjecture 2026"
+      "search_query": "Constant-factor randomized direct sums for total Boolean functions new result theorem conjecture 2026",
+      "public_date": "2026-12-20",
+      "solution_url": "https://hexagonmath.org/2612.04917v1",
+      "date_source": "https://hexagonmath.org/2612.04917v1",
+      "date_basis": "Hexagon dates the first public version to 2026-12-20 UTC.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Shiwei Chen",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://hexagonmath.org/2612.04917v1"
+      }
     },
     "TCS-5902": {
       "solved": false,
@@ -5464,9 +5722,21 @@
     "TCS-6565": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The new survey retains general positivity as open and gives a concrete order-ten example whose positivity is unsettled. It also presents a reduction from order-five Skolem to positivity of simple order-ten sequences. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-20",
+      "reason": "The verified SkolemPositivity result covers simple recurrences and several other classes. The positivity decision in SkolemProblem requires a separable characteristic polynomial with nonzero constant coefficient. This card permits repeated roots and unrestricted order. Deciding whether a term is zero does not decide whether some term is negative.",
       "sources": [
+        {
+          "title": "Verified statements for restricted positivity problems",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemPositivityProved"
+        },
+        {
+          "title": "Lean definitions of the restricted classes",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/logs/SkolemPositivity.lean"
+        },
+        {
+          "title": "Effective Noncancellation and Positivity for Simple Linear Recurrences",
+          "url": "https://arxiv.org/abs/2612.20630v1"
+        },
         {
           "title": "A Survey of the Skolem and Positivity Problems for Linear Recurrence Sequences",
           "url": "https://people.mpi-sws.org/~joel/publications/skolem_and_positivity_survey26abs.html"
@@ -5792,8 +6062,8 @@
     "TCS-6577": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-11-27",
-      "reason": "Rajaraman’s July lower bound grows as d^(5/4)√(T/log(ed)). The hard functions are bounded on the unit ball. Gaussian offsets can be sampled before play, clipped and absorbed into legal convex losses on [0,1], at a cost of order √log T. At T = d⁴ the resulting lower bound exceeds d√T times any fixed power of log(d+T). The proposed bound is therefore false.",
+      "reviewed_on": "2026-12-20",
+      "reason": "Rajaraman’s July lower bound grows as d^(5/4)√(T/log(ed)). The hard functions are bounded on the unit ball. Gaussian offsets can be sampled before play, clipped and absorbed into legal convex losses on [0,1], at a cost of order √log T. At T = d⁴ the resulting lower bound exceeds d√T times any fixed power of log(d+T). The proposed bound is therefore false. The concurrent work of mt0-svg gives polynomial-time upper bounds and a lower bound against adaptive adversaries. The latter uses a different adversary model.",
       "sources": [
         {
           "title": "The Price of Hidden Curvature: A Lower Bound for Bandit Convex Optimization",
@@ -5806,6 +6076,18 @@
         {
           "title": "Adversarial Bandit Convex Optimization with d^{3/2}√n Regret",
           "url": "https://arxiv.org/abs/2611.33531v1"
+        },
+        {
+          "title": "mt0-svg · Optimal regret for adversarial bandit convex optimisation in polynomial time",
+          "url": "https://doi.org/10.5281/zenodo.24115413"
+        },
+        {
+          "title": "Lean proofs and scope of the computational bounds",
+          "url": "https://github.com/mt0-svg/adversarial-bco"
+        },
+        {
+          "title": "He and Zhang · Further results on bandit convex optimization",
+          "url": "https://arxiv.org/abs/2612.04942"
         },
         {
           "title": "Logarithmic High-Probability Regret for Online Convex Optimization with Two-Point Bandit Feedback",
@@ -6530,11 +6812,23 @@
       "search_query": "Capacity of the two-user Gaussian interference channel new result theorem conjecture 2026"
     },
     "TCS-6608": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-24",
-      "reason": "The validity of one unconditional linear inequality over all finite joint distributions is still recorded as open. Undecidability with conditional premises and undecidability of membership in the closure of the entropic cone address different decision problems.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. A machine and its input can be encoded in one homogeneous inequality with integer coefficients. The inequality holds for all joint laws of finite-valued variables exactly when the computation does not halt. Integer coefficients are a special case of the allowed rational coefficients. No conditional premises are needed.",
       "sources": [
+        {
+          "title": "Ruiyang Chen · Undecidability of bag containment and linear information inequalities",
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+        },
+        {
+          "title": "Theorem 2 and the formalization scope in Section 10",
+          "url": "https://arxiv.org/abs/2612.24918v1"
+        },
+        {
+          "title": "Lean declarations for entropy and query containment",
+          "url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/supplements/entropy/lean/Amplify/Complete.lean"
+        },
         {
           "title": "Information Inequality Problem over Set Functions",
           "url": "https://doi.org/10.4230/LIPIcs.ICDT.2024.19"
@@ -6553,7 +6847,17 @@
         }
       ],
       "area_at_review": "Coding and information theory",
-      "search_query": "unconditional linear entropy inequality decidability finite-valued random variables 2026 conditional almost entropic cone"
+      "search_query": "unconditional linear entropy inequality decidability finite-valued random variables 2026 conditional almost entropic cone",
+      "public_date": "2026-12-12",
+      "solution_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf",
+      "date_source": "https://github.com/Crykkkk/math/commit/3075afae29b43fb649e9905bd6183f7265a6246b",
+      "date_basis": "The December 12 repository commit contains the dated paper, its source and the formal reduction. The later arXiv manuscript was submitted on December 15.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Ruiyang Chen",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://github.com/Crykkkk/math/blob/3075afae29b43fb649e9905bd6183f7265a6246b/preprints/bag-containment/paper.pdf"
+      }
     },
     "TCS-6611": {
       "solved": true,
@@ -7302,9 +7606,13 @@
     "TCS-6640": {
       "solved": false,
       "probability_solved": 0.04,
-      "reviewed_on": "2026-11-23",
-      "reason": "The additive hardness result concerns polynomial-time computation under a complexity assumption. It leaves the literal, unconditional existence of the randomized algorithm dependent on an unresolved class containment.",
+      "reviewed_on": "2026-12-20",
+      "reason": "A growing additive gap between the configuration LP and the integral optimum rules out constant-error rounding relative to that LP. This card compares an algorithm with the integral optimum itself. The gap does not preclude such an algorithm.",
       "sources": [
+        {
+          "title": "Slot trees and the additive configuration gap in bin packing",
+          "url": "https://arxiv.org/abs/2612.24601v1"
+        },
         {
           "title": "Additive hardness and unbounded configuration gaps in bin packing",
           "url": "https://github.com/openai/math/blob/main/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf"
@@ -7716,11 +8024,15 @@
       }
     },
     "TCS-6660": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Gurjar and coauthors publish quasipolynomial-time derandomization of several matroid-based kernels, distinguishing those results from the unrestricted Edge Multiway Cut size question. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.97,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. Theorem 1.2 gives a deterministic polynomial-time reduction to Edge Multiway Cut with O(k⁶) vertices and edges, independent of the number of terminals. Relabeling the vertices and capping the deletion budget by the edge count gives polynomial encoding length. A deterministic kernel succeeds on every random tape.",
       "sources": [
+        {
+          "title": "Polynomial-Size Multicut-Mimicking Networks and Polynomial Kernels for Edge Multiway Cut and Edge Multicut",
+          "url": "https://arxiv.org/abs/2612.22821v1"
+        },
         {
           "title": "Quasipolynomial-Time Deterministic Kernelization and (Gammoid) Representation",
           "url": "https://doi.org/10.4230/LIPIcs.MFCS.2025.54"
@@ -7731,7 +8043,17 @@
         }
       ],
       "area_at_review": "Parameterized and exact algorithms",
-      "search_query": "Polynomial kernel for Edge Multiway Cut new result theorem conjecture 2026"
+      "search_query": "Polynomial kernel for Edge Multiway Cut new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://arxiv.org/abs/2612.22821v1",
+      "date_source": "https://arxiv.org/abs/2612.22821v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-14.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Zimo Sheng and Mingyu Xiao",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.22821v1"
+      }
     },
     "TCS-6662": {
       "solved": false,
@@ -7806,11 +8128,15 @@
       }
     },
     "TCS-6665": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Huang–Liu–Liu v1 claims a finite unconstrained counterexample to full one-letter Marton optimality, including an explicit rational enlarged channel. This narrower claim is not an independently verified capacity solution. The current search found no result settling the full statement.",
+      "solved": null,
+      "probability_solved": null,
+      "reviewed_on": "2026-12-20",
+      "reason": "Salek and Smith characterize the region by a stationary single-letter formula. Their construction allows auxiliary alphabets of unbounded size. The paper explicitly leaves open an effective bound on this size for a requested accuracy. We have not established that this meets the card’s exclusion of unevaluated limiting characterizations.",
       "sources": [
+        {
+          "title": "Farzin Salek and Graeme Smith · A Single-Letter Characterization of the Broadcast Channel Capacity Region",
+          "url": "https://arxiv.org/abs/2612.20853v1"
+        },
         {
           "title": "Sub-optimality of Marton’s Inner Bound for the Two-Receiver Broadcast Channel",
           "url": "https://arxiv.org/abs/2608.19869v1"
@@ -8838,9 +9164,17 @@
     "TCS-7035": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Dirks, Gerhard, Grobler, Mouawad and Siebertz explicitly retain the general parameter-dependence gap while obtaining data reductions for restricted digraph classes. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-20",
+      "reason": "Lee gives a deterministic running time with exponent k log* k + O(k). This improves on factorial dependence, but log* k is unbounded, so this estimate does not give a fixed constant times k in the exponent.",
       "sources": [
+        {
+          "title": "Jongseo Lee · A Nearly Single-Exponential Algorithm for Directed Feedback Vertex Set",
+          "url": "https://hexagonmath.org/2612.01896v1"
+        },
+        {
+          "title": "Breaking the factorial barrier for Directed Feedback Vertex Set",
+          "url": "https://arxiv.org/abs/2612.23251v1"
+        },
         {
           "title": "Data reduction for directed feedback vertex set on graphs without long induced cycles",
           "url": "https://doi.org/10.1007/s00236-025-00490-2"
@@ -10186,11 +10520,19 @@
       "search_query": "Hu Song directed shortest paths nonnegative real comparison addition linear time November 2026"
     },
     "TCS-7264": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The October paper bounds the running time in terms of the magnitude of the largest constraint coefficient and the number of equality constraints in a bounded standard-form program. This leaves the card’s single-exponential dependence on the number of variables and polynomial dependence on the binary input length unresolved.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. Aggarwal and Morolia give a deterministic algorithm with single-exponential dependence on dimension. Luo’s mixed-integer algorithm also gives the stated bit bound by declaring every variable integral and using the feasibility case. Neither requires bounded coefficients beyond the input encoding.",
       "sources": [
+        {
+          "title": "Integer Programming in Deterministic 2^O(n) Time",
+          "url": "https://hexagonmath.org/2612.01866v1"
+        },
+        {
+          "title": "Jason Luo · Integer Programming in Deterministic Singly Exponential Time",
+          "url": "https://arxiv.org/abs/2612.22721v1"
+        },
         {
           "title": "Integer Programing: An Algorithm with Exponent Linear in the Dimension",
           "url": "https://arxiv.org/abs/2610.25955v2"
@@ -10209,7 +10551,17 @@
         }
       ],
       "area_at_review": "Optimization and numerics",
-      "search_query": "Single-exponential dependence on dimension for integer programming new result theorem conjecture 2026"
+      "search_query": "Single-exponential dependence on dimension for integer programming new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://hexagonmath.org/2612.01866v1",
+      "date_source": "https://hexagonmath.org/2612.01866v1",
+      "date_basis": "Hexagon dates the first public version to 2026-12-14 UTC.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Divesh Aggarwal and Aditya Morolia · Jason Luo",
+        "basis": "Two December 14 manuscripts give deterministic algorithms. The Hexagon paper lists Aggarwal and Morolia. Luo’s paper gives the bit bound for mixed-integer programs.",
+        "source_url": "https://hexagonmath.org/2612.01866v1"
+      }
     },
     "TCS-7265": {
       "solved": false,
@@ -10752,11 +11104,19 @@
       }
     },
     "TCS-7319": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-28",
-      "reason": "The published bounds for ordinary cumulative calibration error have different exponents. Dai and Fishelson give an explicit upper exponent 0.662942288. Dagan et al. give a lower exponent 0.54389.",
+      "solved": true,
+      "probability_solved": 0.96,
+      "reviewed_on": "2026-12-20",
+      "reason": "Section 6.3 gives an answer within 0.01. Put t = 2^8192 and let F(t) be the finite rational linear-program optimum defined there. Then (⌊log₂ F(t)⌋ + 51)/8192 has error at most 51/8192. Section 2 allows a preannounced finite prediction grid. The formula is finite but impractical to evaluate.",
       "sources": [
+        {
+          "title": "The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries",
+          "url": "https://arxiv.org/abs/2612.26869v1"
+        },
+        {
+          "title": "Formalized parts and computational certificates",
+          "url": "https://github.com/aSleepyTree/sequential-calibration-exponent"
+        },
         {
           "title": "Explicit Asymptotic Bounds for Sequential Calibration Beyond T^{2/3}",
           "url": "https://arxiv.org/abs/2610.07623"
@@ -10767,7 +11127,17 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "ordinary sequential binary calibration minimax expected cumulative error optimal exponent adaptive adversary November 2026"
+      "search_query": "ordinary sequential binary calibration minimax expected cumulative error optimal exponent adaptive adversary November 2026",
+      "public_date": "2026-12-16",
+      "solution_url": "https://arxiv.org/abs/2612.26869v1",
+      "date_source": "https://arxiv.org/abs/2612.26869v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-16.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Zhen Zou",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.26869v1"
+      }
     },
     "TCS-7321": {
       "solved": false,
@@ -11250,18 +11620,40 @@
       "search_query": "Asymptotically optimal algorithms for random three-dimensional assignment new result theorem conjecture 2026"
     },
     "TCS-7379": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Version 15 gives a quasi-polynomial high-probability exact algorithm for a distribution class containing uniform [0,1] costs. Earlier version headlines are not used as evidence of a polynomial-time resolution. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.92,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes, according to Theorem 1. The algorithm is exact on every input, using exhaustive search if capped enumeration fails. For independent uniform directed costs the fallback is rare enough to give a fixed polynomial time bound with probability tending to one. The bound uses additions, comparisons and integer bookkeeping.",
       "sources": [
+        {
+          "title": "Exact Asymmetric TSP in Polynomial Time with High Probability",
+          "url": "https://doi.org/10.5281/zenodo.25404983"
+        },
+        {
+          "title": "Revised proof with the cost model and fallback made explicit",
+          "url": "https://hexagonmath.org/2612.04605v1"
+        },
+        {
+          "title": "A separate expected-time algorithm",
+          "url": "https://hexagonmath.org/2612.04575v1"
+        },
         {
           "title": "Solving a Random Asymmetric TSP Exactly in Quasi-Polynomial Time w.h.p.",
           "url": "https://arxiv.org/abs/2308.02946v15"
         }
       ],
       "area_at_review": "Beyond worst-case and average-case analysis",
-      "search_query": "Polynomial-time exact optimization of random asymmetric TSP new result theorem conjecture 2026"
+      "search_query": "Polynomial-time exact optimization of random asymmetric TSP new result theorem conjecture 2026",
+      "public_date": "2026-12-19",
+      "solution_url": "https://doi.org/10.5281/zenodo.25404983",
+      "date_source": "https://api.datacite.org/dois/10.5281/zenodo.25404983",
+      "date_basis": "The record gives December 18 as the work date. The DOI registration is dated December 19 UTC. The December 20 Hexagon revision says the theorem statements are unchanged.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Ian D’Ambrosio",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://doi.org/10.5281/zenodo.25404983"
+      }
     },
     "TCS-7380": {
       "solved": true,
@@ -11652,11 +12044,15 @@
       "search_query": "Decidability of the nondeterministic tree-automaton index problem new result theorem conjecture 2026"
     },
     "TCS-7432": {
-      "solved": false,
-      "probability_solved": 0.04,
-      "reviewed_on": "2026-11-23",
-      "reason": "The original STACS decidability claim was subsequently qualified. The later specialist paper treats unrestricted satisfiability as open and proves fragments with restrictions on witnesses. Finite satisfiability is a separate question.",
+      "solved": true,
+      "probability_solved": 0.96,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. The paper decides unrestricted satisfiability in double-exponential space for two variables with equality and one designated transitive relation. Its undecidability result requires access to a relation together with its exact reflexive transitive closure, which this card does not provide.",
       "sources": [
+        {
+          "title": "Satisfiability in Two-Variable Logic with Transitivity and Transitive Closure",
+          "url": "https://arxiv.org/abs/2612.26503v1"
+        },
         {
           "title": "On two-variable first-order logic with a partial order",
           "url": "https://academic.oup.com/logcom/article/36/2/exaf068/8442300"
@@ -11667,7 +12063,17 @@
         }
       ],
       "area_at_review": "Semantics, logic and verification",
-      "search_query": "Satisfiability with two variables and one transitive relation new result theorem conjecture 2026"
+      "search_query": "Satisfiability with two variables and one transitive relation new result theorem conjecture 2026",
+      "public_date": "2026-12-16",
+      "solution_url": "https://arxiv.org/abs/2612.26503v1",
+      "date_source": "https://arxiv.org/abs/2612.26503v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-16.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Jakub Michaliszyn",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.26503v1"
+      }
     },
     "TCS-7437": {
       "solved": false,
@@ -11698,11 +12104,19 @@
       "search_query": "Polynomial-time integer programming with bounded subdeterminants new result theorem conjecture 2026"
     },
     "TCS-7439": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Letwin, Reis and Rothvoss announce an \\(O(n\\sqrt{\\log n})\\) flatness bound, which still falls short of a universal linear bound. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-20",
+      "reason": "Yes. The classical flatness theorem in this paper gives width at most 2n for a convex body whose interior contains no lattice point. This is the linear bound requested here. Wang and Xue give a second proof with the sharper upper bound 2n/(n+1)^(1/n).",
       "sources": [
+        {
+          "title": "Resolving the Subspace Flatness Conjecture",
+          "url": "https://arxiv.org/abs/2612.24261v1"
+        },
+        {
+          "title": "Jun Wang and Fei Xue · The flatness and subspace flatness conjectures",
+          "url": "https://arxiv.org/abs/2612.28987v1"
+        },
         {
           "title": "Strongly log-concave measures and lattices",
           "url": "https://arxiv.org/abs/2610.29238"
@@ -11713,14 +12127,28 @@
         }
       ],
       "area_at_review": "Optimization and numerics",
-      "search_query": "Linear bound in the flatness theorem new result theorem conjecture 2026"
+      "search_query": "Linear bound in the flatness theorem new result theorem conjecture 2026",
+      "public_date": "2026-12-15",
+      "solution_url": "https://arxiv.org/abs/2612.24261v1",
+      "date_source": "https://arxiv.org/abs/2612.24261v1",
+      "date_basis": "The Song–Zhang manuscript bears a November 10 date. The earliest public copy located is arXiv v1 on December 15. Wang and Xue submitted their proof on December 17.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Zhao Song and Xinzhi Zhang",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.24261v1"
+      }
     },
     "TCS-7447": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-08",
-      "reason": "Li et al. prove a separation involving variable accuracy. At fixed accuracy, a bound of the form (1/ε) raised to a constant times log C is polynomial in C. Li’s §5.4 motivates this fixed-accuracy question.",
+      "solved": true,
+      "probability_solved": 0.97,
+      "reviewed_on": "2026-12-20",
+      "reason": "No. At error 0.01 and failure probability 1/3, Corollary 1 gives families requiring H raised to a power of order log H / log log H episodes. They use binary actions, spanning capacity at most H and at most 2^H policies. The proposed polynomial would be only polynomial in H on these instances.",
       "sources": [
+        {
+          "title": "Spanning Capacity and the Quasipolynomial Cost of Proper Online Policy Learning",
+          "url": "https://arxiv.org/abs/2612.24588v1"
+        },
         {
           "title": "When is Agnostic Reinforcement Learning Statistically Tractable?",
           "url": "https://arxiv.org/abs/2310.06113"
@@ -11731,7 +12159,17 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "Fixed-accuracy proper online reinforcement learning with spanning capacity 2026 results"
+      "search_query": "Fixed-accuracy proper online reinforcement learning with spanning capacity 2026 results",
+      "public_date": "2026-12-15",
+      "solution_url": "https://arxiv.org/abs/2612.24588v1",
+      "date_source": "https://arxiv.org/abs/2612.24588v1",
+      "date_basis": "The arXiv submission history dates the first version containing this result to 2026-12-15.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Gaoyuan Li, Yunsen Liang, Hongqi Shan and Xinyu Wang",
+        "basis": "The authors of the linked research paper report this result. The credit follows the byline and research direction.",
+        "source_url": "https://arxiv.org/abs/2612.24588v1"
+      }
     },
     "TCS-7454": {
       "solved": false,
@@ -11964,9 +12402,13 @@
     "TCS-7508": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Anshelevich and coauthors analyze the best equilibrium and derive the general O(log k) guarantee. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-20",
+      "reason": "The new general upper bound grows as O(log log n). The card asks for a constant uniform in the size of the network.",
       "sources": [
+        {
+          "title": "An O(log log n) Price of Stability for General Undirected Shapley Network Design Games",
+          "url": "https://hexagonmath.org/2612.03959v1"
+        },
         {
           "title": "The Price of Stability for Network Design with Fair Cost Allocation",
           "url": "https://doi.org/10.1137/070680096"
