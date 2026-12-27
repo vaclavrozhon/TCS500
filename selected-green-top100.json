@@ -17544,11 +17544,15 @@
       "solution_assessment": {
         "solved": false,
         "probability_solved": null,
-        "reviewed_on": "2026-12-05",
-        "reason": "A deterministic subexponential algorithm now covers general graphs and returns a matching with the prescribed red-edge count. The best bound proved in this paper is superpolynomial. Deterministic polynomial time for every graph remains open.",
+        "reviewed_on": "2026-12-27",
+        "reason": "Ryuzaki finds all attainable red-edge counts in polynomial time when each nonadjacent pair has degree sum at least n − c for a fixed c. A second result applies to graphs passing a structural test. The question requires a deterministic polynomial bound for every graph. The general subexponential algorithm does not provide that bound.",
         "area_at_review": "Graph algorithms",
         "probability_solved_upper_bound": 0.05,
         "sources": [
+          {
+            "title": "Ryuzaki · Deterministic Exact Matching via Short Augmenting Paths",
+            "url": "https://hexagonmath.org/2612.04891v1"
+          },
           {
             "title": "Deterministic Exact Matching in Subexponential Time, December 2 arXiv version",
             "url": "https://arxiv.org/abs/2612.04427v1"
@@ -20114,11 +20118,15 @@
       "solution_assessment": {
         "solved": false,
         "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Černý–Seppelt connect general integer-circuit PIT to graph and weighted tree-automaton equivalence through logspace reductions. The current search found no result settling the full statement.",
+        "reviewed_on": "2026-12-27",
+        "reason": "Matoya’s Theorem 1 gives a deterministic polynomial-time identity test for determinants of affine matrices when the coefficient matrix of each variable has rank at most a fixed constant. The time bound depends on that constant. The question covers arbitrary integer arithmetic circuits, including circuits of exponential degree.",
         "area_at_review": "Algebraic computation",
         "probability_solved_upper_bound": 0.05,
         "sources": [
+          {
+            "title": "Matoya · A Deterministic Polynomial-Time Algorithm for Edmonds’ Problem with Bounded Coefficient Rank",
+            "url": "https://hexagonmath.org/2612.09187v1"
+          },
           {
             "title": "Homomorphism Indistinguishability, Multiplicity Automata Equivalence, and Polynomial Identity Testing",
             "url": "https://doi.org/10.4230/LIPIcs.STACS.2026.25"
