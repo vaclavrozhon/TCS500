@@ -342,11 +342,31 @@
       }
     },
     "TCS-0015": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Corollaries 3 and 4 give conditional near-linear and linear-size barriers for matrix natural proofs, with explicit transfer to Boolean circuits. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. For N = 2w · 2^w, test whether the 2^w words of 2w bits are pairwise distinct. Return that bit followed by N−1 zeros. At other lengths return all zeros. A single polynomial-time algorithm can recognize these lengths and compare every pair. Projecting the first output of any circuit costs no gates. Weis’s lower bound on the full binary basis exceeds every linear bound along these lengths.",
       "sources": [
+        {
+          "title": "Weis, The list-distinctness theorem behind ω = 9/4 implies superlinear Boolean circuit lower bounds",
+          "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf"
+        },
+        {
+          "title": "First public version of the circuit reduction",
+          "url": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53"
+        },
+        {
+          "title": "Weis, proof statement and verification instructions",
+          "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+        },
+        {
+          "title": "Later result on decision languages in P",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits/lean/README.md"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874"
+        },
         {
           "title": "A Note on Natural-Proofs for Super-Linear Lower Bounds for Linear Functions",
           "url": "https://eccc.weizmann.ac.il/report/2026/008/"
@@ -361,7 +381,17 @@
         }
       ],
       "area_at_review": "Computational complexity",
-      "search_query": "Superlinear Boolean circuit lower bounds new result theorem conjecture 2026"
+      "search_query": "Superlinear Boolean circuit lower bounds new result theorem conjecture 2026",
+      "public_date": "2026-11-25",
+      "solution_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf",
+      "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53",
+      "date_basis": "The November 25 repository commit contains both the circuit reduction and its Lean proof. The November 24 result on tensor networks supplies the input to the reduction.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Daniel Weis, using a theorem of OpenAI",
+        "basis": "Weis gives the Boolean-circuit reduction from OpenAI’s list-distinctness theorem (Theorem 2.2).",
+        "source_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+      }
     },
     "TCS-0016": {
       "solved": true,
@@ -396,11 +426,43 @@
       }
     },
     "TCS-0017": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The STACS paper gives a lower bound for strong composition of parity with a random inner function, a distinct communication task. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "No. For infinitely many outer arities m, Theorem 1.1 gives a nonconstant inner function for which every outer function adds at most εm to log formula size. A hardest outer function has log size at least m − o(m). For fixed ε below one, the ratio of the composed leaf size to the product therefore tends to zero along a subsequence.",
       "sources": [
+        {
+          "title": "Claude, Tight Forms of the KRW Conjecture Are False",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/tight-krw-conjecture-false.pdf"
+        },
+        {
+          "title": "Publication of the paper and formal proof",
+          "url": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9"
+        },
+        {
+          "title": "Authorship and exposition",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/README.md"
+        },
+        {
+          "title": "Lean project and verification instructions",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/lean/README.md"
+        },
+        {
+          "title": "KRW, formal statement",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/lean/KRW/Statements.lean#L35"
+        },
+        {
+          "title": "KRW, size and composition conventions",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/lean/KRW/Definitions.lean#L47"
+        },
+        {
+          "title": "Ari and Mauricio Karchmer, a later counterexample",
+          "url": "https://arxiv.org/abs/2612.41222v1"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/lean/KRW/Tight.lean#L79"
+        },
         {
           "title": "Toward Better Depth Lower Bounds: Strong Composition of XOR and a Random Function",
           "url": "https://doi.org/10.4230/LIPIcs.STACS.2025.26"
@@ -415,7 +477,17 @@
         }
       ],
       "area_at_review": "Computational complexity",
-      "search_query": "KRW formula-size conjecture with constant loss new result theorem conjecture 2026"
+      "search_query": "KRW formula-size conjecture with constant loss new result theorem conjecture 2026",
+      "public_date": "2026-12-22",
+      "solution_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/tight-krw-conjecture-false.pdf",
+      "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+      "date_basis": "The December 22 repository commit contains the paper and accompanying Lean development. The commit date serves as a proxy for publication.",
+      "attribution": {
+        "group": "ai_lab",
+        "credit": "Claude (Anthropic)",
+        "basis": "The paper names Claude as author. Anthropic published the manuscript and Lean project together.",
+        "source_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/README.md"
+      }
     },
     "TCS-0018": {
       "solved": false,
@@ -3180,11 +3252,47 @@
       "search_query": "Quasipolynomial accuracy exponent for Gaussian agnostic halfspace learning new result theorem conjecture 2026"
     },
     "TCS-4615": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The revised holographic-cone paper retains the general quantum entropy cone question while studying a restricted class. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. Peng separates the quantum entropy cone from the basic cone on twelve parties. Berta, Fanizza and Fraser give an inequality and a separating vector on five parties. Both results hold for arbitrary finite local dimensions. Either party count suffices.",
       "sources": [
+        {
+          "title": "Peng, Nonpolyhedrality of the quantum entropy cone",
+          "url": "https://hexagonmath.org/2612.02058v1"
+        },
+        {
+          "title": "First public 64-party draft",
+          "url": "https://github.com/fanizzamarco/quantum-entropy-cone/blob/e3675812ba1ffcd377b25c31a8718ccca38469da/Quantum-entropy-64-party-proof.pdf"
+        },
+        {
+          "title": "Repository history of the first draft",
+          "url": "https://github.com/fanizzamarco/quantum-entropy-cone/commit/e3675812ba1ffcd377b25c31a8718ccca38469da"
+        },
+        {
+          "title": "Berta, Fanizza and Fraser, five-party proof and supplement",
+          "url": "https://github.com/fanizzamarco/quantum-entropy-cone/tree/paper-v2"
+        },
+        {
+          "title": "Berta, Fanizza and Fraser, preprint",
+          "url": "https://hexagonmath.org/2612.02554v1"
+        },
+        {
+          "title": "Claude, An Inequality for Quantum Entropy beyond Strong Subadditivity",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/quantum-entropy-new-inequality.pdf"
+        },
+        {
+          "title": "Lean definitions of the quantum and basic cones",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/lean/QuantumEntropy/Definitions.lean#L42"
+        },
+        {
+          "title": "Public release of the 28-party proof",
+          "url": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/lean/QuantumEntropy/Main.lean#L16"
+        },
         {
           "title": "Exploring the holographic entropy cone via reinforcement learning",
           "url": "https://arxiv.org/abs/2601.19979"
@@ -3199,7 +3307,17 @@
         }
       ],
       "area_at_review": "Quantum computation",
-      "search_query": "Quantum entropy inequalities beyond strong subadditivity new result theorem conjecture 2026"
+      "search_query": "Quantum entropy inequalities beyond strong subadditivity new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://hexagonmath.org/2612.02058v1",
+      "date_source": "https://github.com/fanizzamarco/quantum-entropy-cone/commit/e3675812ba1ffcd377b25c31a8718ccca38469da",
+      "date_basis": "Fanizza’s first public commit of the 64-party draft and Peng’s twelve-party preprint are both dated December 14. The date printed on the working draft is one day earlier.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Xuyang Peng, and Mario Berta, Marco Fanizza and Thomas C. Fraser",
+        "basis": "Peng proves separation on twelve parties. Berta, Fanizza and Fraser give a five-party proof. The earlier 64-party draft in Fanizza’s repository has no byline.",
+        "source_url": "https://hexagonmath.org/2612.02058v1"
+      }
     },
     "TCS-4754": {
       "solved": false,
@@ -6812,11 +6930,31 @@
       "search_query": "Superpolynomial Extended Frege lower bounds new result theorem conjecture 2026"
     },
     "TCS-6602": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Hakoniemi, Limaye and Tzameret publish ECCC TR26-070, submitted 5 May, reporting hard Boolean CNF instances for the restricted linear-certificate roABP fragment of IPS, for all variable orders and fields. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. For each prime p, Xiao fixes a different modulus q in {2,3}. Theorem 1.1 gives explicit width-three Tseitin contradictions hard at every fixed depth. Negating the clauses gives one polynomial-time constructible DNF family. A short proof of that DNF would give a short refutation by cutting its terms against the input clauses. The modular recurrence is the same in both systems.",
       "sources": [
+        {
+          "title": "Xiao, Exponential Lower Bounds for AC⁰[p]-Frege on Tseitin Formulas",
+          "url": "https://arxiv.org/abs/2612.22450v1"
+        },
+        {
+          "title": "Xiao, ModTree.for_every_prime and AtPrime",
+          "url": "https://github.com/CAIMEOX/AC0P-Frege/blob/28f4fcd20026866803f4dd465e23a21c1c88f4e0/lean/ModTree/Main.lean#L56"
+        },
+        {
+          "title": "Xiao, syntax and inference rules",
+          "url": "https://github.com/CAIMEOX/AC0P-Frege/blob/28f4fcd20026866803f4dd465e23a21c1c88f4e0/lean/ModTree/Syntax.lean#L69"
+        },
+        {
+          "title": "Claude, Counting Modulo a Prime Gives No Short Proof of the Pigeonhole Principle",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/frege-mod-p-pigeonhole.pdf"
+        },
+        {
+          "title": "FregeModP, lower bounds for the pigeonhole principle",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000170-frege-mod-p-pigeonhole/lean/FregeModP/LowerBounds.lean#L99"
+        },
         {
           "title": "Hard CNF Instances for Ideal Proof Systems",
           "url": "https://eccc.weizmann.ac.il/report/2026/070/"
@@ -6831,7 +6969,17 @@
         }
       ],
       "area_at_review": "Proof complexity",
-      "search_query": "Superpolynomial AC^0[p]-Frege lower bounds new result theorem conjecture 2026"
+      "search_query": "Superpolynomial AC^0[p]-Frege lower bounds new result theorem conjecture 2026",
+      "public_date": "2026-12-14",
+      "solution_url": "https://arxiv.org/abs/2612.22450v1",
+      "date_source": "https://arxiv.org/abs/2612.22450v1",
+      "date_basis": "The December 14 arXiv submission and the same-day Lean release predate the December 22 lower bound for the pigeonhole principle.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Mingkun Xiao with assistance from OpenAI Codex",
+        "basis": "Xiao is the author. Section 6 credits Codex with assistance on auxiliary lemmas, verification and editing.",
+        "source_url": "https://arxiv.org/abs/2612.22450v1"
+      }
     },
     "TCS-6603": {
       "solved": false,
@@ -8028,11 +8176,27 @@
       "search_query": "Gyárfás–Sumner conjecture new result theorem conjecture 2026"
     },
     "TCS-6654": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-24",
-      "reason": "The parity-extended theorem and results for specified hereditary classes leave Seese’s original implication for plain vertex-set MSO on arbitrary graph classes open. The 2026 bounded-width theorem assumes hereditary 2-WQO.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. Corollary 2 applies to arbitrary classes of finite graphs and ordinary vertex-set MSO. If clique-width is unbounded, a fixed MSO transduction produces every finite graph. Pulling sentences back would then decide the finite-graph MSO problem. Deciding universal truth and deciding satisfiability on the class are equivalent by negation.",
       "sources": [
+        {
+          "title": "Siebertz, Graph classes with decidable MSO theory have bounded cliquewidth",
+          "url": "https://zenodo.org/records/25441719"
+        },
+        {
+          "title": "Paper, Theorem 1 and Corollary 2",
+          "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/paper/Seeses-Conjecture.pdf"
+        },
+        {
+          "title": "Conditional Lean corollary",
+          "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/Seese/FiniteCorollary.lean#L10"
+        },
+        {
+          "title": "Verification guide and literature inputs",
+          "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/VERIFICATION.md"
+        },
         {
           "title": "Vertex-minors, monadic second-order logic, and a conjecture by Seese",
           "url": "https://www.labri.fr/perso/courcell/Textes1/BC-Oum%282007%29.pdf"
@@ -8051,7 +8215,17 @@
         }
       ],
       "area_at_review": "Semantics, logic and verification",
-      "search_query": "Seese conjecture decidable monadic second order satisfiability plain MSO1 clique-width arbitrary classes 2026"
+      "search_query": "Seese conjecture decidable monadic second order satisfiability plain MSO1 clique-width arbitrary classes 2026",
+      "public_date": "2026-12-20",
+      "solution_url": "https://zenodo.org/records/25441719",
+      "date_source": "https://zenodo.org/records/25441719",
+      "date_basis": "Zenodo dates the archived first release, including the paper and verification files, to December 20.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Sebastian Siebertz with OpenAI Codex",
+        "basis": "Siebertz describes his approach and credits Codex with the activation orders and details of the argument.",
+        "source_url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/paper/Seeses-Conjecture.pdf"
+      }
     },
     "TCS-6656": {
       "solved": false,
@@ -10450,11 +10624,39 @@
       "search_query": "FPT approximation of twin-width new result theorem conjecture 2026"
     },
     "TCS-7242": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The individual review retains unrestricted promised-input decidability and checks the scope of the newer census. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "No. Theorem 1.1 turns a word in a fixed finitely presented group into a triangulated homology four-sphere. A trivial word gives the standard PL sphere. Otherwise the fundamental group contains a free subgroup of rank two. A recognizer on the promised inputs would decide an unsolvable word problem.",
       "sources": [
+        {
+          "title": "Claude, No Algorithm Recognizes the 4-Sphere",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/four-sphere-recognition-undecidable.pdf"
+        },
+        {
+          "title": "Publication of the paper and formal proof",
+          "url": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9"
+        },
+        {
+          "title": "Authorship and exposition",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md"
+        },
+        {
+          "title": "Lean project and verification instructions",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/README.md"
+        },
+        {
+          "title": "FourSphere, statement and input representation",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Statements.lean#L46"
+        },
+        {
+          "title": "MacManus and Vankov, earlier topological recognition result",
+          "url": "https://arxiv.org/abs/2612.23192v1"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Main.lean#L99"
+        },
         {
           "title": "Small Triangulations of 4-Manifolds and the 4-Manifold Census",
           "url": "https://link.springer.com/article/10.1007/s00454-026-00818-w"
@@ -10469,7 +10671,17 @@
         }
       ],
       "area_at_review": "Computational geometry and metric spaces",
-      "search_query": "Decidability of PL four-sphere recognition new result theorem conjecture 2026"
+      "search_query": "Decidability of PL four-sphere recognition new result theorem conjecture 2026",
+      "public_date": "2026-12-22",
+      "solution_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/four-sphere-recognition-undecidable.pdf",
+      "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+      "date_basis": "The December 22 repository commit contains the paper and accompanying Lean development. The commit date serves as a proxy for publication.",
+      "attribution": {
+        "group": "ai_lab",
+        "credit": "Claude (Anthropic)",
+        "basis": "The paper names Claude as author. Anthropic published the manuscript and Lean project together.",
+        "source_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md"
+      }
     },
     "TCS-7243": {
       "solved": false,

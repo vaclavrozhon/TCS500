@@ -319,7 +319,7 @@
     "url": "https://github.com/mglisse/math/blob/83a9a0769d3ca5e15894bad9bd0303851e66d8a8/voronoi-lines/TCS0417.lean#L121",
     "date": "2026-12-14",
     "date_source": "https://github.com/mglisse/math/commit/8e3808ce7c1b7f516a86aa4c46e7d756fe49d938",
-    "note": "Atlas500.B.tcs0417_yes uses the benchmark module GroupB.Continuous unchanged and derives its conclusion from Voronoi.line_voronoi_upper. We compared the source against the statement without running a local replay."
+    "note": "Atlas500.B.tcs0417_yes uses GroupB.Continuous unchanged and derives its conclusion from Voronoi.line_voronoi_upper. A local port checked against Atlas500.B.tcs0417 on Lean 4.33.1 on December 27 with only propext, Classical.choice and Quot.sound. The Prove2Me submission exceeded the file size limit before compilation."
   },
   "TCS-0318": {
     "statement_sha256": "26441ef02d33a24438a6d65aabe5c80031be8ada326328fd2d35e4be2daa2cd4",
@@ -362,5 +362,33 @@
     "date": "2026-12-25",
     "date_source": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing",
     "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption."
+  },
+  "TCS-0015": {
+    "statement_sha256": "909ef410046ae9309b3e8a05c6248a8c0b19898e12fd44e3e2d1432b3ba13f0e",
+    "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874",
+    "date": "2026-11-25",
+    "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53",
+    "note": "Weis’s cslib_superlinear and full_basis_complexity give the one-output bound on the full binary basis. The length-preserving interpretation uses zero padding and projection as described above. The source proves the bound for element distinctness."
+  },
+  "TCS-4615": {
+    "statement_sha256": "fba22625c049b9ad2762e7ea95fb73e208cb005efb2a9a77c2f13fe93e01af4d",
+    "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000220-quantum-entropy-new-inequality/lean/QuantumEntropy/Main.lean#L16",
+    "date": "2026-12-22",
+    "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+    "note": "The independent 28-party proof by Claude establishes BasicInequalitiesAreIncomplete. The penalized linear form is nonnegative on states, and a table satisfying the basic inequalities gives value −1. The empty-set coordinate is zero."
+  },
+  "TCS-7242": {
+    "statement_sha256": "8ef92d6c8f066480c9a5e293f159042375c00ab8f86a209f9e27bf3f51eed9b5",
+    "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Main.lean#L99",
+    "date": "2026-12-22",
+    "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+    "note": "The first part of sphere_unrecognizable rules out a PL recognizer for the standard four-sphere. The finite face set and the list of facets are computably interconvertible."
+  },
+  "TCS-0017": {
+    "statement_sha256": "6c4c9144e420a6b3e33dee742d3dc8a48055dea88ca3b866075b4f6f8a23d6d8",
+    "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000152-tight-krw-conjecture-false/lean/KRW/Tight.lean#L79",
+    "date": "2026-12-22",
+    "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+    "note": "Specialize tight_forms_are_false to logSize and total functions with c = 0. An absolute multiplicative lower bound would give precisely the forbidden constant additive loss after taking logarithms."
   }
 }
