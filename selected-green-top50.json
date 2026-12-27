@@ -3472,7 +3472,7 @@
       "solution_assessment": {
         "solved": true,
         "probability_solved": 0.99,
-        "reviewed_on": "2026-11-23",
+        "reviewed_on": "2026-12-27",
         "reason": "The dimension-free discrepancy bound applies to every matrix with columns of Euclidean norm at most one. The authors released a machine-checked proof.",
         "area_at_review": "Optimization and numerics",
         "public_date": "2026-09-10",
@@ -3487,6 +3487,10 @@
           {
             "title": "Authors’ Lean proof",
             "url": "https://github.com/junwei-lu/Komlos"
+          },
+          {
+            "title": "Prove2Me · TCS500 #41 · verified target",
+            "url": "https://prove2.me/theorems/cbd05fed-23db-57eb-9483-118f898903d3"
           }
         ],
         "lean_proof": {
@@ -4421,12 +4425,28 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": 0.04,
-        "reviewed_on": "2026-11-23",
-        "reason": "The power saving improves the upper bound for planar halving lines. It does not determine the k-set growth exponent to the requested accuracy.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-27",
+        "reason": "The exponent is zero. For every ε > 0, Gu bounds the number of k-sets by C(ε) n k^ε uniformly for 1 ≤ k ≤ n/2. This gives every positive exponent in the defining infimum. The uniform dependence on k is essential when k is much smaller than n.",
         "area_at_review": "Computational geometry and metric spaces",
+        "public_date": "2026-12-15",
+        "date_basis": "Hexagon v1, December 15. Theorem 1.4 already gives the uniform bound. The later formalization uses the same range of k.",
+        "date_source": "https://hexagonmath.org/2612.02442v1",
+        "solution_url": "https://hexagonmath.org/2612.02442v1",
         "sources": [
+          {
+            "title": "Gu · Planar k-sets and halving lines, Theorem 1.4",
+            "url": "https://hexagonmath.org/2612.02442v1"
+          },
+          {
+            "title": "Revised paper · Almost-linear upper bounds for halving lines and planar k-sets",
+            "url": "https://hexagonmath.org/2612.02442v3"
+          },
+          {
+            "title": "Lean proof of the result for this question",
+            "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267"
+          },
           {
             "title": "A power saving for planar halving lines",
             "url": "https://github.com/openai/math/blob/main/preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf"
@@ -4435,7 +4455,19 @@
             "title": "The Open Problems Project: Problem 7, k-sets",
             "url": "https://topp.openproblem.net/p7"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267",
+          "date": "2026-12-20",
+          "note": "Halving.kSets_upper bounds the number of strictly separable k-sets by C n k^ε for every positive ε and every admissible k. This yields the infimum zero by nonnegativity. The earlier n^(1+ε) estimate alone would not give this dependence on k.",
+          "date_source": "https://github.com/FireflySentinel/halving-lines/commit/50571f0146767ca3bb9b7999b49c0da9063f89b6"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Qiyuan (Alex) Gu with GPT-6.3 Astra",
+          "basis": "Gu credits GPT-6.3 Astra with discovering the proof under his direction and Claude Opus 5.5 with writing the manuscript and Lean formalization.",
+          "source_url": "https://hexagonmath.org/2612.02442v1"
+        }
       },
       "number": 112,
       "lean": {

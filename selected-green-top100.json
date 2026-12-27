@@ -4836,7 +4836,7 @@
       "solution_assessment": {
         "solved": true,
         "probability_solved": 0.99,
-        "reviewed_on": "2026-12-08",
+        "reviewed_on": "2026-12-27",
         "reason": "Qiaoshu Li proves undecidability for a single equation over two letters, with a conjunction of integer-linear length equalities. The Lean proof fixes the equation and varies only the right-hand side of one length equality to encode a halting instance. Each such input is valid for this card, so a total decider for the card would decide the halting problem.",
         "area_at_review": "Semantics, logic and verification",
         "public_date": "2026-12-03",
@@ -4867,6 +4867,10 @@
           {
             "title": "Earliest public proof archive, identical ZIP",
             "url": "https://zenodo.org/records/24796525"
+          },
+          {
+            "title": "Prove2Me · TCS500 #74 · verified target",
+            "url": "https://prove2.me/theorems/39c151d2-7477-5be8-89e8-60e4f04d405c"
           }
         ],
         "lean_proof": {
@@ -6255,7 +6259,7 @@
       "solution_assessment": {
         "solved": true,
         "probability_solved": 0.99,
-        "reviewed_on": "2026-11-23",
+        "reviewed_on": "2026-12-27",
         "reason": "The dimension-free discrepancy bound applies to every matrix with columns of Euclidean norm at most one. The authors released a machine-checked proof.",
         "area_at_review": "Optimization and numerics",
         "public_date": "2026-09-10",
@@ -6270,6 +6274,10 @@
           {
             "title": "Authors’ Lean proof",
             "url": "https://github.com/junwei-lu/Komlos"
+          },
+          {
+            "title": "Prove2Me · TCS500 #41 · verified target",
+            "url": "https://prove2.me/theorems/cbd05fed-23db-57eb-9483-118f898903d3"
           }
         ],
         "lean_proof": {
@@ -7690,12 +7698,28 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": 0.04,
-        "reviewed_on": "2026-11-23",
-        "reason": "The power saving improves the upper bound for planar halving lines. It does not determine the k-set growth exponent to the requested accuracy.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-27",
+        "reason": "The exponent is zero. For every ε > 0, Gu bounds the number of k-sets by C(ε) n k^ε uniformly for 1 ≤ k ≤ n/2. This gives every positive exponent in the defining infimum. The uniform dependence on k is essential when k is much smaller than n.",
         "area_at_review": "Computational geometry and metric spaces",
+        "public_date": "2026-12-15",
+        "date_basis": "Hexagon v1, December 15. Theorem 1.4 already gives the uniform bound. The later formalization uses the same range of k.",
+        "date_source": "https://hexagonmath.org/2612.02442v1",
+        "solution_url": "https://hexagonmath.org/2612.02442v1",
         "sources": [
+          {
+            "title": "Gu · Planar k-sets and halving lines, Theorem 1.4",
+            "url": "https://hexagonmath.org/2612.02442v1"
+          },
+          {
+            "title": "Revised paper · Almost-linear upper bounds for halving lines and planar k-sets",
+            "url": "https://hexagonmath.org/2612.02442v3"
+          },
+          {
+            "title": "Lean proof of the result for this question",
+            "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267"
+          },
           {
             "title": "A power saving for planar halving lines",
             "url": "https://github.com/openai/math/blob/main/preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf"
@@ -7704,7 +7728,19 @@
             "title": "The Open Problems Project: Problem 7, k-sets",
             "url": "https://topp.openproblem.net/p7"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267",
+          "date": "2026-12-20",
+          "note": "Halving.kSets_upper bounds the number of strictly separable k-sets by C n k^ε for every positive ε and every admissible k. This yields the infimum zero by nonnegativity. The earlier n^(1+ε) estimate alone would not give this dependence on k.",
+          "date_source": "https://github.com/FireflySentinel/halving-lines/commit/50571f0146767ca3bb9b7999b49c0da9063f89b6"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Qiyuan (Alex) Gu with GPT-6.3 Astra",
+          "basis": "Gu credits GPT-6.3 Astra with discovering the proof under his direction and Claude Opus 5.5 with writing the manuscript and Lean formalization.",
+          "source_url": "https://hexagonmath.org/2612.02442v1"
+        }
       },
       "number": 112,
       "lean": {
@@ -16363,13 +16399,28 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Prodromidis and Sly prove polynomial mixing at the infinite-regular-tree uniqueness threshold. The parameter in their theorem is distinguished from the cubic-lattice critical point. The current search found no result settling the full statement.",
+        "solved": true,
+        "probability_solved": 0.95,
+        "reviewed_on": "2026-12-27",
+        "reason": "Yes. Goel gives a polynomial inverse spectral gap at the cubic-lattice critical point, including free boxes and zero field. Dividing the rate-one-per-site generator by L³ gives the discrete random-site kernel minus the identity. That kernel averages conditional-expectation projections, so its spectrum is nonnegative. The log inverse minimum Gibbs mass is O(L³). The gap bound therefore gives polynomial worst-start mixing in individual updates.",
         "area_at_review": "Randomized algorithms and sampling",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-18",
+        "date_basis": "Zenodo v1 was published on December 18. The first version includes the inverse-gap estimate for free boxes.",
+        "date_source": "https://zenodo.org/records/25374729",
+        "solution_url": "https://zenodo.org/records/25374729",
         "sources": [
+          {
+            "title": "Goel · Critical three-dimensional Ising mixing, Theorem 1.1",
+            "url": "https://zenodo.org/records/25374729"
+          },
+          {
+            "title": "Goel · updated proof and scope of the conditional Lean verification",
+            "url": "https://hexagonmath.org/2612.04548v2"
+          },
+          {
+            "title": "Huang · decoupling input, Corollary 14.7",
+            "url": "https://hexagonmath.org/2612.02399v1"
+          },
           {
             "title": "Polynomial Mixing of the critical Glauber Dynamics for the Ising Model",
             "url": "https://arxiv.org/abs/2411.10318"
@@ -16378,7 +16429,13 @@
             "title": "Log-Sobolev inequality for near critical Ising models",
             "url": "https://doi.org/10.1002/cpa.22172"
           }
-        ]
+        ],
+        "attribution": {
+          "group": "academic",
+          "credit": "Dave Goel with Claude, ChatGPT and Gemini",
+          "basis": "Goel reports that the models carried out most of the work under his supervision. The proof uses a static estimate of Tzu Chen Huang.",
+          "source_url": "https://hexagonmath.org/2612.04548v2"
+        }
       },
       "number": 55,
       "lean": {
@@ -19585,11 +19642,15 @@
       "solution_assessment": {
         "solved": false,
         "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "The budget-feasible procurement preprint has a different private-cost model; its constant claim is not a general welfare-auction mechanism. The current search found no result settling the full statement.",
+        "reviewed_on": "2026-12-27",
+        "reason": "The new lower bound for universally truthful auctions uses XOS valuations. The construction permits violations of diminishing returns. The authors explicitly leave the guarantee for submodular bidders open.",
         "area_at_review": "Algorithmic game theory, mechanism design and fair division",
         "probability_solved_upper_bound": 0.05,
         "sources": [
+          {
+            "title": "Lin, Shi and Xie · The Communication Cost of Beating Bundling in Universally Truthful Combinatorial Auctions",
+            "url": "https://hexagonmath.org/2612.08360v1"
+          },
           {
             "title": "From Compensation Design to Budget-Feasible Mechanisms: A Constant Approximation for Subadditive Valuations",
             "url": "https://arxiv.org/abs/2608.04337"
@@ -23162,7 +23223,7 @@
       "solution_assessment": {
         "solved": true,
         "probability_solved": 0.99,
-        "reviewed_on": "2026-11-25",
+        "reviewed_on": "2026-12-27",
         "reason": "For every fixed r at least three, OpenAI proves an exponential bound in k for families of distinct sets of size at most k. This includes every k-uniform family on a finite ground set. The accompanying formalization states the fixed-petal, uniform-set version directly.",
         "area_at_review": "Miscellaneous",
         "public_date": "2026-11-24",
@@ -23189,6 +23250,10 @@
           {
             "title": "Improved bounds for the sunflower lemma",
             "url": "https://arxiv.org/abs/1908.08483"
+          },
+          {
+            "title": "Prove2Me · TCS500 #35 · verified target",
+            "url": "https://prove2.me/theorems/6b08115f-80b8-558f-991c-1b53cd753e0b"
           }
         ],
         "lean_proof": {
