@@ -792,13 +792,36 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Corollaries 3 and 4 give conditional near-linear and linear-size barriers for matrix natural proofs, with explicit transfer to Boolean circuits. The current search found no result settling the full statement.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-27",
+        "reason": "Yes. For N = 2w · 2^w, test whether the 2^w words of 2w bits are pairwise distinct. Return that bit followed by N−1 zeros. At other lengths return all zeros. A single polynomial-time algorithm can recognize these lengths and compare every pair. Projecting the first output of any circuit costs no gates. Weis’s lower bound on the full binary basis exceeds every linear bound along these lengths.",
         "area_at_review": "Computational complexity",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-11-25",
+        "date_basis": "The November 25 repository commit contains both the circuit reduction and its Lean proof. The November 24 result on tensor networks supplies the input to the reduction.",
+        "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53",
+        "solution_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf",
         "sources": [
+          {
+            "title": "Weis, The list-distinctness theorem behind ω = 9/4 implies superlinear Boolean circuit lower bounds",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf"
+          },
+          {
+            "title": "First public version of the circuit reduction",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53"
+          },
+          {
+            "title": "Weis, proof statement and verification instructions",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+          },
+          {
+            "title": "Later result on decision languages in P",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits/lean/README.md"
+          },
+          {
+            "title": "Lean proof of the result for this question",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874"
+          },
           {
             "title": "A Note on Natural-Proofs for Super-Linear Lower Bounds for Linear Functions",
             "url": "https://eccc.weizmann.ac.il/report/2026/008/"
@@ -811,7 +834,19 @@
             "title": "Convergent Gate Elimination and Constructive Circuit Lower Bounds",
             "url": "https://arxiv.org/abs/2602.17942"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874",
+          "date": "2026-11-25",
+          "note": "Weis’s cslib_superlinear and full_basis_complexity give the one-output bound on the full binary basis. The length-preserving interpretation uses zero padding and projection as described above. The source proves the bound for element distinctness.",
+          "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Daniel Weis, using a theorem of OpenAI",
+          "basis": "Weis gives the Boolean-circuit reduction from OpenAI’s list-distinctness theorem (Theorem 2.2).",
+          "source_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+        }
       },
       "number": 36,
       "lean": {

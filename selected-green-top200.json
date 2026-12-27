@@ -892,13 +892,36 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "Corollaries 3 and 4 give conditional near-linear and linear-size barriers for matrix natural proofs, with explicit transfer to Boolean circuits. The current search found no result settling the full statement.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-27",
+        "reason": "Yes. For N = 2w · 2^w, test whether the 2^w words of 2w bits are pairwise distinct. Return that bit followed by N−1 zeros. At other lengths return all zeros. A single polynomial-time algorithm can recognize these lengths and compare every pair. Projecting the first output of any circuit costs no gates. Weis’s lower bound on the full binary basis exceeds every linear bound along these lengths.",
         "area_at_review": "Computational complexity",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-11-25",
+        "date_basis": "The November 25 repository commit contains both the circuit reduction and its Lean proof. The November 24 result on tensor networks supplies the input to the reduction.",
+        "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53",
+        "solution_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf",
         "sources": [
+          {
+            "title": "Weis, The list-distinctness theorem behind ω = 9/4 implies superlinear Boolean circuit lower bounds",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/paper.pdf"
+          },
+          {
+            "title": "First public version of the circuit reduction",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53"
+          },
+          {
+            "title": "Weis, proof statement and verification instructions",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+          },
+          {
+            "title": "Later result on decision languages in P",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000139-p-needs-superlinear-circuits/lean/README.md"
+          },
+          {
+            "title": "Lean proof of the result for this question",
+            "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874"
+          },
           {
             "title": "A Note on Natural-Proofs for Super-Linear Lower Bounds for Linear Functions",
             "url": "https://eccc.weizmann.ac.il/report/2026/008/"
@@ -911,7 +934,19 @@
             "title": "Convergent Gate Elimination and Constructive Circuit Lower Bounds",
             "url": "https://arxiv.org/abs/2602.17942"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/CircuitLowerBound.lean#L874",
+          "date": "2026-11-25",
+          "note": "Weis’s cslib_superlinear and full_basis_complexity give the one-output bound on the full binary basis. The length-preserving interpretation uses zero padding and projection as described above. The source proves the bound for element distinctness.",
+          "date_source": "https://github.com/danielweis/list-distinctness-circuits/commit/7fbd6a8e2d65aef5a32d35394bb73f3741743a53"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Daniel Weis, using a theorem of OpenAI",
+          "basis": "Weis gives the Boolean-circuit reduction from OpenAI’s list-distinctness theorem (Theorem 2.2).",
+          "source_url": "https://github.com/danielweis/list-distinctness-circuits/blob/7fbd6a8e2d65aef5a32d35394bb73f3741743a53/README.md"
+        }
       },
       "number": 36,
       "lean": {
@@ -9157,13 +9192,32 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-24",
-        "reason": "The parity-extended theorem and results for specified hereditary classes leave Seese’s original implication for plain vertex-set MSO on arbitrary graph classes open. The 2026 bounded-width theorem assumes hereditary 2-WQO.",
+        "solved": true,
+        "probability_solved": 0.98,
+        "reviewed_on": "2026-12-27",
+        "reason": "Yes. Corollary 2 applies to arbitrary classes of finite graphs and ordinary vertex-set MSO. If clique-width is unbounded, a fixed MSO transduction produces every finite graph. Pulling sentences back would then decide the finite-graph MSO problem. Deciding universal truth and deciding satisfiability on the class are equivalent by negation.",
         "area_at_review": "Semantics, logic and verification",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-20",
+        "date_basis": "Zenodo dates the archived first release, including the paper and verification files, to December 20.",
+        "date_source": "https://zenodo.org/records/25441719",
+        "solution_url": "https://zenodo.org/records/25441719",
         "sources": [
+          {
+            "title": "Siebertz, Graph classes with decidable MSO theory have bounded cliquewidth",
+            "url": "https://zenodo.org/records/25441719"
+          },
+          {
+            "title": "Paper, Theorem 1 and Corollary 2",
+            "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/paper/Seeses-Conjecture.pdf"
+          },
+          {
+            "title": "Conditional Lean corollary",
+            "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/Seese/FiniteCorollary.lean#L10"
+          },
+          {
+            "title": "Verification guide and literature inputs",
+            "url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/VERIFICATION.md"
+          },
           {
             "title": "Vertex-minors, monadic second-order logic, and a conjecture by Seese",
             "url": "https://www.labri.fr/perso/courcell/Textes1/BC-Oum%282007%29.pdf"
@@ -9180,7 +9234,13 @@
             "title": "Hereditary 2-WQO Graph Classes Have Bounded Clique-Width",
             "url": "https://arxiv.org/abs/2607.10939v2"
           }
-        ]
+        ],
+        "attribution": {
+          "group": "academic",
+          "credit": "Sebastian Siebertz with OpenAI Codex",
+          "basis": "Siebertz describes his approach and credits Codex with the activation orders and details of the argument.",
+          "source_url": "https://github.com/sebastian-siebertz/seeses-conjecture/blob/v1.0.0/paper/Seeses-Conjecture.pdf"
+        }
       },
       "number": 494,
       "lean": {
@@ -14985,13 +15045,44 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-11-23",
-        "reason": "The individual review retains unrestricted promised-input decidability and checks the scope of the newer census. The current search found no result settling the full statement.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-27",
+        "reason": "No. Theorem 1.1 turns a word in a fixed finitely presented group into a triangulated homology four-sphere. A trivial word gives the standard PL sphere. Otherwise the fundamental group contains a free subgroup of rank two. A recognizer on the promised inputs would decide an unsolvable word problem.",
         "area_at_review": "Computational geometry and metric spaces",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-22",
+        "date_basis": "The December 22 repository commit contains the paper and accompanying Lean development. The commit date serves as a proxy for publication.",
+        "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
+        "solution_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/four-sphere-recognition-undecidable.pdf",
         "sources": [
+          {
+            "title": "Claude, No Algorithm Recognizes the 4-Sphere",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/four-sphere-recognition-undecidable.pdf"
+          },
+          {
+            "title": "Publication of the paper and formal proof",
+            "url": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9"
+          },
+          {
+            "title": "Authorship and exposition",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md"
+          },
+          {
+            "title": "Lean project and verification instructions",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/README.md"
+          },
+          {
+            "title": "FourSphere, statement and input representation",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Statements.lean#L46"
+          },
+          {
+            "title": "MacManus and Vankov, earlier topological recognition result",
+            "url": "https://arxiv.org/abs/2612.23192v1"
+          },
+          {
+            "title": "Lean proof of the result for this question",
+            "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Main.lean#L99"
+          },
           {
             "title": "Small Triangulations of 4-Manifolds and the 4-Manifold Census",
             "url": "https://link.springer.com/article/10.1007/s00454-026-00818-w"
@@ -15004,7 +15095,19 @@
             "title": "Is there an algorithm to recognize the combinatorial four-sphere?",
             "url": "https://www.openproblemgarden.org/op/is_there_an_algorithm_to_determine_if_a_triangulated_4_manifold_is_combinatorially_equivalent_to_the_4_sphere"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/lean/FourSphere/Main.lean#L99",
+          "date": "2026-12-22",
+          "note": "The first part of sphere_unrecognizable rules out a PL recognizer for the standard four-sphere. The finite face set and the list of facets are computably interconvertible.",
+          "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9"
+        },
+        "attribution": {
+          "group": "ai_lab",
+          "credit": "Claude (Anthropic)",
+          "basis": "The paper names Claude as author. Anthropic published the manuscript and Lean project together.",
+          "source_url": "https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000142-four-sphere-recognition-undecidable/README.md"
+        }
       },
       "number": 287,
       "lean": {
