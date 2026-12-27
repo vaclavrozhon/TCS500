@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-27",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -890,11 +890,23 @@
       }
     },
     "TCS-0318": {
-      "solved": false,
-      "probability_solved": 0.04,
-      "reviewed_on": "2026-11-23",
-      "reason": "The power saving improves the upper bound for planar halving lines. It does not determine the k-set growth exponent to the requested accuracy.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "The exponent is zero. For every ε > 0, Gu bounds the number of k-sets by C(ε) n k^ε uniformly for 1 ≤ k ≤ n/2. This gives every positive exponent in the defining infimum. The uniform dependence on k is essential when k is much smaller than n.",
       "sources": [
+        {
+          "title": "Gu · Planar k-sets and halving lines, Theorem 1.4",
+          "url": "https://hexagonmath.org/2612.02442v1"
+        },
+        {
+          "title": "Revised paper · Almost-linear upper bounds for halving lines and planar k-sets",
+          "url": "https://hexagonmath.org/2612.02442v3"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267"
+        },
         {
           "title": "A power saving for planar halving lines",
           "url": "https://github.com/openai/math/blob/main/preprints/A-power-saving-for-planar-halving-lines-September-25-2026/main.pdf"
@@ -905,7 +917,17 @@
         }
       ],
       "area_at_review": "Computational geometry and metric spaces",
-      "search_query": "Planar k-set growth exponent new result theorem conjecture 2026"
+      "search_query": "Planar k-set growth exponent new result theorem conjecture 2026",
+      "public_date": "2026-12-15",
+      "solution_url": "https://hexagonmath.org/2612.02442v1",
+      "date_source": "https://hexagonmath.org/2612.02442v1",
+      "date_basis": "Hexagon v1, December 15. Theorem 1.4 already gives the uniform bound. The later formalization uses the same range of k.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Qiyuan (Alex) Gu with GPT-6.3 Astra",
+        "basis": "Gu credits GPT-6.3 Astra with discovering the proof under his direction and Claude Opus 5.5 with writing the manuscript and Lean formalization.",
+        "source_url": "https://hexagonmath.org/2612.02442v1"
+      }
     },
     "TCS-0377": {
       "solved": false,
@@ -950,9 +972,13 @@
     "TCS-0388": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Mundhra’s Theorem 2.11 needs a quadratic bound on all pointer advances. Its displayed telescoping step drops nonnegative terms to obtain an upper bound. Row monotonicity alone does not justify that step. Fredman’s comparison bound and the available decision-tree results leave the uniform real-RAM running time unresolved.",
+      "reviewed_on": "2026-12-27",
+      "reason": "Okechukwu gives an always-correct algorithm with expected quadratic time on a word RAM. The question requires a deterministic worst-case quadratic bound for the specified real RAM. Mundhra’s Theorem 2.11 needs a quadratic bound on all pointer advances. Its displayed telescoping step drops nonnegative terms to obtain an upper bound. Row monotonicity alone does not justify that step. Fredman’s comparison bound and the available decision-tree results leave the uniform real-RAM running time unresolved.",
       "sources": [
+        {
+          "title": "Okechukwu · Sorting X+Y in Expected Quadratic Time on a Word RAM",
+          "url": "https://hexagonmath.org/2612.09112v1"
+        },
         {
           "title": "An Explicit and Efficient O(n²)-Time Algorithm for Sorting Sumsets",
           "url": "https://arxiv.org/abs/2504.16393v1"
@@ -998,9 +1024,13 @@
     "TCS-0403": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "New prediction-based results concern planar inputs with additional data. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "Theorem 1 gives a Las Vegas algorithm for three dimensions in O(n log²⁵ n) expected time. The question requires deterministic worst-case bounds in every fixed dimension at least three.",
       "sources": [
+        {
+          "title": "Euclidean Minimum Spanning Trees in Three Dimensions in Near-Linear Time",
+          "url": "https://arxiv.org/abs/2612.39536v1"
+        },
         {
           "title": "Delaunay Triangulations with Predictions",
           "url": "https://arxiv.org/abs/2601.08106"
@@ -1880,11 +1910,23 @@
       }
     },
     "TCS-0913": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-03",
-      "reason": "Barendregt asks whether weak convertibility of arbitrary closed S-terms is decidable. Manzonetto lists it as open. The November 2026 manuscript derives a decision procedure under a computable join-size bound and excludes one class of bounds. The general decidability question remains open in the sources reviewed.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. Sun gives a terminating algorithm for conversion of any two finite closed S-terms. It searches for a common reduct or a finite disagreement. It also handles terms without a head normal form. The equivalence tested is conversion by steps in either direction at arbitrary positions.",
       "sources": [
+        {
+          "title": "Sun · The word problem for the S combinator is decidable",
+          "url": "https://arxiv.org/abs/2612.37850v1"
+        },
+        {
+          "title": "Lean definitions · context-closed steps and conversion",
+          "url": "https://github.com/Lampese/s-word-problem/blob/4aa10cc30c7fca2a797fa5616b51addad2a63b6a/SC/Problem97.lean#L17"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/Lampese/s-word-problem/blob/4aa10cc30c7fca2a797fa5616b51addad2a63b6a/SC/Answer97.lean#L58"
+        },
         {
           "title": "RTA Open Problem 97: The word problem for the S-combinator",
           "url": "https://www.cs.tau.ac.il/~nachum/rtaloop/problems/97.html"
@@ -1899,7 +1941,17 @@
         }
       ],
       "area_at_review": "Semantics, logic and verification",
-      "search_query": "word problem for the S combinator closed terms convertibility decision undecidability join bounds Barendregt 2026"
+      "search_query": "word problem for the S combinator closed terms convertibility decision undecidability join bounds Barendregt 2026",
+      "public_date": "2026-12-22",
+      "solution_url": "https://arxiv.org/abs/2612.37850v1",
+      "date_source": "https://arxiv.org/abs/2612.37850v1",
+      "date_basis": "The arXiv v1 submission and the initial public proof commit are both dated December 22.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Yixuan Sun",
+        "basis": "The paper names Sun and links the standalone Lean formalization.",
+        "source_url": "https://arxiv.org/abs/2612.37850v1"
+      }
     },
     "TCS-0940": {
       "solved": true,
@@ -2190,9 +2242,13 @@
     "TCS-1012": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Time- and space-efficient list decoding up to capacity is obtained with a constant alphabet allowed to depend on the fixed parameters. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The field size is constant in block length but can grow with the gap to capacity. Choosing characteristic two still allows extension fields. The question fixes the alphabet at two symbols throughout.",
       "sources": [
+        {
+          "title": "Xing, Yuan and Zhu · Explicit One-Point Algebraic Geometry Codes Achieving List Decoding Capacity",
+          "url": "https://arxiv.org/abs/2612.40389v1"
+        },
         {
           "title": "Time- and Space-Efficient List Decoding up to Capacity",
           "url": "https://arxiv.org/abs/2608.15937v1"
@@ -2804,7 +2860,7 @@
     "TCS-3416": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-12-20",
+      "reviewed_on": "2026-12-27",
       "reason": "Yes. For n processes, a deterministic algorithm implements an exact wait-free queue with O(n) steps per call using registers and test-and-set bits. Any process can enqueue or dequeue. The order of overlapping calls may depend on later events, as ordinary linearizability permits. Toru Tanaka also supplies a direct proof against the TCS500 declaration.",
       "sources": [
         {
@@ -2838,6 +2894,10 @@
         {
           "title": "Set-Linearizable Implementations from Read/Write Operations: Sets, Fetch &Increment, Stacks and Queues with Multiplicity",
           "url": "https://doi.org/10.1007/s00446-022-00440-y"
+        },
+        {
+          "title": "Prove2Me · TCS500 #385 · verified target",
+          "url": "https://prove2.me/theorems/8ffe3511-9bfc-56af-91bc-865cc2499430"
         }
       ],
       "area_at_review": "Distributed, parallel and sublinear algorithms",
@@ -2930,11 +2990,23 @@
       "search_query": "Quantum query-to-communication lifting new result theorem conjecture 2026"
     },
     "TCS-3906": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Wolfer–Watanabe give a geometric reduction under additional conditions, explicitly separating this discrepancy-based problem from testing under the matrix infinity norm. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. The proved statement gives a single tester with at most ⌈Cn/ε⌉ transitions of one trajectory. Its guarantees hold from every starting state, even for reducible symmetric chains. Separation uses the spectral radius of the entrywise geometric mean.",
       "sources": [
+        {
+          "title": "Prove2Me · proved TCS500 target #347",
+          "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d"
+        },
+        {
+          "title": "Prove2Me · mission #347",
+          "url": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing"
+        },
+        {
+          "title": "ryo · public theorem history",
+          "url": "https://prove2.me/users/ryo-7c706804-fef5-4473-82fb-912871e8dbf1?tab=theorems&page=4"
+        },
         {
           "title": "A Geometric Reduction Approach for Identity Testing of Reversible Markov Chains",
           "url": "https://arxiv.org/abs/2302.08059"
@@ -2949,7 +3021,17 @@
         }
       ],
       "area_at_review": "Property testing and distribution learning",
-      "search_query": "Linear-in-state-count symmetric Markov-chain identity testing new result theorem conjecture 2026"
+      "search_query": "Linear-in-state-count symmetric Markov-chain identity testing new result theorem conjecture 2026",
+      "public_date": "2026-12-25",
+      "solution_url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d",
+      "date_source": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing",
+      "date_basis": "The Prove2Me mission records the first accepted solution on December 25. The solver’s theorem history identifies the same top-level proposition.",
+      "attribution": {
+        "group": "academic",
+        "credit": "ryo (Prove2Me)",
+        "basis": "The public theorem history credits the individual contributor ryo with the first proof of this target. The handle is the only solver identity used here.",
+        "source_url": "https://prove2.me/users/ryo-7c706804-fef5-4473-82fb-912871e8dbf1?tab=theorems&page=4"
+      }
     },
     "TCS-4245": {
       "solved": true,
@@ -2996,11 +3078,23 @@
       }
     },
     "TCS-4376": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "SODA results give tight proximity dependence for testing properties of bounded-degree planar graphs; the degree restriction remains. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. The same multiset of rooted balls at a radius depending only on ε guarantees a bijection with at most εn edge disagreements. The proved statement preserves multiplicities, permits unbounded degrees and lets the final vertex matching differ from the matching of rooted balls.",
       "sources": [
+        {
+          "title": "Prove2Me · proved TCS500 target #172",
+          "url": "https://prove2.me/theorems/eb6ca652-925d-5dea-8239-14d4aad4f01d"
+        },
+        {
+          "title": "Prove2Me · mission #172",
+          "url": "https://prove2.me/missions/TCS500_%23172_%C2%B7_Planar_graphs_from_local_neighborhoods"
+        },
+        {
+          "title": "ryo · public theorem history",
+          "url": "https://prove2.me/users/ryo-7c706804-fef5-4473-82fb-912871e8dbf1?tab=theorems&page=4"
+        },
         {
           "title": "The complexity of testing all properties of planar graphs, and the role of isomorphism",
           "url": "https://arxiv.org/abs/2108.10547"
@@ -3011,7 +3105,17 @@
         }
       ],
       "area_at_review": "Property testing and distribution learning",
-      "search_query": "Planar graphs from local neighborhoods new result theorem conjecture 2026"
+      "search_query": "Planar graphs from local neighborhoods new result theorem conjecture 2026",
+      "public_date": "2026-12-25",
+      "solution_url": "https://prove2.me/theorems/eb6ca652-925d-5dea-8239-14d4aad4f01d",
+      "date_source": "https://prove2.me/missions/TCS500_%23172_%C2%B7_Planar_graphs_from_local_neighborhoods",
+      "date_basis": "The Prove2Me mission records the first accepted solution on December 25. The solver’s theorem history identifies the same top-level proposition.",
+      "attribution": {
+        "group": "academic",
+        "credit": "ryo (Prove2Me)",
+        "basis": "The public theorem history credits the individual contributor ryo with the first proof of this target. The handle is the only solver identity used here.",
+        "source_url": "https://prove2.me/users/ryo-7c706804-fef5-4473-82fb-912871e8dbf1?tab=theorems&page=4"
+      }
     },
     "TCS-4524": {
       "solved": true,
@@ -4508,13 +4612,9 @@
     "TCS-6508": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-12-08",
+      "reviewed_on": "2026-12-27",
       "reason": "The accepted Lean proof establishes a linear bound on rotations for all four ordinary bottom-up splay deque operations. The proof identifies the search depth of a deleted extremum with its rotation count. Thus total TCS500 cost is at most m + 2R, where R is the total number of rotations. This gives the required O(n + m) bound for every ordered initial tree and every legal sequence.",
       "sources": [
-        {
-          "title": "Deque conjecture (TCS-6508), public theorem",
-          "url": "https://prove2.me/theorems/249953bd-0971-5fc8-a3be-0f60d648ac07"
-        },
         {
           "title": "A linear bound for deque operations on Splay trees, accepted Lean proof",
           "url": "https://prove2.me/submissions/48d69528-43f9-4b2a-b6dd-e62883393a22"
@@ -4526,6 +4626,10 @@
         {
           "title": "Splay Trees, Davenport-Schinzel Sequences, and the Deque Conjecture",
           "url": "https://arxiv.org/abs/0707.2160v1"
+        },
+        {
+          "title": "Prove2Me · TCS500 #269 · verified target",
+          "url": "https://prove2.me/theorems/249953bd-0971-5fc8-a3be-0f60d648ac07"
         }
       ],
       "area_at_review": "Data structures",
@@ -5634,7 +5738,7 @@
     "TCS-6562": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-12-08",
+      "reviewed_on": "2026-12-27",
       "reason": "Qiaoshu Li proves undecidability for a single equation over two letters, with a conjunction of integer-linear length equalities. The Lean proof fixes the equation and varies only the right-hand side of one length equality to encode a halting instance. Each such input is valid for this card, so a total decider for the card would decide the halting problem.",
       "sources": [
         {
@@ -5660,6 +5764,10 @@
         {
           "title": "Earliest public proof archive, identical ZIP",
           "url": "https://zenodo.org/records/24796525"
+        },
+        {
+          "title": "Prove2Me · TCS500 #74 · verified target",
+          "url": "https://prove2.me/theorems/39c151d2-7477-5be8-89e8-60e4f04d405c"
         }
       ],
       "area_at_review": "Semantics, logic and verification",
@@ -6366,9 +6474,13 @@
     "TCS-6588": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Chekuri–Jain’s planar length-constrained bicriteria results are posted in July and published at APPROX/RANDOM in September. The published introduction still retains the general polynomial-time polylogarithmic DST question. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "Theorem 1 excludes deterministic polynomial-time polylogarithmic approximation under the Satisfiability Hypothesis. This question permits randomized algorithms and asks for an unconditional answer.",
       "sources": [
+        {
+          "title": "Belgi and Nutov · Superpolylogarithmic hardness for Directed Steiner Tree",
+          "url": "https://arxiv.org/abs/2612.31515v1"
+        },
         {
           "title": "Length-Constrained Network Design in Planar Digraphs",
           "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2026.15"
@@ -7404,9 +7516,13 @@
     "TCS-6632": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The budget-feasible procurement preprint has a different private-cost model; its constant claim is not a general welfare-auction mechanism. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The new lower bound for universally truthful auctions uses XOS valuations. The construction permits violations of diminishing returns. The authors explicitly leave the guarantee for submodular bidders open.",
       "sources": [
+        {
+          "title": "Lin, Shi and Xie · The Communication Cost of Beating Bundling in Universally Truthful Combinatorial Auctions",
+          "url": "https://hexagonmath.org/2612.08360v1"
+        },
         {
           "title": "From Compensation Design to Budget-Feasible Mechanisms: A Constant Approximation for Subadditive Valuations",
           "url": "https://arxiv.org/abs/2608.04337"
@@ -8202,11 +8318,23 @@
       "search_query": "Anthropic four lattice papers November 30 exact SVP general lattice basis classical polynomial approximation quantum time"
     },
     "TCS-6668": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Prodromidis and Sly prove polynomial mixing at the infinite-regular-tree uniqueness threshold. The parameter in their theorem is distinguished from the cubic-lattice critical point. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.95,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. Goel gives a polynomial inverse spectral gap at the cubic-lattice critical point, including free boxes and zero field. Dividing the rate-one-per-site generator by L³ gives the discrete random-site kernel minus the identity. That kernel averages conditional-expectation projections, so its spectrum is nonnegative. The log inverse minimum Gibbs mass is O(L³). The gap bound therefore gives polynomial worst-start mixing in individual updates.",
       "sources": [
+        {
+          "title": "Goel · Critical three-dimensional Ising mixing, Theorem 1.1",
+          "url": "https://zenodo.org/records/25374729"
+        },
+        {
+          "title": "Goel · updated proof and scope of the conditional Lean verification",
+          "url": "https://hexagonmath.org/2612.04548v2"
+        },
+        {
+          "title": "Huang · decoupling input, Corollary 14.7",
+          "url": "https://hexagonmath.org/2612.02399v1"
+        },
         {
           "title": "Polynomial Mixing of the critical Glauber Dynamics for the Ising Model",
           "url": "https://arxiv.org/abs/2411.10318"
@@ -8217,7 +8345,17 @@
         }
       ],
       "area_at_review": "Randomized algorithms and sampling",
-      "search_query": "Polynomial mixing of critical three-dimensional Ising dynamics new result theorem conjecture 2026"
+      "search_query": "Polynomial mixing of critical three-dimensional Ising dynamics new result theorem conjecture 2026",
+      "public_date": "2026-12-18",
+      "solution_url": "https://zenodo.org/records/25374729",
+      "date_source": "https://zenodo.org/records/25374729",
+      "date_basis": "Zenodo v1 was published on December 18. The first version includes the inverse-gap estimate for free boxes.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Dave Goel with Claude, ChatGPT and Gemini",
+        "basis": "Goel reports that the models carried out most of the work under his supervision. The proof uses a static estimate of Tzu Chen Huang.",
+        "source_url": "https://hexagonmath.org/2612.04548v2"
+      }
     },
     "TCS-6669": {
       "solved": false,
@@ -9768,9 +9906,13 @@
     "TCS-7215": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "New special-family values and connected examples of finite-power nonattainment are published; they do not decide general effective approximation.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The undecidability result concerns attainment at a finite strong power when the capacity is supplied exactly. It leaves open whether the capacity itself can be approximated to any requested additive accuracy.",
       "sources": [
+        {
+          "title": "No Algorithm Can Tell Whether Shannon Capacity Is Ever Reached, Even When Its Value Is Known",
+          "url": "https://hexagonmath.org/2612.07224v1"
+        },
         {
           "title": "Advances in the Shannon capacity of graphs",
           "url": "https://doi.org/10.3934/math.2026111"
@@ -10028,9 +10170,13 @@
     "TCS-7228": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Li and Wice give a different almost-linear maximum-flow framework without the outer interior-point loop. Their stated final bound is still almost-linear. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The new deterministic algorithm takes O(n) + m^(1+o(1)) arithmetic operations and comparisons. A subpolynomial overhead can exceed every fixed power of log n. The question also specifies word-RAM costs.",
       "sources": [
+        {
+          "title": "Deterministic Strongly Polynomial Maximum Flow in Almost-Linear Time",
+          "url": "https://hexagonmath.org/2612.06531v1"
+        },
         {
           "title": "Maximum Flow Without the Outer IPM",
           "url": "https://arxiv.org/abs/2608.17384"
@@ -10606,9 +10752,13 @@
     "TCS-7267": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "A new revision of the deletion-code paper concerns a different metric and a fixed-number-error regime. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The improvement multiplies the guaranteed number of codewords by a factor of order n. After taking log₂ and dividing by n this gain is O(log n / n). The card requires a fixed positive asymptotic rate gain.",
       "sources": [
+        {
+          "title": "Yuan and Zhu · Constructing Binary Linear Codes Beyond the Gilbert–Varshamov Bound",
+          "url": "https://arxiv.org/abs/2612.33935v1"
+        },
         {
           "title": "Logarithmically larger deletion codes of all distances",
           "url": "https://arxiv.org/abs/2209.11882"
@@ -10844,7 +10994,7 @@
     "TCS-7290": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-11-25",
+      "reviewed_on": "2026-12-27",
       "reason": "For every fixed r at least three, OpenAI proves an exponential bound in k for families of distinct sets of size at most k. This includes every k-uniform family on a finite ground set. The accompanying formalization states the fixed-petal, uniform-set version directly.",
       "sources": [
         {
@@ -10866,6 +11016,10 @@
         {
           "title": "Improved bounds for the sunflower lemma",
           "url": "https://arxiv.org/abs/1908.08483"
+        },
+        {
+          "title": "Prove2Me · TCS500 #35 · verified target",
+          "url": "https://prove2.me/theorems/6b08115f-80b8-558f-991c-1b53cd753e0b"
         }
       ],
       "area_at_review": "Miscellaneous",
@@ -11022,7 +11176,7 @@
     "TCS-7314": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-11-23",
+      "reviewed_on": "2026-12-27",
       "reason": "The dimension-free discrepancy bound applies to every matrix with columns of Euclidean norm at most one. The authors released a machine-checked proof.",
       "sources": [
         {
@@ -11032,6 +11186,10 @@
         {
           "title": "Authors’ Lean proof",
           "url": "https://github.com/junwei-lu/Komlos"
+        },
+        {
+          "title": "Prove2Me · TCS500 #41 · verified target",
+          "url": "https://prove2.me/theorems/cbd05fed-23db-57eb-9483-118f898903d3"
         }
       ],
       "public_date": "2026-09-10",
@@ -11192,9 +11350,13 @@
     "TCS-7326": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "A new implemented fully dynamic structure improves practical performance, with amortized update guarantees. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The dynamic hull has linear space and logarithmic worst-case query time. Its insertion and deletion bounds are amortized. The card requires a logarithmic bound on each update.",
       "sources": [
+        {
+          "title": "Dynamic Planar Convex Hull · formal proof of Theorem 1",
+          "url": "https://github.com/sxlxc/dch/tree/5d76302261dd6f31db6a94add45b697c32ca15a0"
+        },
         {
           "title": "Engineering Fully Dynamic Convex Hulls",
           "url": "https://doi.org/10.4230/LIPIcs.SEA.2026.22"
@@ -11210,9 +11372,13 @@
     "TCS-7328": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Pure heaps receive a near-log-log analysis; an improved standard-heap bound is announced, and a matching bound remains open.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The abstract announces O(log log n) for decrease-key. Section 1 explicitly defers its proof to the full version. Theorem 5.16 and the conclusion of v1 establish O((log log n)² log log log n). The announced bound is still awaiting a public proof in the sources reviewed.",
       "sources": [
+        {
+          "title": "Xu and Tarjan · Efficiency of the Pairing Heap, §1 and Theorem 5.16",
+          "url": "https://arxiv.org/abs/2612.27212v1"
+        },
         {
           "title": "Pure Pairing Heaps",
           "url": "https://arxiv.org/abs/2607.23118v1"
@@ -11504,11 +11670,27 @@
       "search_query": "existsmathbbR versus NP new result theorem conjecture 2026"
     },
     "TCS-7367": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Hamming-distance oracles provide new substring-query tradeoffs in a different preprocessing model. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. A deterministic word-RAM algorithm computes all exact distances in time O(n^(3/2−ε)). Grouping consecutive starts into blocks of m uses O(n/m) overlapping texts of length at most 2m. This gives O(n m^(1/2−ε)) for arbitrary pattern lengths. Deterministic correctness suffices for the Las Vegas requirement.",
       "sources": [
+        {
+          "title": "Fischer, Jin, Polak and Uznański · Text-to-Pattern Hamming Distances, Theorem 1.1",
+          "url": "https://arxiv.org/abs/2612.33667v1"
+        },
+        {
+          "title": "Prove2Me · completed mission #236",
+          "url": "https://prove2.me/missions/TCS500_%23236_%C2%B7_Text-to-pattern_Hamming_distances_below_the_square-root_barrier"
+        },
+        {
+          "title": "cecece · public theorem history",
+          "url": "https://prove2.me/users/cecece-a37db5cc-5277-43c0-8b43-a411de28dbde?tab=theorems"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://prove2.me/theorems/5e6abf4d-4a8c-52b4-9851-4342f82de7d4"
+        },
         {
           "title": "Hamming Distance Oracles",
           "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CPM.2026.1"
@@ -11523,7 +11705,17 @@
         }
       ],
       "area_at_review": "String algorithms and bioinformatics",
-      "search_query": "Text-to-pattern Hamming distances below the square-root barrier new result theorem conjecture 2026"
+      "search_query": "Text-to-pattern Hamming distances below the square-root barrier new result theorem conjecture 2026",
+      "public_date": "2026-12-20",
+      "solution_url": "https://arxiv.org/abs/2612.33667v1",
+      "date_source": "https://arxiv.org/abs/2612.33667v1",
+      "date_basis": "The arXiv v1 submission is dated December 20. The Prove2Me proof followed on December 23.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Nick Fischer, Ce Jin, Adam Polak and Przemysław Uznański with ChatGPT Astra 6",
+        "basis": "The authors report independently prompting ChatGPT Astra 6 and obtaining different proofs. The later public Lean proof is credited separately.",
+        "source_url": "https://arxiv.org/abs/2612.33667v1"
+      }
     },
     "TCS-7374": {
       "solved": false,
@@ -11804,11 +11996,19 @@
       }
     },
     "TCS-7389": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The nearly cubic upper and lower query bounds are for isotropic rounding. They do not give a lower bound for all volume estimators or a nearly quadratic volume algorithm.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-27",
+      "reason": "No. At relative error 1/10 and success probability 2/3, Peng and Wu require Ω(n^(5/2)/log² n) membership queries in worst-case expectation. Scaling their hard bodies to unit inner radius gives outer radius O(√n), within the promise for a = 1 for large n. This rules out n² times any fixed power of log n.",
       "sources": [
+        {
+          "title": "Peng and Wu · Superquadratic Membership Query Lower Bounds for Convex Body Volume Estimation, Theorem 1",
+          "url": "https://zenodo.org/records/25539610"
+        },
+        {
+          "title": "Peng and Wu · later nearly cubic membership-query lower bound",
+          "url": "https://hexagonmath.org/2612.07645v1"
+        },
         {
           "title": "Near-Optimal Oracle Bounds for Isotropic Rounding",
           "url": "https://arxiv.org/abs/2610.06706"
@@ -11819,7 +12019,17 @@
         }
       ],
       "area_at_review": "Optimization and numerics",
-      "search_query": "Nearly quadratic oracle complexity for convex-body volume new result theorem conjecture 2026"
+      "search_query": "Nearly quadratic oracle complexity for convex-body volume new result theorem conjecture 2026",
+      "public_date": "2026-12-23",
+      "solution_url": "https://zenodo.org/records/25539610",
+      "date_source": "https://zenodo.org/records/25539610",
+      "date_basis": "Zenodo lists December 23 as the publication date of version 1.0.0. Its Theorem 1 already gives a superquadratic lower bound.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Qian Peng and Peiwei Wu",
+        "basis": "The authors describe leading the project with Antigravity and Codex assisting in proof exploration, checks and writing.",
+        "source_url": "https://zenodo.org/records/25539610"
+      }
     },
     "TCS-7396": {
       "solved": null,
@@ -12302,18 +12512,40 @@
       "search_query": "prophet secretary optimal ratio 0.7005 0.7235 full information known distributions November 30"
     },
     "TCS-7480": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The online monograph retains Open Problem 6.30 and separately records Feige’s asymptotic lower bound.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-27",
+      "reason": "Yes. For an irreducible reversible chain started in stationarity, the paper gives E[C] ≥ (n−1) Hₙ₋₁ / W, where W is the stationary probability that a step changes state. Since 0 < W ≤ 1 this implies the requested bound. Section O.34 reports a full local Lean check. The public Prove2Me proof still has two outstanding numerical certificates.",
       "sources": [
+        {
+          "title": "Rozhoň · The minimum stationary cover time of a reversible Markov chain",
+          "url": "https://hexagonmath.org/2612.08277v1"
+        },
+        {
+          "title": "Prove2Me · current status of the all-orders theorem",
+          "url": "https://prove2.me/theorems/5c4a252c-659e-5212-96fa-19fcb0d1c2b7"
+        },
+        {
+          "title": "Aquila · bounds at small and large orders",
+          "url": "https://hexagonmath.org/2612.05108v1"
+        },
         {
           "title": "Reversible Markov Chains and Random Walks on Graphs",
           "url": "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S6.html"
         }
       ],
       "area_at_review": "Randomized algorithms and sampling",
-      "search_query": "Stationary-start cover-time lower bound new result theorem conjecture 2026"
+      "search_query": "Stationary-start cover-time lower bound new result theorem conjecture 2026",
+      "public_date": "2026-12-26",
+      "solution_url": "https://hexagonmath.org/2612.08277v1",
+      "date_source": "https://hexagonmath.org/2612.08277v1",
+      "date_basis": "The all-orders paper appeared on Hexagon on December 26. The earlier small- and large-order results leave an intermediate range.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+        "basis": "Rozhoň directed the project. The provenance statement credits Codex with the mathematical argument, arithmetic checks, Lean proofs and manuscript.",
+        "source_url": "https://hexagonmath.org/2612.08277v1"
+      }
     },
     "TCS-7481": {
       "solved": false,
@@ -12346,9 +12578,13 @@
     "TCS-7488": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The source explicitly retains the general directed question and notes an earlier flawed attempt. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "The pivot-exchange listing covers spanning trees of undirected graphs. Orienting those trees from a root gives both directions of each available edge as options. An arbitrary directed graph can forbid just one direction, and the general arborescence question remains.",
       "sources": [
+        {
+          "title": "Pivot Gray codes for spanning trees · proof repository",
+          "url": "https://github.com/jamesyc/proofs/tree/bb8bc80b4766320822216a3e4e48522676612a90/PivotGray"
+        },
         {
           "title": "Listing Spanning Trees of Outerplanar Graphs by Pivot-Exchanges",
           "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol327-stacs2025/html/LIPIcs.STACS.2025.16/LIPIcs.STACS.2025.16.html"
@@ -12388,9 +12624,13 @@
     "TCS-7507": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Assadi, Kesselheim and Singla obtain an O((log log m)³) expected approximation with O(n) demand queries. The current search found no result settling the full statement.",
+      "reviewed_on": "2026-12-27",
+      "reason": "Lin, Shi and Xie exclude a constant guarantee for universally truthful auctions even on XOS inputs. Their argument fixes the random draw before imposing truthfulness. The card requires truthfulness only in expectation, so the lower bound does not apply.",
       "sources": [
+        {
+          "title": "Lin, Shi and Xie · The Communication Cost of Beating Bundling in Universally Truthful Combinatorial Auctions",
+          "url": "https://hexagonmath.org/2612.08360v1"
+        },
         {
           "title": "Improved Truthful Mechanisms for Subadditive Combinatorial Auctions: Breaking the Logarithmic Barrier",
           "url": "https://arxiv.org/abs/2010.01420"
@@ -12418,11 +12658,23 @@
       "search_query": "Constant price of stability for undirected network design new result theorem conjecture 2026"
     },
     "TCS-7510": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The contributed problem explicitly identifies the expected-welfare DSIC gap. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-27",
+      "reason": "No. Theorem 1 forces a positive expected welfare loss even for independent uniform values in {1/2, 1} and deterministic binary allocation oracles. It allows a simulator to discard parts of an observed allocation and bounds only the average number of queries over the prior. Returning an observed allocation unchanged with polynomial cost on every profile would meet both weaker restrictions, contradicting the theorem.",
       "sources": [
+        {
+          "title": "Banihashem, Hajiaghayi and Lucier · Query Lower Bounds for Black-Box Dominant-Strategy Truthful Reductions",
+          "url": "https://arxiv.org/abs/2612.35189v1"
+        },
+        {
+          "title": "Dated proof archive · first commit with Theorem 1",
+          "url": "https://github.com/kbanihashem/dsic-lean/commit/05b4ed2bdf2a85f12cc82806c71a31b1f282fa68"
+        },
+        {
+          "title": "Lean proof of the result for this question",
+          "url": "https://github.com/kbanihashem/dsic-lean/blob/05b4ed2bdf2a85f12cc82806c71a31b1f282fa68/DownwardPaper.zip"
+        },
         {
           "title": "Black-Box Reductions to DSIC Mechanism Design",
           "url": "https://github.com/aieconcs/econcs-bench/blob/main/black-box-dsic-mechanism-design/PROBLEM.md"
@@ -12433,7 +12685,17 @@
         }
       ],
       "area_at_review": "Algorithmic game theory, mechanism design and fair division",
-      "search_query": "Black-box conversion to dominant-strategy truthfulness without expected-welfare loss new result theorem conjecture 2026"
+      "search_query": "Black-box conversion to dominant-strategy truthfulness without expected-welfare loss new result theorem conjecture 2026",
+      "public_date": "2026-12-18",
+      "solution_url": "https://arxiv.org/abs/2612.35189v1",
+      "date_source": "https://github.com/kbanihashem/dsic-lean/commit/05b4ed2bdf2a85f12cc82806c71a31b1f282fa68",
+      "date_basis": "The linked public Lean archive contains the lower bound in a December 18 commit, used as the date proxy. The arXiv submission followed on December 21.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Kiarash Banihashem, MohammadTaghi Hajiaghayi and Brendan Lucier with GPT Astra",
+        "basis": "The authors describe directing the work and checking the arguments developed with GPT Astra. Their paper links the formal proof archive.",
+        "source_url": "https://arxiv.org/abs/2612.35189v1"
+      }
     },
     "TCS-7512": {
       "solved": false,
@@ -12474,9 +12736,13 @@
     "TCS-7514": {
       "solved": false,
       "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "New structural results establish Frankl’s conjecture at height four and analyze the next height. The general finite union-closed family is unrestricted.",
+      "reviewed_on": "2026-12-27",
+      "reason": "Long proves that Frankl’s conjecture implies a sharp characterization of the equality case. The argument assumes the general frequency bound asked for here.",
       "sources": [
+        {
+          "title": "Long · Frankl’s conjecture and the equality case for union-closed families",
+          "url": "https://hexagonmath.org/2612.06645v2"
+        },
         {
           "title": "arXiv:2608.25147",
           "url": "https://arxiv.org/abs/2608.25147"
@@ -12570,7 +12836,7 @@
     "TCS-7519": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-11-24",
+      "reviewed_on": "2026-12-27",
       "reason": "The public Lean artifact proves the negation of the uniform constant lower bound for distinct subset sums. Epoch AI identifies it as a successful GPT-6 Astra run in its additional attempts.",
       "sources": [
         {
@@ -12588,6 +12854,10 @@
         {
           "title": "Erdős Problem 1",
           "url": "https://www.erdosproblems.com/1"
+        },
+        {
+          "title": "Prove2Me · TCS500 #350 · verified target",
+          "url": "https://prove2.me/theorems/40e08d38-daec-5322-910c-38e4789404cc"
         }
       ],
       "area_at_review": "Miscellaneous",

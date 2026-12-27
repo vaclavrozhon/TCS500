@@ -320,5 +320,47 @@
     "date": "2026-12-14",
     "date_source": "https://github.com/mglisse/math/commit/8e3808ce7c1b7f516a86aa4c46e7d756fe49d938",
     "note": "Atlas500.B.tcs0417_yes uses the benchmark module GroupB.Continuous unchanged and derives its conclusion from Voronoi.line_voronoi_upper. We compared the source against the statement without running a local replay."
+  },
+  "TCS-0318": {
+    "statement_sha256": "26441ef02d33a24438a6d65aabe5c80031be8ada326328fd2d35e4be2daa2cd4",
+    "url": "https://github.com/FireflySentinel/halving-lines/blob/50571f0146767ca3bb9b7999b49c0da9063f89b6/lean/Halving/KSets.lean#L267",
+    "date": "2026-12-20",
+    "date_source": "https://github.com/FireflySentinel/halving-lines/commit/50571f0146767ca3bb9b7999b49c0da9063f89b6",
+    "note": "Halving.kSets_upper bounds the number of strictly separable k-sets by C n k^ε for every positive ε and every admissible k. This yields the infimum zero by nonnegativity. The earlier n^(1+ε) estimate alone would not give this dependence on k."
+  },
+  "TCS-7510": {
+    "statement_sha256": "196152c6909c7588810795dab4a549cacf070edb6b7a8cb5b03afd4abc915a3b",
+    "url": "https://github.com/kbanihashem/dsic-lean/blob/05b4ed2bdf2a85f12cc82806c71a31b1f282fa68/DownwardPaper.zip",
+    "date": "2026-12-18",
+    "date_source": "https://github.com/kbanihashem/dsic-lean/commit/05b4ed2bdf2a85f12cc82806c71a31b1f282fa68",
+    "note": "Downward/Adaptive.lean sets out the adaptive oracle model. Downward/Paper/Completion.lean proves theorem1 and corollary1. The two-value binary instances are valid inputs here, and a per-profile polynomial bound implies the prior-averaged bound in the archive."
+  },
+  "TCS-7367": {
+    "statement_sha256": "d9615fb5b15d252d470555bdd692bef343372585f40dc104b15cb10ea23fb743",
+    "url": "https://prove2.me/theorems/5e6abf4d-4a8c-52b4-9851-4342f82de7d4",
+    "date": "2026-12-23",
+    "date_source": "https://prove2.me/missions/TCS500_%23236_%C2%B7_Text-to-pattern_Hamming_distances_below_the_square-root_barrier",
+    "note": "Prove2Me marks TCS500.Atlas.TCS7367 proved by cecece. This is the benchmark target TCS500.Full.D.hammingAlign, which requires all exact alignments and a fixed power saving in the pattern length."
+  },
+  "TCS-0913": {
+    "statement_sha256": "270ba97c4b1bd0a74bb9ad7c89369359c6fe6f400de96e8ccea4f9072b1840b4",
+    "url": "https://github.com/Lampese/s-word-problem/blob/4aa10cc30c7fca2a797fa5616b51addad2a63b6a/SC/Answer97.lean#L58",
+    "date": "2026-12-22",
+    "date_source": "https://github.com/Lampese/s-word-problem/commit/4aa10cc30c7fca2a797fa5616b51addad2a63b6a",
+    "note": "RTA97.correct proves the Boolean decision procedure correct for Converts, the finite undirected closure of context-closed S reduction. The input type has only S and binary application."
+  },
+  "TCS-4376": {
+    "statement_sha256": "f6c1b2bec5d68cf377446531d670f496c1e5dd3164536be95001a6cb8d031674",
+    "url": "https://prove2.me/theorems/eb6ca652-925d-5dea-8239-14d4aad4f01d",
+    "date": "2026-12-25",
+    "date_source": "https://prove2.me/missions/TCS500_%23172_%C2%B7_Planar_graphs_from_local_neighborhoods",
+    "note": "The verified target TCS500.Atlas.TCS4376 is TCS500.Full.D.planarLocal. It counts unordered edge discrepancies once and quantifies over all finite simple planar graphs."
+  },
+  "TCS-3906": {
+    "statement_sha256": "c5316987c3f355c13dc539056b632393a99d0af0ed283100ef9ccc7d3dc95c9e",
+    "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d",
+    "date": "2026-12-25",
+    "date_source": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing",
+    "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption."
   }
 }
