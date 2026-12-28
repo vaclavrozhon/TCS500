@@ -6,15 +6,15 @@
   "is_new": true,
   "evidence": "reviewed",
   "status": "uncertain",
-  "formal": "Does there exist a universal constant \\(c>0\\) such that the following holds? For every nonempty Boolean hypothesis class \\(H\\subseteq\\{0,1\\}^{X}\\) of finite VC dimension \\(d\\ge1\\), and every integer \\(n\\ge d\\), there is a proper randomized learner \\(A:(X\\times\\{0,1\\})^n\\to H\\) satisfying both \\[\\forall P,\\quad \\operatorname{CMI}_{P}(A)\\le cd\\] and \\[\\forall s\\in(X\\times\\{0,1\\})^n,\\quad \\mathbb E_{W\\sim A(s)}\\widehat L_s(W)\\le\\inf_{h\\in H}\\widehat L_s(h)+c\\sqrt{d/n}?\\] The first quantifier ranges over all labeled-data distributions in the measurable model below, including nonrealizable distributions. The second ranges over every deterministic sample, including samples with conflicting labels. The same learner must satisfy both guarantees; it may depend on \\(H,n\\), but not on \\(P\\). This is the original source’s main agnostic Conjecture 6, recovered from the imported introduction excerpt, not its different realizable or improper variants.",
+  "formal": "Let \\(X\\) be an instance space and \\(H\\subseteq\\{0,1\\}^{X}\\) a nonempty class of binary classifiers. Give both spaces standard Borel structures with jointly Borel evaluation. Put \\(Z=X\\times\\{0,1\\}\\). Does there exist a universal real constant \\(c>0\\) such that, for every such presentation of finite VC dimension \\(d\\ge 1\\) and every integer \\(n\\ge d\\), one proper randomized learner \\(A\\) has both properties below?\n\nFor every ordered sample \\(s\\in Z^{n}\\), including samples with repetitions or conflicting labels,\n\\[\\mathbb E_{W\\sim A(s)}\\widehat L_s(W)\\le\\inf_{h\\in H}\\widehat L_s(h)+c\\sqrt{d/n}.\\]\n\nFor every probability law \\(P\\) on \\(Z\\), including nonrealizable laws, there exists a Borel probability kernel \\(K_P\\) from \\(Z^{n}\\) to \\(H\\) such that\n\\[K_P(s)=A(s)\\quad\\text{for }P^{n}\\text{-almost every }s,\\qquad \\operatorname{CMI}_P(K_P)\\le cd.\\]\nChoose \\(A\\) before \\(P\\). Only the version \\(K_P\\) may depend on \\(P\\).",
   "source_formulation": {
     "text": "For every VC class, does there exist a proper learner with conditional mutual information linear in VC dimension and expected empirical loss within a universal constant times the square root of dimension divided by sample size of the best empirical loss?",
-    "caption": "Editorial paraphrase",
+    "caption": "Editorial paraphrase of Conjecture 6. The standard Borel and completed i.i.d. conventions in the formal question come from the revised mission.",
     "format": "editorial_paraphrase",
     "citation": "primary"
   },
   "why": "Classical VC theory controls prediction error through the richness of a class. This question asks whether the same optimal scale can always be realized by a learner whose whole output reveals only a dimension-proportional amount about which examples were used. The joint information and empirical-accuracy requirements make it a statement about the learner itself.",
-  "status_note": "Historical source: Steinke–Zakynthinou 2020 Conjecture 6, the proper agnostic statement. The known November 2020 negative theorem concerns Conjectures 7–8 with smaller realizable empirical error, and the checked 2021/2025 information analyses do not themselves match Conjecture 6. Crucially, the official FOCS 2026 accepted list and Hanneke’s author page list “The optimal information complexity of VC learning” by Hanneke and Juexiao Wang. No theorem text or manuscript link was located in the bounded checks on 16 September 2026. Current status is therefore uncertain, with that specific comparison outstanding; this review does not assert that the conjecture remains open.",
+  "status_note": "The December 27 revision allows a Borel version for each product law. The global kernel and nonstandard-space obstructions do not settle this question. The review found no resolution of the full revised target.",
   "progress": [
     {
       "date": "2020-07",
@@ -23,7 +23,7 @@
     },
     {
       "date": "2020-11",
-      "text": "Haghifam and coauthors refute the faster proper realizable variants in Theorem 4.2; Remark 4.3 distinguishes optimal chained generalization bounds from the original full-output CMI question.",
+      "text": "Haghifam and coauthors refute the faster proper realizable variants in Theorem 4.2. Remark 4.3 distinguishes optimal chained generalization bounds from the original full-output CMI question.",
       "citation": "properlower"
     },
     {
@@ -33,8 +33,18 @@
     },
     {
       "date": "2026-09-16",
-      "text": "Verified the FOCS 2026 acceptance and author entry for Hanneke–Wang’s directly relevant new paper. A bounded exact-title, author and repository search did not locate theorem text. Present status remains uncertain pending that comparison.",
+      "text": "The FOCS 2026 list includes the paper by Hanneke and Wang.",
       "citation": "focs"
+    },
+    {
+      "date": "2026-10",
+      "text": "The Hanneke–Wang manuscript bounds evaluated conditional information for realizable samples. The learner in Conjecture 6 faces arbitrary labels and its entire output is observed.",
+      "citation": "hw"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "The revised mission permits a Borel version for each training law on standard Borel spaces. The earlier refutation concerns the superseded global kernel requirement.",
+      "citation": "current"
     }
   ],
   "references": [
@@ -85,11 +95,43 @@
       "year": 2026,
       "url": "https://stevehanneke.com/",
       "locator": "2026 publication list checked 16 September 2026; lists the FOCS paper without a manuscript link. Used only as a current-status lead, not evidence for particular mathematical claims"
+    },
+    {
+      "id": "hw",
+      "title": "The optimal information complexity of VC learning",
+      "authors": "Steve Hanneke and Juexiao Wang",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2610.10600v3",
+      "locator": "Abstract and main result on evaluated conditional mutual information"
+    },
+    {
+      "id": "scope",
+      "title": "Scope of the proposed agnostic VC theorem",
+      "authors": "Solved Conjectures Project",
+      "year": 2026,
+      "url": "https://itsdavis.com/solved-conjectures/results/steinke-zakynthinou-agnostic-vc/scope/",
+      "locator": "Standard Borel spaces, jointly Borel evaluation, completed iid laws"
+    },
+    {
+      "id": "former",
+      "title": "Former global-kernel formulation of mission #418",
+      "authors": "Prove2Me",
+      "year": 2026,
+      "url": "https://prove2.me/theorems/6117e02f-6984-5197-83c8-e96f2239b594",
+      "locator": "Superseded on December 27, 2026"
+    },
+    {
+      "id": "current",
+      "title": "TCS500 mission #418 · revised theorem",
+      "authors": "Prove2Me",
+      "year": 2026,
+      "url": "https://prove2.me/theorems/645bb2c7-ddd6-5df2-99cb-00165d292dbf",
+      "locator": "TCS500.Atlas.TCS5847Completed, December 27, 2026"
     }
   ],
   "related": [],
   "criterion": "characterization",
-  "review_note": "Completed individual review against P versus NP on 2026-09-16; see research/card-completion-20260913/reviews.jsonl.",
+  "review_note": "Rechecked on December 28 against the revised Prove2Me mission, the COLT question and the scope of the VC-one obstruction.",
   "candidate_id": "029a4f2215b7a500",
   "source_excerpt_complete": false,
   "model_self_contained": true,
@@ -110,32 +152,30 @@
   },
   "working_summary": {
     "sentences": [
-      "The card asks whether every finite-VC binary class has a proper learner whose whole output has conditional information only linear in the dimension.",
-      "The same learner must achieve expected training error within a universal square-root dimension-to-sample-size term of the best hypothesis on every sample.",
-      "The information experiment reveals two candidates per training position and measures what the output says about the hidden choices.",
-      "Known negative results concern stricter realizable training guarantees, while other optimal generalization analyses use different information bounds.",
-      "A directly relevant FOCS 2026 paper is accepted but its theorem text was not located, so the completed formulation retains uncertain current status."
+      "Can a learner choose a classifier from a given class while revealing only a number of bits proportional to its VC dimension?",
+      "On every training sample the expected error must be within a universal constant times the square root of dimension divided by sample size of the best empirical error.",
+      "The observer sees two examples for each position and the entire output classifier, and tries to infer which example was used at each position.",
+      "One learner must work for all laws, but each law can use its own Borel kernel agreeing with the learner almost surely.",
+      "The earlier counterexample on standard Borel spaces precludes one global Borel kernel."
     ],
     "basis": "saved_sources",
     "source_basis": "individual_source_review",
-    "written_on": "2026-09-16",
+    "written_on": "2026-12-28",
     "source_refs": [
       "primary",
-      "properlower",
-      "fast",
-      "projection",
-      "focs",
-      "author"
+      "scope",
+      "current",
+      "former"
     ]
   },
   "related_problem_ids": [
     "TCS-0671",
     "TCS-6541"
   ],
-  "updated_at": "2026-09-16T02:32:36+00:00",
+  "updated_at": "2026-12-28T07:13:00+00:00",
   "question_type": "yes_no",
-  "definitions": "A hypothesis is a total function \\(h:X\\to\\{0,1\\}\\). A finite set \\(V\\subseteq X\\) is shattered if every map \\(V\\to\\{0,1\\}\\) is the restriction of a hypothesis in \\(H\\); the VC dimension is the supremum of sizes of shattered finite sets. For a labeled sequence \\(s=((x_i,y_i))_{i=1}^n\\), its empirical zero-one loss is \\(\\widehat L_s(h)=n^{-1}\\sum_{i=1}^n\\mathbf1\\{h(x_i)\\ne y_i\\}\\). Samples are ordered and may contain repeated points. Proper means that every output is a member of \\(H\\), rather than an arbitrary Boolean predictor. The expected empirical loss averages only the learner’s private randomness, with the input sequence held fixed. There is no running-time, finite encoding, efficient evaluation, or finite/countable-domain restriction.\n\nThe following explicit measurable-kernel convention makes the source’s probability notation meaningful. Equip \\(X\\) and the hypothesis space \\(H\\) with sigma-algebras for which evaluation \\((h,x)\\mapsto h(x)\\) is jointly measurable; binary labels have all subsets. The statement quantifies over such measurable presentations of the classes. A randomized learner is a probability kernel from the product sample space into \\(H\\): for each input it assigns a probability distribution on \\(H\\), and probabilities of measurable output events vary measurably with the input. Deterministic learners are included. All distributions \\(P\\) on the labeled product space are allowed. This is a stated probability-interface convention, not a finite-domain specialization, a premise that a measurable empirical-risk minimizer exists, or a claim about nonmeasurable learning rules. It should be retained explicitly in a formalization.\n\nFor \\(\\operatorname{CMI}_{P}(A)\\), draw a supersample \\(\\widetilde Z=(Z_{i,b})_{1\\le i\\le n,\\ b\\in\\{0,1\\}}\\) of \\(2n\\) independent labeled examples from \\(P\\), and independently draw a uniformly random selector \\(B\\in\\{0,1\\}^n\\). Let \\(\\widetilde Z_B=(Z_{i,B_i})_{i=1}^n\\), then draw \\(W\\) from the kernel \\(A(\\widetilde Z_B)\\) using no access to the unselected examples. Define \\[\\operatorname{CMI}_{P}(A)=I(W;B\\mid\\widetilde Z)=n-H(B\\mid W,\\widetilde Z)\\] in bits. Here \\(H(B\\mid W,\\widetilde Z)=\\mathbb E[-\\sum_{b\\in\\{0,1\\}^n}p_b\\log_2 p_b]\\), where \\(p_b=\\mathbb E[\\mathbf1\\{B=b\\}\\mid\\sigma(W,\\widetilde Z)]\\), and \\(0\\log_2 0=0\\). This finite-selector definition uses conditional expectation and does not need pointwise conditional densities on arbitrary domains. The quantity lies between zero and \\(n\\). It measures the complete hypothesis-valued output \\(W\\) under its stated measurable structure, not merely the labels it predicts on the supersample and not the learner’s unreleased random seed. Changing logarithm base only rescales the universal constant. The learner cannot see \\(P\\), the supersample or selector as additional inputs. The accuracy slack and information constant are uniform over all classes, dimensions and sample sizes; a bound with an extra \\(\\log n\\), or with a class-dependent constant, is a different assertion.",
-  "answer_criterion": "Give a Lean-checked proof of Conjecture 6 in the explicitly stated probability convention, or prove its logical negation. A positive answer supplies one universal \\(c\\) and a proper probability kernel for every admitted \\(H,n\\), with the distribution-uniform CMI bound and pointwise empirical-loss bound both established. A negative answer must show that for every proposed \\(c>0\\), some admitted class and sample size defeat every proper kernel: either some distribution violates the information bound, or some deterministic sample violates the expected empirical-loss bound. A counterexample only to exact consistency or to empirical loss \\(O(d/n)\\) does not refute the allowed \\(O(\\sqrt{d/n})\\) slack here. A generalization bound using a different information quantity, an improper output, or a distribution-dependent learner does not prove this claim. The target is existence with universal constants, not a numerical quantity requiring additive approximation.",
+  "definitions": "A standard Borel space is a measurable space isomorphic to a Borel subset of a complete separable metric space. Evaluation is the map \\((h,x)\\mapsto h(x)\\) from \\(H\\times X\\) to the discrete labels. Joint Borel measurability means that the inverse image of each label is Borel in the product. A finite set of points is shattered if every binary labeling of those points is realized by a member of \\(H\\). The VC dimension is the largest size of a shattered set.\n\nA proper randomized learner assigns to each sample \\(s=((x_i,y_i))_{i=1}^{n}\\) a probability measure \\(A(s)\\) on \\(H\\). Its empirical zero-one loss on output \\(h\\) is \\(\\widehat L_s(h)=n^{-1}\\sum_{i=1}^{n}\\mathbf1\\{h(x_i)\\ne y_i\\}\\). The expectation at a fixed sample averages the learner’s randomness. The learner may depend on the presentation and \\(n\\). There is no computational bound or cardinality restriction on the two spaces.\n\nA Borel probability kernel \\(K_P\\) assigns a probability measure to each sample so that \\(s\\mapsto K_P(s)(D)\\) is Borel for every Borel \\(D\\subseteq H\\). The equality to \\(A(s)\\) is equality of measures outside a single \\(P^{n}\\)-null set, where \\(P^{n}\\) is the law of \\(n\\) independent draws from \\(P\\). The exceptional set can vary with \\(P\\). The accuracy bound for \\(A\\) holds even on that set.\n\nFor the conditional mutual information, draw a table \\(U=(U_{i,b})_{1\\le i\\le n,\\,b\\in\\{0,1\\}}\\) of independent examples with law \\(P\\). Independently choose a uniform selector \\(S\\in\\{0,1\\}^{n}\\). In row \\(i\\) take entry \\(U_{i,S_i}\\), forming a training sample \\(U_S\\). Draw \\(W\\) from \\(K_P(U_S)\\). The information in bits is\n\\[\\operatorname{CMI}_P(K_P)=I(S;W\\mid U)=n-\\mathsf H(S\\mid U,W).\\]\nHere \\(\\mathsf H(S\\mid U,W)=\\mathbb E[-\\sum_{b\\in\\{0,1\\}^{n}}p_b\\log_2 p_b]\\), where \\(p_b=\\mathbb E[\\mathbf1\\{S=b\\}\\mid\\sigma(U,W)]\\) and \\(0\\log_2 0=0\\). The observation is the entire returned hypothesis. The joint law is independent of the choice of version because \\(U_S\\) has law \\(P^{n}\\).",
+  "answer_criterion": "Give a complete Lean-checked proof or refutation of the standard Borel, completed i.i.d. formulation of Steinke and Zakynthinou’s agnostic Conjecture 6. A positive answer must establish the existence of one distribution-independent \\(A\\) for each presentation and sample size, with a universal \\(c>0\\). Prove the empirical bound on every sample and the version and full-output information requirements for every law. A negative answer must rule this out for every candidate constant. An obstruction only to one globally Borel kernel, a class outside the standard Borel setting, or a failure of one proposed learning rule is insufficient.",
   "context_blocks": [
     {
       "text": "Conditional mutual information exposes two candidates for each training position and measures what the final hypothesis reveals about which candidate was selected. Conditioning on both candidates avoids the unbounded information cost that can arise when an algorithm reveals a real-valued observation under ordinary mutual information.",
@@ -146,7 +186,7 @@
       "citation": "primary"
     },
     {
-      "text": "The source also states Conjectures 7 and 8 for realizable samples. They demand expected empirical loss \\(O(d/n)\\), or zero, together with the linear information bound. Haghifam and coauthors’ Theorem 4.2 refutes those two proper-learning claims, even if the information bound is replaced by an arbitrary dimension-only function. Its smaller empirical-loss allowance is essential; that theorem does not supply a refutation of Conjecture 6 as displayed here.",
+      "text": "The source also states Conjectures 7 and 8 for realizable samples. They demand expected empirical loss \\(O(d/n)\\), or zero, together with the linear information bound. Haghifam and coauthors’ Theorem 4.2 refutes those two proper-learning claims, even if the information bound is replaced by an arbitrary dimension-only function. Its smaller empirical-loss allowance is essential. That theorem does not supply a refutation of Conjecture 6 as displayed here.",
       "citation": "properlower"
     },
     {
@@ -162,23 +202,26 @@
       "citation": "projection"
     },
     {
-      "text": "The official FOCS 2026 list now includes Hanneke and Wang’s “The optimal information complexity of VC learning.” The author’s publication page confirms the entry, but the checked entries supply no manuscript or theorem statement. This is a concrete unresolved status lead: the title alone does not establish whether the proper agnostic Conjecture 6, a realizable variant, or another information model has been settled. The card therefore retains uncertain status rather than asserting current openness or a resolution.",
-      "citation": "focs"
+      "text": "Hanneke and Wang bound information about the loss vector in the realizable setting. This question includes arbitrary labeled distributions and observes the whole output hypothesis.",
+      "citation": "hw"
+    },
+    {
+      "text": "The former version required a single Borel probability kernel. The Solved Conjectures Project refutes this stronger requirement by repeating one positively labeled point. A kernel satisfying the empirical bound would make a non-Borel analytic set Borel. Analytic sets are measurable after completion for each probability law, so this argument leaves the present version open.",
+      "citation": "scope"
+    },
+    {
+      "text": "Mission #418 was revised on December 27, 2026. Standard Borel spaces and versions under each product law are explicit conventions of this revision. The empirical comparison remains pointwise for the same learner across all laws.",
+      "citation": "current"
     }
   ],
-  "formulation_reviewed_on": "2026-09-16",
+  "formulation_reviewed_on": "2026-12-28",
   "statement_review": {
     "status": "revised",
-    "reviewed_on": "2026-09-16",
+    "reviewed_on": "2026-12-28",
     "remaining_issue": "",
     "notes": [
-      "Recovered the full numbered main agnostic Conjecture 6 from the truncated introduction, without replacing it by an improper or faster realizable target.",
-      "Defined proper probability kernels, pointwise expected empirical error, all labeled distributions, the supersample/selector experiment and complete-output CMI in bits.",
-      "Made the probability-interface convention explicit without imposing finite/countable domains or a measurable-ERM-existence premise; stated universal constants and full negation.",
-      "Checked that the 2020 lower bound refutes Conjectures 7–8 only, and that later generalization/projection bounds have different guarantees.",
-      "Found the directly relevant FOCS 2026 Hanneke–Wang acceptance but no available theorem text; kept uncertain status and documented this precise status-check gap.",
-      "Individually assessed provisional importance at 85, replaced generic communication context with learning-specific material and preserved category and provenance.",
-      "Split the two later-results statements so each cites its own checked primary theorem."
+      "Compared the current formal statement to TCS500.Atlas.TCS5847Completed. One learner has pointwise empirical accuracy. For every distribution a kernel agrees with it almost surely as a measure and meets the full-output information bound.",
+      "Retained Conjecture 6 and marked the completed i.i.d. measurability convention explicitly."
     ],
     "scope": "Individual formulation and source review; current-status limits are recorded separately."
   },
@@ -222,9 +265,9 @@
     "learning"
   ],
   "definition_revision": {
-    "date": "2026-11-20",
-    "scope": "Shared terminology, cross-references and notation; not a fresh open-status or full formulation review.",
-    "text_edits": false,
+    "date": "2026-12-28",
+    "scope": "Adopt the corrected version requirement from Prove2Me mission #418. Preserve the earlier target in the version history.",
+    "text_edits": true,
     "typography_normalized": false
   }
 }
