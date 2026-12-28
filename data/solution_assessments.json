@@ -4188,17 +4188,25 @@
       "search_query": "Pseudorandom functions from worst-case hardness of learning new result theorem conjecture 2026"
     },
     "TCS-5847": {
-      "solved": true,
-      "probability_solved": 0.99,
+      "solved": false,
+      "probability_solved": 0.05,
       "reviewed_on": "2026-12-28",
-      "reason": "No. Proposition 6.4 gives a VC-dimension-one class with jointly Borel evaluation. For n > max{1, c²}, accuracy on every sample would let a proper probability kernel detect a non-Borel set by repeating a positive example. This contradicts measurability before the information bound is imposed. The conclusion uses the card’s kernel convention.",
+      "reason": "Mission #418 changed on December 27. The current question requires one learner accurate on every sample, with a Borel kernel version almost surely under each training law. Proposition 6.4 of the Solved Conjectures Project refutes the former single-kernel requirement. A non-Borel analytic range is universally measurable, so that argument leaves the revised target open.",
       "sources": [
+        {
+          "title": "Current target of mission #418 · standard Borel spaces and completed i.i.d. laws",
+          "url": "https://prove2.me/theorems/645bb2c7-ddd6-5df2-99cb-00165d292dbf"
+        },
+        {
+          "title": "Former target · superseded on December 27",
+          "url": "https://prove2.me/theorems/6117e02f-6984-5197-83c8-e96f2239b594"
+        },
         {
           "title": "Solved Conjectures Project, Conditional mutual information and empirical error in proper VC learning, Proposition 6.4",
           "url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8"
         },
         {
-          "title": "AgnosticVC, standard Borel counterexample in Lean",
+          "title": "AgnosticVC · Lean proof against the former single-kernel requirement",
           "url": "https://github.com/1337isnot1337/solved-conjectures/blob/5bc0d6a223adfea55b073bfea735d9aadfe479b6/lean/Conjectures/AgnosticVC/BorelExample.lean#L188"
         },
         {
@@ -4227,17 +4235,7 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "Linear conditional-information bounds for VC learning new result theorem conjecture 2026",
-      "public_date": "2026-11-22",
-      "solution_url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8",
-      "date_source": "https://github.com/1337isnot1337/solved-conjectures/commit/856b55059f91a53bd30eb20c1bf7671c31774307",
-      "date_basis": "The November 22 public manuscript contains the repeated-sample argument and the standard Borel example. The Lean proof was released the same day.",
-      "attribution": {
-        "group": "academic",
-        "credit": "Solved Conjectures Project",
-        "basis": "The manuscript credits the Solved Conjectures Project and acknowledges AI assistance. Proposition 6.4 refutes the specific measurable-kernel formulation used here.",
-        "source_url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8"
-      }
+      "search_query": "Linear conditional-information bounds for VC learning new result theorem conjecture 2026"
     },
     "TCS-5863": {
       "solved": false,
