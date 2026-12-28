@@ -2882,11 +2882,19 @@
       "search_query": "Erdős girth conjecture new result theorem conjecture 2026"
     },
     "TCS-2861": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The Algorithmica article develops submodular concentration under binary WNR-equivalent dependence and still records the general sampling gap. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-28",
+      "reason": "A Lean proof constructs one randomized independence-oracle machine with polynomial expected bit cost for every matroid and every feasible rational input, including points on the boundary. All terminating runs output bases. The actual output law has the prescribed marginals and satisfies weak negative regression for every increasing test. A rare exact correction removes the finite walk error.",
       "sources": [
+        {
+          "title": "Exact sampling of matroid bases · Lean proof and reproduction guide",
+          "url": "https://github.com/vaclavrozhon/TCS500/tree/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861"
+        },
+        {
+          "title": "Order weights, adjacent swaps and exact correction",
+          "url": "https://github.com/vaclavrozhon/TCS500/blob/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861/Proof.md"
+        },
         {
           "title": "Concentration of Submodular Functions and Read-k Families Under Negative Dependence",
           "url": "https://doi.org/10.1007/s00453-026-01372-w"
@@ -2901,7 +2909,17 @@
         }
       ],
       "area_at_review": "Randomized algorithms and sampling",
-      "search_query": "Submodular Dominance and Applications weak negative regression general matroid sampling with prescribed marginals"
+      "search_query": "Submodular Dominance and Applications weak negative regression general matroid sampling with prescribed marginals",
+      "public_date": "2026-12-28",
+      "solution_url": "https://github.com/vaclavrozhon/TCS500/tree/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861",
+      "date_source": "https://github.com/vaclavrozhon/TCS500/commit/9089b9e4ece86e5213093d601ff0c8085dc2db30",
+      "date_basis": "The December 28 public source commit contains the full Lean proof, its dependencies, the axiom report and reproduction instructions.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+        "basis": "Rozhoň directed the project. OpenAI Codex developed the mathematical argument and the Lean proof.",
+        "source_url": "https://github.com/vaclavrozhon/TCS500/tree/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861"
+      }
     },
     "TCS-3263": {
       "solved": false,

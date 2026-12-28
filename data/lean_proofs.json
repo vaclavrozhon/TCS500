@@ -390,5 +390,12 @@
     "date": "2026-12-22",
     "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
     "note": "Specialize tight_forms_are_false to logSize and total functions with c = 0. An absolute multiplicative lower bound would give precisely the forbidden constant additive loss after taking logarithms."
+  },
+  "TCS-2861": {
+    "statement_sha256": "084ee4755c95651599502dc51ff015a676508aaf9ec14cc9712a6280715c7a65",
+    "url": "https://github.com/vaclavrozhon/TCS500/blob/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861/MatroidSampler.lean#L10",
+    "date": "2026-12-28",
+    "date_source": "https://github.com/vaclavrozhon/TCS500/commit/9089b9e4ece86e5213093d601ff0c8085dc2db30",
+    "note": "Theorem solution proves Atlas500.GroupC.TCS2861 without extra hypotheses in Lean 4.33.1. Its definitions match the released machine and target. The local check covers all terminating runs, the uniform expected time bound, exact marginals and all increasing-function inequalities. Its only axioms are propext, Classical.choice and Quot.sound."
   }
 }
