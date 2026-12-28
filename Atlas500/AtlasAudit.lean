@@ -339,7 +339,7 @@ run_cmd do
     ``Atlas500.B.tcs5011,
     ``Atlas500.B.Extended.optimalGaussianGraph,
     ``TCS500.Full.B.CircuitLearning.tcs5434,
-    ``Atlas500.B.Extended.conditionalInformation,
+    ``Atlas500.B.Extended.conditionalInformationCompleted,
     ``Atlas500.B.tcs5902,
     ``Atlas500.B.Extended.tcs7447PolynomialEpisodes,
     ``Atlas500.B.tcs2339,

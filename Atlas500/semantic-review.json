@@ -48,7 +48,7 @@
     "Atlas500/GroupB/ExtendedComplexity.lean": "dd204de287f19eef4dae8acdbb599b733bf9a9174e2e55bc06b833ba70b53b55",
     "Atlas500/GroupB/ExtendedEmbedding.lean": "60f41e172b44801142f5c3ba88c1d799b2686d473bbc600d0602c3c834b92876",
     "Atlas500/GroupB/ExtendedInteractive.lean": "25f293fd8f1630237fd614f297b20595b55f22e56087e2044708f0ce019fcbb9",
-    "Atlas500/GroupB/ExtendedStatistics.lean": "ba802979746c91df2fb4a77f0b37bf3e4fed7d4895c143e50d1e45723a2052ce",
+    "Atlas500/GroupB/ExtendedStatistics.lean": "97fb5977f4e9830f5a864d1707f470b5cfb576a83982ce2554d0cff83ef78775",
     "Atlas500/GroupB/ExtendedZeroKnowledge.lean": "37ab463088a346f8fdfe77a9f1750e5ccd3f6ca3a8329b0509562f2eca2c44f7",
     "Atlas500/GroupB/Gaussian.lean": "04b7e0d3055ec4eaea0900d598d33e88954bd49df9832edd084fa44ddc215218",
     "Atlas500/GroupB/GaussianAdaptive.lean": "0b6755aec4c8b7fd2c56947d4063f73d9c59782bd7a9288a1e963dd2ca6c9b48",
@@ -1380,11 +1380,12 @@
       "fix": "Added a persistent readable and editable query tape with one-cell updates, and reject an invalid query length on every feasible run."
     },
     "TCS-5847": {
-      "declaration": "Atlas500.B.Extended.conditionalInformation",
-      "statement_sha256": "14c2526ce33d45a82a7b21fa4033028e0015b3d32fc103e100650e51884729bd",
+      "declaration": "Atlas500.B.Extended.conditionalInformationCompleted",
+      "statement_sha256": "86fe1300819ffbfb153e400ffd1abd230b7a1c3cfaa836863f3980d1f3297fda",
       "verdict": "aligned",
-      "check": "The kernel takes only the selected iid half of the supersample. The checked experimentCMI_probability and experimentCMI_selector give mass one and mass 2⁻ⁿ per selector; conditioning on (supersample, full proper output) gives n minus the conditional selector entropy. On each deterministic sample the comparison to every proper h equals comparison to the finite attained empirical minimum.",
-      "fix": "Retained the exact Markov-kernel and conditional-expectation model after directly checking its selector probability identities."
+      "check": "One fixed learner assigns probability measures on the standard Borel class. On every sample, comparison to all hypotheses is equivalent to comparison to the attained empirical minimum. Each law admits its own Borel kernel equal to that learner as measures almost everywhere under its product law. In the full-output information experiment the selected sample has exactly this law. The observation includes the returned hypothesis and the entire supersample.",
+      "fix": "On 28 December 2026 the revised mission replaced the global kernel requirement with law-specific Borel versions. The former target remains available under its original declaration.",
+      "reviewed_on": "2026-12-28"
     },
     "TCS-5902": {
       "declaration": "Atlas500.B.tcs5902",

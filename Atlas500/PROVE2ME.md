@@ -4,6 +4,8 @@ Each of the 500 cards has a public page with its English question and Lean formu
 
 The links below were checked without signing in. The Lean and English texts were compared with the [reviewed declarations](INDEX.md) and [question texts](../cards.json).
 
+On December 27, 2026, [mission 418](https://prove2.me/missions/e5810500-a662-41ce-8d84-070ec55c03db) replaced the [former global kernel statement](https://prove2.me/theorems/6117e02f-6984-5197-83c8-e96f2239b594). The [revised question](https://prove2.me/theorems/645bb2c7-ddd6-5df2-99cb-00165d292dbf) asks for one learner with empirical accuracy on every sample. For each data law the learner must agree almost surely with a Borel kernel. The kernel may vary with the law. This amendment to the frozen edition is recorded in [cards.json](../cards.json). The earlier question is still available in Lean as `Atlas500.B.Extended.conditionalInformation`.
+
 ## Computational complexity
 
 | Card | Prove2Me |
@@ -293,7 +295,7 @@ The links below were checked without signing in. The Lean and English texts were
 | [TCS-5358 · Polynomial-time distribution-free PAC learning of DNF](https://vaclavrozhon.github.io/TCS500/#TCS-5358) | [Theorem](https://prove2.me/theorems/8613f4f3-7353-5919-8d34-182c24dd6b11) |
 | [TCS-5434 · Nontrivial agnostic membership-query learning of $\mathrm{ACC}^{0}$](https://vaclavrozhon.github.io/TCS500/#TCS-5434) | [Theorem](https://prove2.me/theorems/b91de5ea-981d-571d-9e70-f484a54c49e7) |
 | [TCS-5443 · Polynomial-time density learning of Gaussian mixtures](https://vaclavrozhon.github.io/TCS500/#TCS-5443) | [Theorem](https://prove2.me/theorems/cc80c4db-b98d-54eb-b328-9b745fee3c2b) |
-| [TCS-5847 · Linear conditional-information bounds for VC learning](https://vaclavrozhon.github.io/TCS500/#TCS-5847) | [Theorem](https://prove2.me/theorems/6117e02f-6984-5197-83c8-e96f2239b594) |
+| [TCS-5847 · Linear conditional-information bounds for VC learning](https://vaclavrozhon.github.io/TCS500/#TCS-5847) | [Theorem](https://prove2.me/theorems/645bb2c7-ddd6-5df2-99cb-00165d292dbf) |
 | [TCS-5902 · PAC learning of finite automata under the uniform distribution](https://vaclavrozhon.github.io/TCS500/#TCS-5902) | [Theorem](https://prove2.me/theorems/c0edf73e-767a-534b-9aa6-5eb3dd9305b7) |
 | [TCS-6541 · Linear-size sample compression](https://vaclavrozhon.github.io/TCS500/#TCS-6541) | [Theorem](https://prove2.me/theorems/9d533ab1-1ebe-575f-be2e-d5cd0c724944) |
 | [TCS-6542 · Learning parity with noise in polynomial time](https://vaclavrozhon.github.io/TCS500/#TCS-6542) | [Theorem](https://prove2.me/theorems/65318a0a-7214-561a-a016-5ff0cc1efeea) |

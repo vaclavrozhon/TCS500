@@ -3,7 +3,7 @@ import Mathlib.Probability.Kernel.Basic
 import Mathlib.MeasureTheory.Constructions.Pi
 import Mathlib.Probability.Kernel.Composition.MeasureCompProd
 import Mathlib.MeasureTheory.Function.ConditionalExpectation.Basic
-
+import Mathlib.MeasureTheory.Constructions.Polish.Basic
 namespace Atlas500.B.Extended
 open Atlas500.B MeasureTheory ProbabilityTheory
 open scoped BigOperators ENNReal
@@ -92,5 +92,24 @@ def dobrushinGeneralization : Prop := ∀ a : ℝ, 0≤a → a<1 → ∃ C : ℝ
     let dev := fun s : Fin m → X × Bool => sSup {v : ℝ | ∃ h∈H, v=|loss s h - ∫ z, indicator (h z.1≠z.2) ∂D|}
     Measurable dev → ∀ δ : ℝ, 0<δ → δ<1 →
     P.real {s | dev s>C*Real.sqrt ((d+Real.log (2/δ))/m)} ≤ δ
+
+/-- Revised mission 418 (27 December 2026). Only the Borel version of the
+learner may depend on the law. Accuracy is still required on every sample.
+The previous global-kernel formulation remains available as `conditionalInformation`. -/
+def conditionalInformationCompleted : Prop :=
+    ∃ c : ℝ, 0 < c ∧
+    ∀ (X : Type) [MeasurableSpace X] [StandardBorelSpace X]
+      (H : Set (X → Bool)) [MeasurableSpace H] [StandardBorelSpace H],
+      H.Nonempty →
+      Measurable (fun z : H × X => z.1.val z.2) →
+      ∀ n d : ℕ, 1 ≤ d → d ≤ n → vc H d →
+      ∃ A : (Fin n → X × Bool) → Measure H,
+        (∀ s, IsProbabilityMeasure (A s)) ∧
+        (∀ s : Fin n → X × Bool, ∀ h : H,
+          (∫ w : H, loss s w.val ∂(A s)) ≤ loss s h.val + c * Real.sqrt ((d : ℝ) / n)) ∧
+        ∀ (P : Measure (X × Bool)) [IsProbabilityMeasure P],
+          ∃ K : Kernel (Fin n → X × Bool) H, IsMarkovKernel K ∧
+            (∀ᵐ s ∂Measure.pi (fun _ : Fin n => P), K s = A s) ∧
+            Atlas500.B.Extended.fullCMI P K ≤ c * d
 end
 end Atlas500.B.Extended

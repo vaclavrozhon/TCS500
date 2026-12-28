@@ -436,9 +436,9 @@
   {
     "id": "TCS-5847",
     "status": "formalized",
-    "declaration": "Atlas500.B.Extended.conditionalInformation",
+    "declaration": "Atlas500.B.Extended.conditionalInformationCompleted",
     "module": "Atlas500/GroupB/ExtendedStatistics.lean",
-    "note": "The kernel takes only the selected iid half of the supersample. The checked experimentCMI_probability and experimentCMI_selector give mass one and mass 2⁻ⁿ per selector; conditioning on (supersample, full proper output) gives n minus the conditional selector entropy. On each deterministic sample the comparison to every proper h equals comparison to the finite attained empirical minimum."
+    "note": "One fixed learner assigns probability measures on the standard Borel class. On every sample, comparison to all hypotheses is equivalent to comparison to the attained empirical minimum. Each law admits its own Borel kernel equal to that learner as measures almost everywhere under its product law. In the full-output information experiment the selected sample has exactly this law. The observation includes the returned hypothesis and the entire supersample."
   },
   {
     "id": "TCS-5902",

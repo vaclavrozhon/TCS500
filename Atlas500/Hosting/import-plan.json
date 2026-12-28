@@ -1,7 +1,7 @@
 {
   "format": "tcs500-prove2me-handoff-v1",
   "edition": "cards.json",
-  "catalog_sha256": "af09df26843fbc9bb0f30286866825f99e2c55146afa7a259a54df5826d0f7dd",
+  "catalog_sha256": "7afdeaf426d7bfa950248a49d84496bfded3cc5c1079d4c3b914d4e80c89bc8c",
   "shared_lean_toolchain": "leanprover/lean4:v4.30.0",
   "shared_mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
   "platform_compatibility": {
@@ -3087,13 +3087,13 @@
         "source": "Atlas500/GroupB/ExtendedStatistics.lean",
         "module_root": "Atlas500",
         "import": "GroupB.ExtendedStatistics",
-        "declaration": "Atlas500.B.Extended.conditionalInformation",
+        "declaration": "Atlas500.B.Extended.conditionalInformationCompleted",
         "review": "aligned"
       },
       "role": "proposition",
       "goals": {
-        "prove": "Atlas500.B.Extended.conditionalInformation",
-        "disprove": "¬ Atlas500.B.Extended.conditionalInformation"
+        "prove": "Atlas500.B.Extended.conditionalInformationCompleted",
+        "disprove": "¬ Atlas500.B.Extended.conditionalInformationCompleted"
       }
     },
     {
