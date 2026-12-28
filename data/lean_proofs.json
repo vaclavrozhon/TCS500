@@ -390,5 +390,12 @@
     "date": "2026-12-22",
     "date_source": "https://github.com/anthropics/crypto-notes/commit/a9d52cd52f439085d5bcb306a8c318cd258878e9",
     "note": "Specialize tight_forms_are_false to logSize and total functions with c = 0. An absolute multiplicative lower bound would give precisely the forbidden constant additive loss after taking logarithms."
+  },
+  "TCS-5847": {
+    "statement_sha256": "14c2526ce33d45a82a7b21fa4033028e0015b3d32fc103e100650e51884729bd",
+    "url": "https://github.com/1337isnot1337/solved-conjectures/blob/5bc0d6a223adfea55b073bfea735d9aadfe479b6/lean/Conjectures/AgnosticVC/BorelExample.lean#L188",
+    "date": "2026-11-22",
+    "date_source": "https://github.com/1337isnot1337/solved-conjectures/actions/runs/44985489887",
+    "note": "AgnosticVC.exists_standardBorel_vcOne_no_accurateKernel constructs an injective, jointly measurable VC-one class with no proper Markov kernel of uniform empirical excess below one. Taking n > max{1, c²} rules out the second required guarantee alone."
   }
 }

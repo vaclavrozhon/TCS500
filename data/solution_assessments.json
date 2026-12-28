@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -1710,11 +1710,23 @@
       }
     },
     "TCS-0672": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The COLT open-problem paper identifies the unbounded possible gap at a fixed distance and asks for a succinct characterization; it distinguishes two further related questions. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.98,
+      "reviewed_on": "2026-12-28",
+      "reason": "Yes. Qin gives constant-factor bounds at the input radius and a deterministic polynomial-time evaluator in the binary input length. On a fixed finite alphabet return zero if ε ≥ 1 − min qᵢ. In the one lower bound that needs a fresh label, moving mass toward a least likely label suffices. Dewasurendra also treats the finite alphabet directly.",
       "sources": [
+        {
+          "title": "Xi Qin, Instance-Optimal Identity Testing at the Original Total-Variation Radius, Theorems 2.1, 2.3 and 7.1",
+          "url": "https://doi.org/10.5281/zenodo.23584756"
+        },
+        {
+          "title": "Pahan Dewasurendra, Instance-Optimal Identity Testing at the Exact Radius, Theorem 1 and Section 7",
+          "url": "https://andotheror.github.io/p/instance-optimal-identity-testing-at-the-exact-radius.pdf"
+        },
+        {
+          "title": "Dewasurendra, archived version",
+          "url": "https://doi.org/10.5281/zenodo.25467727"
+        },
         {
           "title": "Open Problem: Tight Characterization of Instance-Optimal Identity Testing",
           "url": "https://proceedings.mlr.press/v247/canonne24a.html"
@@ -1725,7 +1737,17 @@
         }
       ],
       "area_at_review": "Property testing and distribution learning",
-      "search_query": "Efficient characterization of instance-optimal identity testing new result theorem conjecture 2026"
+      "search_query": "Efficient characterization of instance-optimal identity testing new result theorem conjecture 2026",
+      "public_date": "2026-10-23",
+      "solution_url": "https://doi.org/10.5281/zenodo.23584756",
+      "date_source": "https://doi.org/10.5281/zenodo.23584756",
+      "date_basis": "Qin’s first Zenodo version is dated October 23. The December 28 review gives the finite-alphabet adjustment. Dewasurendra’s direct finite-alphabet paper appeared on December 21.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Xi Qin",
+        "basis": "Qin gives the earliest characterization with polynomial bit complexity located in this review. A later solution by Pahan Dewasurendra works directly on the listed alphabet.",
+        "source_url": "https://doi.org/10.5281/zenodo.23584756"
+      }
     },
     "TCS-0673": {
       "solved": true,
@@ -4166,11 +4188,27 @@
       "search_query": "Pseudorandom functions from worst-case hardness of learning new result theorem conjecture 2026"
     },
     "TCS-5847": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "Hanneke and Wang’s result bounds evaluated conditional mutual information in the realizable setting using a randomized majority vote. The card quantifies over agnostic labeled distributions, requires a proper learner, and measures mutual information about its output. The theorem leaves this version open.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-28",
+      "reason": "No. Proposition 6.4 gives a VC-dimension-one class with jointly Borel evaluation. For n > max{1, c²}, accuracy on every sample would let a proper probability kernel detect a non-Borel set by repeating a positive example. This contradicts measurability before the information bound is imposed. The conclusion uses the card’s kernel convention.",
       "sources": [
+        {
+          "title": "Solved Conjectures Project, Conditional mutual information and empirical error in proper VC learning, Proposition 6.4",
+          "url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8"
+        },
+        {
+          "title": "AgnosticVC, standard Borel counterexample in Lean",
+          "url": "https://github.com/1337isnot1337/solved-conjectures/blob/5bc0d6a223adfea55b073bfea735d9aadfe479b6/lean/Conjectures/AgnosticVC/BorelExample.lean#L188"
+        },
+        {
+          "title": "Public build, axiom audit and kernel replay",
+          "url": "https://github.com/1337isnot1337/solved-conjectures/actions/runs/44985489887"
+        },
+        {
+          "title": "Scope of the result for different measurability conventions",
+          "url": "https://itsdavis.com/solved-conjectures/results/steinke-zakynthinou-agnostic-vc/scope/"
+        },
         {
           "title": "The optimal information complexity of VC learning",
           "url": "https://arxiv.org/abs/2610.10600v3"
@@ -4189,7 +4227,17 @@
         }
       ],
       "area_at_review": "Learning theory",
-      "search_query": "Linear conditional-information bounds for VC learning new result theorem conjecture 2026"
+      "search_query": "Linear conditional-information bounds for VC learning new result theorem conjecture 2026",
+      "public_date": "2026-11-22",
+      "solution_url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8",
+      "date_source": "https://github.com/1337isnot1337/solved-conjectures/commit/856b55059f91a53bd30eb20c1bf7671c31774307",
+      "date_basis": "The November 22 public manuscript contains the repeated-sample argument and the standard Borel example. The Lean proof was released the same day.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Solved Conjectures Project",
+        "basis": "The manuscript credits the Solved Conjectures Project and acknowledges AI assistance. Proposition 6.4 refutes the specific measurable-kernel formulation used here.",
+        "source_url": "https://itsdavis.com/solved-conjectures/files/results/steinke-zakynthinou-agnostic-vc/paper.pdf#page=8"
+      }
     },
     "TCS-5863": {
       "solved": false,
