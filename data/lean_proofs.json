@@ -396,6 +396,6 @@
     "url": "https://github.com/vaclavrozhon/TCS500/blob/9089b9e4ece86e5213093d601ff0c8085dc2db30/proofs/TCS-2861/MatroidSampler.lean#L10",
     "date": "2026-12-28",
     "date_source": "https://github.com/vaclavrozhon/TCS500/commit/9089b9e4ece86e5213093d601ff0c8085dc2db30",
-    "note": "Theorem solution proves Atlas500.GroupC.TCS2861 without extra hypotheses in Lean 4.33.1. Its definitions match the released machine and target. The local check covers all terminating runs, the uniform expected time bound, exact marginals and all increasing-function inequalities. Its only axioms are propext, Classical.choice and Quot.sound."
+    "note": "Theorem solution proves Atlas500.GroupC.TCS2861 without extra hypotheses in Lean 4.33.1. Its definitions match the released machine and target. The local check covers all terminating runs, the uniform expected time bound, exact marginals and all increasing-function inequalities. Its only axioms are propext, Classical.choice and Quot.sound. Prove2Me accepted the full theorem on December 28 after verifying fourteen supporting theorems."
   }
 }
