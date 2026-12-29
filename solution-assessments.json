@@ -5255,8 +5255,8 @@
     "title": "Linear-in-state-count symmetric Markov-chain identity testing",
     "solved": true,
     "probability_solved": 0.99,
-    "reviewed_on": "2026-12-27",
-    "reason": "Yes. The proved statement gives a single tester with at most ⌈Cn/ε⌉ transitions of one trajectory. Its guarantees hold from every starting state, even for reducible symmetric chains. Separation uses the spectral radius of the entrywise geometric mean.",
+    "reviewed_on": "2026-12-29",
+    "reason": "Yes. The proved statement gives a single tester with at most ⌈Cn/ε⌉ transitions of one trajectory. Its guarantees hold from every starting state, even for reducible symmetric chains. Separation uses the spectral radius of the entrywise geometric mean. A second proof uses a new block each time a state fills its previous block.",
     "area_at_review": "Property testing and distribution learning",
     "public_date": "2026-12-25",
     "date_basis": "The Prove2Me mission records the first accepted solution on December 25. The solver’s theorem history identifies the same top-level proposition.",
@@ -5266,6 +5266,10 @@
       {
         "title": "Prove2Me · proved TCS500 target #347",
         "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d"
+      },
+      {
+        "title": "A second proof using repeated blocks · Prove2Me, December 27",
+        "url": "https://prove2.me/submissions/27058fd5-2b65-4f70-8e80-3ee3bdba3cef"
       },
       {
         "title": "Prove2Me · mission #347",
@@ -5291,7 +5295,7 @@
     "lean_proof": {
       "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d",
       "date": "2026-12-25",
-      "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption.",
+      "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption. The repeated-block proof accepted on December 27 establishes the same target with C = 10¹⁷.",
       "date_source": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing"
     },
     "attribution": {
