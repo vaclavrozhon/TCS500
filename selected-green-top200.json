@@ -6102,12 +6102,40 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": 0.03,
-        "reviewed_on": "2026-11-23",
-        "reason": "The claimed all-level alternation result was withdrawn over a fatal flaw in Lemma 19. The published partial decidability results handle only specific levels of the hierarchy.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-29",
+        "reason": "Yes. Wu and Zhao give a single algorithm that takes the level k and a deterministic finite automaton over any finite nonempty alphabet. It always halts and decides whether the accepted language belongs to level k. Fixing k gives the decider required by the question. The authors are still revising the manuscript.",
         "area_at_review": "Automata and formal languages",
+        "public_date": "2026-12-29",
+        "date_basis": "Wu and Zhao report that they released the manuscript and Lean proof on December 29. The repository history and the first accepted Prove2Me submission agree on the date.",
+        "date_source": "https://github.com/vaclavrozhon/TCS500/issues/9",
+        "solution_url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/paper/paper.pdf",
         "sources": [
+          {
+            "title": "Wu and Zhao, Every Level of the Dot-Depth Hierarchy Is Decidable, Theorem 1.1 and Corollary 14.4",
+            "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/paper/paper.pdf"
+          },
+          {
+            "title": "Prove2Me, verified benchmark theorem",
+            "url": "https://prove2.me/theorems/aa254501-056f-576c-9c4c-c2277cd3ee2c"
+          },
+          {
+            "title": "First accepted submission on Prove2Me",
+            "url": "https://prove2.me/submissions/05079507-fa72-4c1f-bdc1-ece9a2d03a7f"
+          },
+          {
+            "title": "Lean proof, final declaration",
+            "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/DotDepth.lean#L38338-L38339"
+          },
+          {
+            "title": "Exact expanded statement in Lean",
+            "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/Endpoint.lean#L5-L8"
+          },
+          {
+            "title": "Lean project, verification guide and author disclosure",
+            "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/tree/01266a86f00fb88eb4fa0327baec102c4b018d7c"
+          },
           {
             "title": "The Alternation Hierarchy of First-Order Logic on Words is Decidable",
             "url": "https://arxiv.org/abs/2501.14899"
@@ -6116,7 +6144,19 @@
             "title": "Dot-depth three, return of the J-class",
             "url": "https://arxiv.org/abs/2401.16195"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/DotDepth.lean#L38338-L38339",
+          "date": "2026-12-29",
+          "note": "Prove2Me verified TCS500.Atlas.TCS6561 and both supporting theorems. We also compiled the public proof and checked the expanded statement locally with Lean 4.33.1 and Mathlib 0df444a. The only axioms are propext, Classical.choice and Quot.sound.",
+          "date_source": "https://prove2.me/submissions/05079507-fa72-4c1f-bdc1-ece9a2d03a7f"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Hao Wu and Liangran Zhao with GPT-6.3 Astra",
+          "basis": "Wu and Zhao credit OpenAI Codex agents running GPT-6.3 Astra with most of the mathematical research, Lean formalization and drafting of the manuscript.",
+          "source_url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/README.md"
+        }
       },
       "number": 178,
       "lean": {
