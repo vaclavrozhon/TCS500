@@ -5500,6 +5500,57 @@
     }
   },
   {
+    "id": "TCS-6851",
+    "title": "Deterministic approximation scheme for graph cover times",
+    "solved": true,
+    "probability_solved": 0.99,
+    "reviewed_on": "2026-12-29",
+    "reason": "Yes. Starting at a prescribed vertex, the algorithm estimates the expected number of steps to visit every vertex of a connected simple undirected graph. One deterministic machine works for every integer q ≥ 2. Its nonnegative rational output has relative error at most 1/q. Its running time is polynomial in the graph order for each fixed q. It outputs zero on a singleton.",
+    "area_at_review": "Randomized algorithms and sampling",
+    "public_date": "2026-12-29",
+    "date_basis": "On this date Prove2Me accepted the complete fixed-start theorem. The date comes from the verification record of the final proof.",
+    "date_source": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
+    "solution_url": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
+    "sources": [
+      {
+        "title": "Deterministic approximation of fixed-start cover time · complete Lean proof",
+        "url": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7"
+      },
+      {
+        "title": "Prove2Me · proved TCS500 target #335",
+        "url": "https://prove2.me/theorems/08539669-3935-5ec8-9128-29832c7cbc90"
+      },
+      {
+        "title": "Atlas formalization of the walk, its cover time and the approximation guarantee",
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupC/Chains.lean#L39-L55"
+      },
+      {
+        "title": "A polynomial time approximation scheme for computing the supremum of Gaussian processes",
+        "url": "https://arxiv.org/abs/1202.4970"
+      },
+      {
+        "title": "Reversible Markov Chains and Random Walks on Graphs",
+        "url": "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S8.html#SS3"
+      },
+      {
+        "title": "Deterministic approximation for the cover time of trees",
+        "url": "https://cims.nyu.edu/~zeitouni/pdf/feigezeitouni3.pdf"
+      }
+    ],
+    "lean_proof": {
+      "url": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
+      "date": "2026-12-29",
+      "note": "Prove2Me accepted the theorem solution of type Atlas500.GroupC.TCS6851. The proof includes the deterministic machine, the polynomial bound for each fixed q, and the error bound from each starting vertex. The definitions of the cover-time expectation and simple random walk agree with the Atlas release.",
+      "date_source": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7"
+    },
+    "attribution": {
+      "group": "academic",
+      "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+      "basis": "Rozhoň directed the project. OpenAI Codex developed the mathematical argument and the Lean proof.",
+      "source_url": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7"
+    }
+  },
+  {
     "id": "TCS-0001",
     "title": "P versus NP",
     "solved": false,
@@ -10858,30 +10909,6 @@
       {
         "title": "Cutoff on all Ramanujan graphs",
         "url": "https://arxiv.org/abs/1507.04725"
-      }
-    ]
-  },
-  {
-    "id": "TCS-6851",
-    "title": "Deterministic approximation scheme for graph cover times",
-    "solved": false,
-    "probability_solved": null,
-    "reviewed_on": "2026-11-23",
-    "reason": "Meka publishes a Gaussian-process PTAS and states its cover-time application with bounded-degree and hitting-time qualifications. The current search found no result settling the full statement.",
-    "area_at_review": "Randomized algorithms and sampling",
-    "probability_solved_upper_bound": 0.05,
-    "sources": [
-      {
-        "title": "A polynomial time approximation scheme for computing the supremum of Gaussian processes",
-        "url": "https://arxiv.org/abs/1202.4970"
-      },
-      {
-        "title": "Reversible Markov Chains and Random Walks on Graphs",
-        "url": "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S8.html#SS3"
-      },
-      {
-        "title": "Deterministic approximation for the cover time of trees",
-        "url": "https://cims.nyu.edu/~zeitouni/pdf/feigezeitouni3.pdf"
       }
     ]
   },
