@@ -1,6 +1,6 @@
 # TCS500 solution review · December 29, 2026
 
-The [prophet secretary problem, #333](https://vaclavrozhon.github.io/TCS500/#333), and [dot-depth membership, #178](https://vaclavrozhon.github.io/TCS500/#178), bring the number of likely public solutions to **140 of 500 (28%)**. Of these, **59** have public Lean proof evidence.
+With the [prophet secretary problem, #333](https://vaclavrozhon.github.io/TCS500/#333), [dot-depth membership, #178](https://vaclavrozhon.github.io/TCS500/#178), and [fixed-start cover time, #335](https://vaclavrozhon.github.io/TCS500/#335), the Atlas now lists likely public solutions for **141 of 500 problems (28.2%)**. Of these, **60** have documented Lean proofs.
 
 ## #178 · Decidability of every level of the dot-depth hierarchy
 
@@ -33,3 +33,11 @@ The proof of [Sharp.PS.sharp_secretary](https://github.com/NavneelSinghal/prophe
 ## A second proof for symmetric Markov chains
 
 For [#347](https://vaclavrozhon.github.io/TCS500/#347), ryo proved the [identity testing theorem](https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d) on December 25. Prove2Me accepted a [second proof using repeated blocks](https://prove2.me/submissions/27058fd5-2b65-4f70-8e80-3ee3bdba3cef) on December 27. When a state has supplied a full block of transitions, the test starts another block there. Thus it can keep using visits even if the trajectory returns to a few states very often. The program uses a single trajectory from the specified start. The earlier proof retains its date and credit.
+
+## Expected cover time from a specified start
+
+[Problem #335](https://vaclavrozhon.github.io/TCS500/#335) asks for a deterministic estimate of the mean time at which a simple random walk visits its last new vertex. The start matters. A walk starting at the end of a path can reach the opposite end only after covering every intermediate vertex. Adding one edge between the ends allows a single step to skip the entire middle.
+
+[The accepted Lean proof](https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7) splits the cost according to the vertex that each step leaves. For a graph with at least two vertices, divide the expected number of departures from each vertex by its degree. This gives a symmetric quantity. Indeed, each walk prefix that still misses a vertex contributes the product of reciprocal degrees at all its positions, so reversing it preserves its weight. Ordering vertices by voltage helps count a jump over many groups only once. Multiplying the resulting estimates by the degrees and summing gives an approximation to the expected cover time.
+
+The [released definitions](https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupC/Chains.lean#L39-L55) of the walk, its expected cover time and the approximation guarantee agree with the [Prove2Me statement](https://prove2.me/theorems/08539669-3935-5ec8-9128-29832c7cbc90). A single deterministic machine achieves relative error at most 1/q for every integer q ≥ 2 and returns zero in the one-vertex case. For each fixed q its running time is polynomial in the number of vertices. The polynomial may depend on q. This settles the fixed-start question in [Aldous and Fill, Open Problem 6.35](https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S8.html#SS3). The [earlier scheme of Feige and Zeitouni, Theorem 3.4](https://cims.nyu.edu/~zeitouni/pdf/feigezeitouni3.pdf) applied to trees.

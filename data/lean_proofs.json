@@ -411,5 +411,12 @@
     "date": "2026-12-29",
     "date_source": "https://prove2.me/submissions/05079507-fa72-4c1f-bdc1-ece9a2d03a7f",
     "note": "Prove2Me verified TCS500.Atlas.TCS6561 and both supporting theorems. We also compiled the public proof and checked the expanded statement locally with Lean 4.33.1 and Mathlib 0df444a. The only axioms are propext, Classical.choice and Quot.sound."
+  },
+  "TCS-6851": {
+    "statement_sha256": "6a64fad7376a7c30d17c74ea7d8f5e7aefaaa1d8b5ad8d70cf44095ef8e84852",
+    "url": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
+    "date": "2026-12-29",
+    "date_source": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
+    "note": "Prove2Me accepted the theorem solution of type Atlas500.GroupC.TCS6851. The proof includes the deterministic machine, the polynomial bound for each fixed q, and the error bound from each starting vertex. The definitions of the cover-time expectation and simple random walk agree with the Atlas release."
   }
 }
