@@ -404,5 +404,12 @@
     "date": "2026-12-14",
     "date_source": "https://github.com/NavneelSinghal/prophet-inequalities/commit/72668900ffe7e4810dde47dc82efd2df1e1aa674",
     "note": "Sharp.PS.sharp_secretary and Sharp.IID.sharp_ratio together locate the ratio within half a unit in the 28th decimal place. The model uses the same labelled observations, independent uniform order and private seed. The December 29 review explains the translation to the Atlas guarantee with arbitrary slack. This is Singhal’s public Lean project. We compared the statements without rebuilding the project or checking a separate Atlas wrapper."
+  },
+  "TCS-6561": {
+    "statement_sha256": "51a16e82091aea563454c9943888af8b41e896cf2d50cdcf6051687c6afa66f6",
+    "url": "https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/DotDepth.lean#L38338-L38339",
+    "date": "2026-12-29",
+    "date_source": "https://prove2.me/submissions/05079507-fa72-4c1f-bdc1-ece9a2d03a7f",
+    "note": "Prove2Me verified TCS500.Atlas.TCS6561 and both supporting theorems. We also compiled the public proof and checked the expanded statement locally with Lean 4.33.1 and Mathlib 0df444a. The only axioms are propext, Classical.choice and Quot.sound."
   }
 }

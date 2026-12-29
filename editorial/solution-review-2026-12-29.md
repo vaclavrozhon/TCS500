@@ -1,6 +1,16 @@
 # TCS500 solution review · December 29, 2026
 
-The [prophet secretary problem, #333](https://vaclavrozhon.github.io/TCS500/#333), brings the number of likely public solutions to **139 of 500 (27.8%)**. Of these, **58** have public Lean proof evidence.
+The [prophet secretary problem, #333](https://vaclavrozhon.github.io/TCS500/#333), and [dot-depth membership, #178](https://vaclavrozhon.github.io/TCS500/#178), bring the number of likely public solutions to **140 of 500 (28%)**. Of these, **59** have public Lean proof evidence.
+
+## #178 · Decidability of every level of the dot-depth hierarchy
+
+**Yes.** Given a deterministic finite automaton, can we tell whether its language can be built within a specified number of rounds of marked concatenation and Boolean operations? The card asks for a decision procedure for each fixed level. In [Theorem 1.1](https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/paper/paper.pdf#page=1), Hao Wu and Liangran Zhao give one algorithm that also takes the level as input. It works over every finite nonempty alphabet. Corollary 14.4 covers the binary encoding of automata, including rejection of malformed inputs.
+
+One search enumerates expressions at the specified level and checks whether any of them defines the automaton’s language. The other searches for a pair of states, one accepting and one rejecting, that no finite collection of tests at this level can separate. Wu and Zhao show how to certify such a pair with finite data. Exactly one search succeeds, so running them together always gives an answer.
+
+[Prove2Me](https://prove2.me/theorems/aa254501-056f-576c-9c4c-c2277cd3ee2c) accepted the [first submission](https://prove2.me/submissions/05079507-fa72-4c1f-bdc1-ece9a2d03a7f) on December 29. Its [dependency graph](https://prove2.me/theorems/aa254501-056f-576c-9c4c-c2277cd3ee2c?view=graph) also marks both supporting theorems as proved. We compiled the [public Lean proof](https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/DotDepth.lean#L38338-L38339) and its two definition modules locally on Lean 4.33.1 with Mathlib 0df444a. The [expanded target](https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/Endpoint.lean#L5-L8) matches the benchmark, including the four languages at level zero. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. The [uniform program](https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/lean/DotDepth.lean#L38296-L38301) is chosen before the level and the input string.
+
+The [authors’ release notice](https://github.com/vaclavrozhon/TCS500/issues/9) and [initial proof commit](https://github.com/Musan-HaoWu/dot-depth-hierarchy/commit/eec393176e25eef075636f23d0f406b50480c5ed) date the public solution to December 29. The [authors’ disclosure](https://github.com/Musan-HaoWu/dot-depth-hierarchy/blob/01266a86f00fb88eb4fa0327baec102c4b018d7c/README.md) credits OpenAI Codex agents running GPT-6.3 Astra with most of the research, formalization and manuscript draft. Wu and Zhao are reviewing and revising the text.
 
 ## What number answers the question?
 
