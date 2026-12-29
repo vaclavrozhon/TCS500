@@ -3108,12 +3108,16 @@
     "TCS-3906": {
       "solved": true,
       "probability_solved": 0.99,
-      "reviewed_on": "2026-12-27",
-      "reason": "Yes. The proved statement gives a single tester with at most ⌈Cn/ε⌉ transitions of one trajectory. Its guarantees hold from every starting state, even for reducible symmetric chains. Separation uses the spectral radius of the entrywise geometric mean.",
+      "reviewed_on": "2026-12-29",
+      "reason": "Yes. The proved statement gives a single tester with at most ⌈Cn/ε⌉ transitions of one trajectory. Its guarantees hold from every starting state, even for reducible symmetric chains. Separation uses the spectral radius of the entrywise geometric mean. A second proof uses a new block each time a state fills its previous block.",
       "sources": [
         {
           "title": "Prove2Me · proved TCS500 target #347",
           "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d"
+        },
+        {
+          "title": "A second proof using repeated blocks · Prove2Me, December 27",
+          "url": "https://prove2.me/submissions/27058fd5-2b65-4f70-8e80-3ee3bdba3cef"
         },
         {
           "title": "Prove2Me · mission #347",

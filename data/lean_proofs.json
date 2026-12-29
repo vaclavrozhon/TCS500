@@ -361,7 +361,7 @@
     "url": "https://prove2.me/theorems/1541a961-33aa-5caa-a212-2ad9121fa14d",
     "date": "2026-12-25",
     "date_source": "https://prove2.me/missions/TCS500_%23347_%C2%B7_Linear-in-state-count_symmetric_Markov-chain_identity_testing",
-    "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption."
+    "note": "The verified target TCS500.Atlas.TCS3906 is TCS500.Full.D.markovIdentity. Its trajectory has the Markov product law from a fixed start, without resets or a stationary-start assumption. The repeated-block proof accepted on December 27 establishes the same target with C = 10¹⁷."
   },
   "TCS-0015": {
     "statement_sha256": "909ef410046ae9309b3e8a05c6248a8c0b19898e12fd44e3e2d1432b3ba13f0e",
