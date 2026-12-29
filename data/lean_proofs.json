@@ -397,5 +397,12 @@
     "date": "2026-12-28",
     "date_source": "https://github.com/vaclavrozhon/TCS500/commit/9089b9e4ece86e5213093d601ff0c8085dc2db30",
     "note": "Theorem solution proves Atlas500.GroupC.TCS2861 without extra hypotheses in Lean 4.33.1. Its definitions match the released machine and target. The local check covers all terminating runs, the uniform expected time bound, exact marginals and all increasing-function inequalities. Its only axioms are propext, Classical.choice and Quot.sound. Prove2Me accepted the full theorem on December 28 after verifying fourteen supporting theorems."
+  },
+  "TCS-7479": {
+    "statement_sha256": "e322c34a3645ab22ab73bdbfff61baacdcd2d13f9d879752c83e7640bd0391a5",
+    "url": "https://github.com/NavneelSinghal/prophet-inequalities/blob/2487938a650f755218a6eb11db86ed5dca658301/lean/README.md",
+    "date": "2026-12-14",
+    "date_source": "https://github.com/NavneelSinghal/prophet-inequalities/commit/72668900ffe7e4810dde47dc82efd2df1e1aa674",
+    "note": "Sharp.PS.sharp_secretary and Sharp.IID.sharp_ratio together locate the ratio within half a unit in the 28th decimal place. The model uses the same labelled observations, independent uniform order and private seed. The December 29 review explains the translation to the Atlas guarantee with arbitrary slack. This is Singhal’s public Lean project. We compared the statements without rebuilding the project or checking a separate Atlas wrapper."
   }
 }

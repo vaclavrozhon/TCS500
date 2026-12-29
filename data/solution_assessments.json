@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -12782,26 +12782,40 @@
       "search_query": "Polynomial-time constant approximation for the General Scheduling Problem new result theorem conjecture 2026"
     },
     "TCS-7479": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-12-01",
-      "reason": "Li’s reported lower bound of 0.7005 and the full-information upper bound of 0.7235 leave a gap of 0.023. A midpoint certified by these bounds has error at most 0.0115, above the card’s 0.01 tolerance.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-29",
+      "reason": "Singhal’s Theorem 1.1 equates the optimal ratio with the infimum for one fixed offer and independent identically distributed rivals. Theorem F.1 puts the ratio strictly between 0.72263 and 0.72264. Thus 0.72 is within 0.00264 of the optimum, well inside the requested 0.01. The player observes identities and values in uniformly random order and knows all the laws.",
       "sources": [
         {
-          "title": "Breaking 0.70 in Prophet Secretary Using Only the Mean: A Simple Two-Stage Running-Max Algorithm and Precommitted Limits",
-          "url": "https://arxiv.org/abs/2611.40741v1"
+          "title": "Navneel Singhal · The sharp prophet secretary inequality",
+          "url": "https://arxiv.org/abs/2612.26657v2"
         },
         {
-          "title": "Prophet Inequalities: Separating Random Order from Order Selection",
-          "url": "https://arxiv.org/abs/2304.04024"
+          "title": "Theorems 1.1 and F.1 combined in Section 13.3",
+          "url": "https://arxiv.org/pdf/2612.26657v2#page=124"
         },
         {
-          "title": "Prophet Secretary and Matching: the Significance of the Largest Item",
-          "url": "https://arxiv.org/abs/2411.01191"
+          "title": "Lean definitions of the observation model and the optimal ratio",
+          "url": "https://github.com/NavneelSinghal/prophet-inequalities/blob/2487938a650f755218a6eb11db86ed5dca658301/lean/ProphetSecretary/Model.lean#L23"
+        },
+        {
+          "title": "Lean proofs of both bounds and verification instructions",
+          "url": "https://github.com/NavneelSinghal/prophet-inequalities/blob/2487938a650f755218a6eb11db86ed5dca658301/lean/README.md"
         }
       ],
       "area_at_review": "Online algorithms",
-      "search_query": "prophet secretary optimal ratio 0.7005 0.7235 full information known distributions November 30"
+      "search_query": "Navneel Singhal sharp prophet secretary inequality 2612.26657 optimal ratio identity revealed Lean",
+      "public_date": "2026-12-14",
+      "date_basis": "The earliest dated source located is the December 14 initial commit containing both Lean results. The first arXiv submission is dated December 16. The combined paper appeared in version 2 on December 19.",
+      "date_source": "https://github.com/NavneelSinghal/prophet-inequalities/commit/72668900ffe7e4810dde47dc82efd2df1e1aa674",
+      "solution_url": "https://arxiv.org/abs/2612.26657v2",
+      "attribution": {
+        "group": "academic",
+        "credit": "Navneel Singhal",
+        "basis": "Singhal proves the sharp ratio and reports AI assistance with the research and Lean formalization.",
+        "source_url": "https://arxiv.org/abs/2612.26657v2"
+      }
     },
     "TCS-7480": {
       "solved": true,
