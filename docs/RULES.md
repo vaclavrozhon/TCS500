@@ -277,6 +277,13 @@ resolution date, a primary source URL and the evidence for eligibility.
 Use the first public result matching the exact statement, including preprints
 that precede conference publication.
 
+In the progress chart and publication list, count and display each solved
+problem exactly once. Use the date, source and attribution of its first public
+solution to the stated problem, regardless of the proof method. Keep later
+proofs and formalizations as supporting links on that entry. Record the date,
+authors and scope of a Lean proof separately on the problem card. If the first
+public solution is itself a Lean proof, use its date and link it once.
+
 The historical series records selected problems open at the beginning of 2023
 and resolved before the benchmark cutoff. When a benchmark card moves into
 this series, keep its original ID and complete source card, record

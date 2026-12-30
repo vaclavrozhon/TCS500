@@ -445,6 +445,6 @@
     "url": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366",
     "date": "2026-12-30",
     "date_source": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366",
-    "note": "Prove2Me accepted solution of type TCS500.Full.D.rankQueries. A query returns the entire support of one row or column. The proof covers randomized adaptive trees and success probability at least two thirds on every input. It establishes the existence of a constant degree bound, as required. The further reduction to degree three and the expected-cost extension are outside this formalization."
+    "note": "Prove2Me verified an alternative proof of the catalogue statement developed by OpenAI Codex in a project directed by Václav Rozhoň. It establishes a linear worst-case query bound for some constant limit on the number of ones per row and column. The reduction to three ones and the extension to expected cost are outside this formalization."
   }
 }

@@ -12447,8 +12447,16 @@
       "solved": true,
       "probability_solved": 0.99,
       "reviewed_on": "2026-12-30",
-      "reason": "Yes. The Lean proof gives a fixed degree bound and a fixed rational error fraction for which randomized adaptive algorithms need linearly many row or column queries at every sufficiently large dimension. Yoshida previously stated the stronger degree-three bound. The new proof uses his matrix reduction with a direct construction of classical codes inspired by Anqi Li, without using the earlier quantum code construction.",
+      "reason": "Yes. Yoshida’s Theorem 1.4(i) gives a linear lower bound on the number of row or column queries needed to estimate binary rank, even with at most three ones in each row and column. The bound holds for adaptive randomized algorithms and a fixed additive error fraction. A later proof uses Yoshida’s matrix reduction with classical codes inspired by Anqi Li, avoiding the quantum code construction in the original argument.",
       "sources": [
+        {
+          "title": "Local Graph Limits Do Not Determine Normalized Adjacency Rank over F₂",
+          "url": "https://hexagonmath.org/2611.01037v1"
+        },
+        {
+          "title": "Yuichi Yoshida · Theorem 1.4(i) and the matrix reduction",
+          "url": "https://hexagonmath.org/pdf/2611.01037v1#page=4"
+        },
         {
           "title": "Accepted proof of the catalogue statement · Prove2Me",
           "url": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366"
@@ -12458,16 +12466,8 @@
           "url": "https://prove2.me/theorems/f64b4b17-77a7-51cf-90fc-37629af8f9c0"
         },
         {
-          "title": "Yuichi Yoshida · Theorem 1.4(i) and the matrix reduction",
-          "url": "https://hexagonmath.org/pdf/2611.01037v1#page=4"
-        },
-        {
           "title": "Anqi Li · Good Multiplicative Locally Testable Codes from Coset Complexes over Matrix Algebras",
           "url": "https://arxiv.org/abs/2612.16305v1"
-        },
-        {
-          "title": "Local Graph Limits Do Not Determine Normalized Adjacency Rank over F₂",
-          "url": "https://hexagonmath.org/2611.01037v1"
         },
         {
           "title": "Parallelizable and addressable transversal non-Clifford gates on good quantum LDPC codes",
@@ -12492,15 +12492,15 @@
       ],
       "area_at_review": "Property testing and distribution learning",
       "search_query": "Yoshida binary rank adaptive queries sparse matrices Anqi Li multiplicative codes classical proof rankQueries",
-      "public_date": "2026-12-30",
-      "date_basis": "Yoshida stated the degree-three bound on November 25. The Atlas had left its status uncertain because of a question about a code construction. December 30 is the date of the independently checkable proof that resolves the catalogue question without that input.",
-      "date_source": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366",
-      "solution_url": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366",
+      "public_date": "2026-11-25",
+      "date_basis": "Version 1 of Yoshida’s paper on Hexagon contains the degree-three bound in Theorem 1.4(i). The alternative Lean proof appeared on December 30.",
+      "date_source": "https://hexagonmath.org/2611.01037v1",
+      "solution_url": "https://hexagonmath.org/2611.01037v1",
       "attribution": {
         "group": "academic",
-        "credit": "Václav Rozhoň with OpenAI Codex, following Yuichi Yoshida and Anqi Li",
-        "basis": "Yoshida stated the lower bound and supplied the matrix reduction. Rozhoň directed the project in which OpenAI Codex developed the alternative classical construction and Lean proof, drawing on Anqi Li’s work.",
-        "source_url": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366"
+        "credit": "Yuichi Yoshida with ChatGPT",
+        "basis": "Yoshida lists the paper in his AI-assisted research notes. Hexagon identifies him as the contributor and lists ChatGPT as the tool used. The later classical proof has separate attribution.",
+        "source_url": "https://hexagonmath.org/2611.01037v1"
       }
     },
     "TCS-7398": {

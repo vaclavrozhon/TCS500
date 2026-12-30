@@ -53,7 +53,6 @@ const {pathToFileURL}=require('node:url');
     const solved=catalog.cards.filter(c=>c.solution_assessment.solved===true);
     const publishedDays=solved.map(c=>c.solution_assessment.public_date);
     const verified=solved.filter(c=>c.solution_assessment.lean_proof);
-    const proofDays=verified.map(c=>c.solution_assessment.lean_proof.date);
     const firstDay=catalog.meta.cutoff;
     const reviewed=catalog.cards.map(c=>c.solution_assessment.reviewed_on).sort().at(-1);
     const dates=[...new Set([firstDay,...publishedDays,reviewed])].filter(d=>d>=firstDay).sort();
@@ -142,23 +141,26 @@ const {pathToFileURL}=require('node:url');
     assert.deepEqual(await page.getByRole('tab').allTextContents(),['Timeline','By research area','By publication date']);
     assert.equal(await timelineTab.getAttribute('aria-selected'),'true');
     await dateTab.click();
-    const days=[...new Set([...publishedDays,...proofDays])].sort().reverse();
+    const days=[...new Set(publishedDays)].sort().reverse();
+    const listed=await page.locator('#publications .publication-title').evaluateAll(links=>links.map(a=>a.hash.slice(1)));
+    assert.deepEqual(listed.sort(),solved.map(c=>c.id).sort(),'Every solved problem must appear exactly once');
     const groups=await page.locator('#publications .publication-day').evaluateAll(sections=>sections.map(section=>({
       day:section.querySelector('time').dateTime,
       rows:[...section.querySelectorAll('.public-solutions li')].map(li=>({
         id:li.querySelector('.publication-title').hash.slice(1),
         source:li.querySelector('.publication-source').getAttribute('href'),
         credit:li.querySelector('p')?.textContent,
+        proof:li.querySelector('.lean-source')?.getAttribute('href'),
+        links:li.querySelectorAll('.publication-links a').length,
       })),
-      proofSources:[...section.querySelectorAll('.lean-source')].map(link=>link.getAttribute('href')).sort(),
     })));
     assert.deepEqual(groups.map(group=>group.day),days);
     for(const group of groups){
       assert.deepEqual(group.rows,solved.filter(c=>c.solution_assessment.public_date===group.day).map(c=>({
         id:c.id, source:c.solution_assessment.solution_url, credit:c.solution_assessment.attribution?.credit,
+        proof:c.solution_assessment.lean_proof?.url,
+        links:new Set([c.solution_assessment.solution_url,c.solution_assessment.lean_proof?.url].filter(Boolean)).size,
       })));
-      assert.deepEqual(group.proofSources,verified.filter(c=>c.solution_assessment.lean_proof.date===group.day)
-        .map(c=>c.solution_assessment.lean_proof.url).sort());
     }
     const mathCard=solved.find(card=>card.title.includes('\\('));
     if(mathCard) assert(await page.locator('#result-'+mathCard.id+' .katex').first().isVisible());

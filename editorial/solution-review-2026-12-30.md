@@ -40,4 +40,10 @@ In [problem #277](https://vaclavrozhon.github.io/TCS500/#277), each query reveal
 
 A single parity can change rank by one. Repeating the construction in separate blocks increases the gap, but reading one block reveals the parity. The formal proof builds overlapping constraints that let two distributions of matrices differ in rank by a fixed fraction of the dimension while giving identical distributions of answers to small sets of queries. The [Lean statement](https://prove2.me/theorems/f64b4b17-77a7-51cf-90fc-37629af8f9c0) asks for some constant degree. The extra step bringing it down to three is outside this proof.
 
+## Dates and credit in the publication list
+
+The [publication list](https://vaclavrozhon.github.io/TCS500/progress.html#publications) shows one entry per solved problem. For [#236](https://vaclavrozhon.github.io/TCS500/#236), the [paper by Fischer, Jin, Polak and Uznański](https://arxiv.org/abs/2612.33667v1) appeared on December 20. The [Lean proof](https://prove2.me/theorems/5e6abf4d-4a8c-52b4-9851-4342f82de7d4) from December 23 is linked on that entry.
+
+For #277, the date and credit belong to [Yuichi Yoshida’s November 25 paper](https://hexagonmath.org/2611.01037v1). Hexagon lists ChatGPT as the tool used. The December 30 Lean proof uses a different argument. OpenAI Codex developed it in a project directed by Václav Rozhoň. The date of the later verification is recorded on the card.
+
 The Atlas now records 145 likely public solutions in 500 problems, including 64 documented Lean proofs.

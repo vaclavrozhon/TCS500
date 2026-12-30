@@ -60,7 +60,6 @@
 .publication-source,.lean-source{font-size:13px}
 .publication-links{display:flex;flex-wrap:wrap;gap:0 8px;justify-content:flex-end}
 .publication-title i{display:inline-block;width:9px;height:9px;margin-right:.45em;border-radius:50%}
-.publication-day ul+ul{margin-top:14px}
 @media(forced-colors:active){.status-bar,.status-legend span{forced-color-adjust:none}}
 @media(max-width:600px){
   #progress-chart{height:245px}.progress-reader .intro{padding-bottom:20px}.chart-heading h2{font-size:21px}

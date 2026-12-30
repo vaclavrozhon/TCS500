@@ -137,9 +137,19 @@ sample = [solution('TCS-0001', '2026-01-02', '2026-01-03'),
 html = progress(sample)
 # The timeline begins at the cutoff and counts solutions published on the same day together.
 assert timeline_points(html) == [['2026-01-01', 1], ['2026-01-02', 2], ['2026-01-03', 4]]
-# A later proof stays visible on its own date in the publication history and in the area totals.
-lean_day = html.split('id="published-2026-01-05"', 1)[1].split('</section>', 1)[0]
-assert '1 Lean proof' in lean_day and 'index.html#TCS-0002' in lean_day
+# One entry per problem, even if a proof arrives on another publication day or on a day of its own.
+assert 'id="published-2026-01-05"' not in html
+for card in sample:
+    result = card['solution_assessment']
+    section = html.split('id="published-' + result['public_date'] + '"', 1)[1].split('</section>', 1)[0]
+    target = 'href="index.html#' + card['id'] + '"'
+    assert html.count(target) == 1 and target in section
+    row = section.split(target, 1)[1].split('</li>', 1)[0]
+    assert 'href="https://example.org/paper"' in row
+    assert ('href="https://example.org/proof"' in row) == ('lean_proof' in result)
+only_proof = solution('TCS-0006', '2026-01-02', '2026-01-02')
+only_proof['solution_assessment']['solution_url'] = 'https://example.org/proof'
+assert progress([only_proof]).count('href="https://example.org/proof"') == 1
 assert 'Area A, 4 problems. Lean-verified 3 (75%) · Public solution likely 1 (25%)' in html
 open_card = dict(id='TCS-0005', title='Open', area='a', solution_assessment=dict(solved=False, reviewed_on='2026-01-03'))
 assert timeline_points(progress([open_card])) == [['2026-01-01', 0], ['2026-01-03', 0]]

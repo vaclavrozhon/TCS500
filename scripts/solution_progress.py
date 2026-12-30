@@ -43,58 +43,41 @@ def area_bar(name, counts, href=None):
             '</details></li>')
 
 
-def lean_source(proof, title):
-    url = escape(proof['url'], quote=True)
-    return (f'<a class="lean-source" href="{url}" aria-label="Lean proof for {title}" '
-            'target="_blank" rel="noopener noreferrer">Lean proof</a>')
-
-
 def publication_title(card):
     title = card['title']
     return escape(f"#{card['number']} · {title}" if 'number' in card else title)
 
 
-def publication_day(iso_day, cards, later_proofs):
+def publication_day(iso_day, cards):
     day = date.fromisoformat(iso_day)
     label = f'{day:%B} {day.day}, {day.year}'
-    counts = []
-    if cards:
-        counts.append('1 problem' if len(cards) == 1 else f'{len(cards)} problems')
-    if later_proofs:
-        counts.append('1 Lean proof' if len(later_proofs) == 1 else f'{len(later_proofs)} Lean proofs')
+    count = '1 problem' if len(cards) == 1 else f'{len(cards)} problems'
     rows = []
     for card in cards:
         assessment = card['solution_assessment']
         proof = assessment.get('lean_proof')
-        verified = proof and proof['date'] == iso_day
         identifier = escape(card['id'], quote=True)
         title = publication_title(card)
         credit = assessment.get('attribution', {}).get('credit')
         byline = f'<p>{escape(credit)}</p>' if credit else ''
         source = escape(assessment['solution_url'], quote=True)
-        links = (f'<a class="publication-source" href="{source}" aria-describedby="result-{identifier}" '
-                 'target="_blank" rel="noopener noreferrer">Source</a>')
-        if verified:
-            links += ' ' + lean_source(proof, title)
-        status = 'lean' if verified else 'likely'
+        attrs = f'aria-describedby="result-{identifier}" target="_blank" rel="noopener noreferrer"'
+        if proof and proof['url'] == assessment['solution_url']:
+            links = f'<a class="publication-source lean-source" href="{source}" {attrs}>Lean proof</a>'
+        else:
+            links = f'<a class="publication-source" href="{source}" {attrs}>Source</a>'
+            if proof:
+                url = escape(proof['url'], quote=True)
+                links += f' <a class="lean-source" href="{url}" {attrs}>Lean proof</a>'
+        status = 'lean' if proof else 'likely'
         rows.append(
             f'<li><div><a class="publication-title" id="result-{identifier}" '
             f'href="index.html#{identifier}"><i class="status-{status}" aria-hidden="true"></i>{title}</a>'
             f'{byline}</div><span class="publication-links">{links}</span></li>'
         )
-    lists = '<ul class="public-solutions">' + ''.join(rows) + '</ul>' if rows else ''
-    if later_proofs:
-        proof_rows = []
-        for card in later_proofs:
-            title = publication_title(card)
-            identifier = escape(card['id'], quote=True)
-            proof_rows.append(f'<li><a class="publication-title" href="index.html#{identifier}">'
-                              f'<i class="status-lean" aria-hidden="true"></i>{title}</a>'
-                              f'{lean_source(card["solution_assessment"]["lean_proof"], title)}</li>')
-        lists += '<ul class="lean-publications" aria-label="Lean proofs">' + ''.join(proof_rows) + '</ul>'
     return (f'<section class="publication-day" id="published-{iso_day}" tabindex="-1">'
-            f'<header><h2><time datetime="{iso_day}">{label}</time></h2><span>{" · ".join(counts)}</span></header>'
-            f'<div>{lists}</div></section>')
+            f'<header><h2><time datetime="{iso_day}">{label}</time></h2><span>{count}</span></header>'
+            f'<ul class="public-solutions">{"".join(rows)}</ul></section>')
 
 
 def solution_timeline(counts, start, reviewed, total):
@@ -118,17 +101,13 @@ def progress_page(catalog):
     by_area = defaultdict(Counter)
     overall = Counter()
     by_date = defaultdict(list)
-    later_proofs = defaultdict(list)
     for card in cards:
         assessment = card['solution_assessment']
         flag = assessment['solved']
         if flag is True:
             public_day = assessment['public_date']
             by_date[public_day].append(card)
-            proof = assessment.get('lean_proof')
-            status = 'lean' if proof else 'likely'
-            if proof and proof['date'] != public_day:
-                later_proofs[proof['date']].append(card)
+            status = 'lean' if assessment.get('lean_proof') else 'likely'
         else:
             status = 'open' if flag is False else 'uncertain'
         overall[status] += 1
@@ -154,7 +133,6 @@ def progress_page(catalog):
         cutoff=start, cutoff_label=f'{start_day:%B} {start_day.day}, {start_day.year}',
         timeline=json.dumps(timeline, separators=(',', ':')),
         status_legend=''.join(legend), area_bars='\n'.join(bars),
-        publication_days='\n'.join(publication_day(d, by_date.get(d, []), later_proofs.get(d, []))
-                                   for d in sorted(by_date.keys() | later_proofs.keys(), reverse=True))
+        publication_days='\n'.join(publication_day(d, by_date[d]) for d in sorted(by_date, reverse=True))
                          or '<p>No public solutions have been recorded yet.</p>',
     )
