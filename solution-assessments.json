@@ -1944,6 +1944,51 @@
     }
   },
   {
+    "id": "TCS-6576",
+    "title": "Square-root-dimensional Euclidean convex body chasing",
+    "solved": true,
+    "probability_solved": 0.99,
+    "reviewed_on": "2026-12-30",
+    "reason": "No. Christianson’s Proposition 9 with p = 2 gives a linear lower bound on the Euclidean competitive ratio in arbitrarily large odd dimensions. The requests are compact convex hulls of finite sets, the initial point is the origin and the algorithm sees the current request before moving. A bound by a fixed multiple of the square root of the dimension is therefore impossible. The requests need not be nested.",
+    "area_at_review": "Online algorithms",
+    "public_date": "2026-10-23",
+    "date_basis": "The first arXiv submission already covers the Euclidean norm. Version 2 extends the bound to arbitrary norms.",
+    "date_source": "https://arxiv.org/abs/2610.32670v1",
+    "solution_url": "https://arxiv.org/abs/2610.32670v2",
+    "sources": [
+      {
+        "title": "Nicolas Christianson · A Linear Lower Bound for Convex Body Chasing in Every Norm",
+        "url": "https://arxiv.org/abs/2610.32670v2"
+      },
+      {
+        "title": "Proposition 9 · Euclidean movement and the offline comparison",
+        "url": "https://arxiv.org/pdf/2610.32670v2#page=14"
+      },
+      {
+        "title": "Zhengbin Chen, Yunsen Liang and Xinyu Wang · Chasing Nested Convex Bodies Optimally",
+        "url": "https://arxiv.org/abs/2612.21049"
+      },
+      {
+        "title": "Online Algos: Old and New — Lecture 4: Search Problems",
+        "url": "https://theory.epfl.ch/WinterSchool2025/slides/2025/Gupta_lec4-chasing.pdf"
+      },
+      {
+        "title": "Chasing Convex Bodies Optimally",
+        "url": "https://arxiv.org/abs/1905.11968v3"
+      },
+      {
+        "title": "Chasing Nested Convex Bodies Nearly Optimally",
+        "url": "https://arxiv.org/abs/1811.00999"
+      }
+    ],
+    "attribution": {
+      "group": "academic",
+      "credit": "Nicolas Christianson with GPT-6 Pro",
+      "basis": "Christianson credits GPT-6 Pro with suggesting the discrete construction and its conversion to convex requests. He reports checking the proof and revising the draft.",
+      "source_url": "https://arxiv.org/pdf/2610.32670v2#page=17"
+    }
+  },
+  {
     "id": "TCS-0016",
     "title": "Exponential circuit lower bounds for 3-SAT",
     "solved": true,
@@ -9358,30 +9403,6 @@
       {
         "title": "Hesse’s Redemption: Efficient Convex Polynomial Programming",
         "url": "https://arxiv.org/abs/2511.03440v1"
-      }
-    ]
-  },
-  {
-    "id": "TCS-6576",
-    "title": "Square-root-dimensional Euclidean convex body chasing",
-    "solved": false,
-    "probability_solved": null,
-    "reviewed_on": "2026-11-23",
-    "reason": "Gupta’s Winter School slides continue to distinguish the linear general bound, the nearly square-root nested bound, and the square-root Euclidean lower bound. The current search found no result settling the full statement.",
-    "area_at_review": "Online algorithms",
-    "probability_solved_upper_bound": 0.05,
-    "sources": [
-      {
-        "title": "Online Algos: Old and New — Lecture 4: Search Problems",
-        "url": "https://theory.epfl.ch/WinterSchool2025/slides/2025/Gupta_lec4-chasing.pdf"
-      },
-      {
-        "title": "Chasing Convex Bodies Optimally",
-        "url": "https://arxiv.org/abs/1905.11968v3"
-      },
-      {
-        "title": "Chasing Nested Convex Bodies Nearly Optimally",
-        "url": "https://arxiv.org/abs/1811.00999"
       }
     ]
   },
