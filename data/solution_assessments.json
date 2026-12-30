@@ -12578,11 +12578,35 @@
       "search_query": "Deciding MSO-definable choice on the infinite binary tree new result theorem conjecture 2026"
     },
     "TCS-7428": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The research talk explicitly retains commutativity of the full construction as an issue while discussing commutative alternatives. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-30",
+      "reason": "No. In the Cantor example, a point and a Scott-open set are sampled using two continuous probability valuations. The test is 1 if the point belongs to the open set and 0 otherwise. Its iterated integrals are 1 and a number between 1/4 and 1/2. Ji, Xu and Zhao give examples with values p and 1 for every 0 < p < 1. The tests are Scott-continuous for the componentwise order, and probability valuations are allowed by the subprobability question.",
       "sources": [
+        {
+          "title": "Yuxu Chen · Two ZFC counterexamples and their provenance",
+          "url": "https://chanyuxu.github.io/domain-theory/zfc-fubini-counterexamples/"
+        },
+        {
+          "title": "Cantor space and null ideals · Lemma 6.2 and Theorem 6.3",
+          "url": "https://chanyuxu.github.io/downloads/zfc-fubini-counterexamples/cantor-ideal-paper.pdf#page=16"
+        },
+        {
+          "title": "Original Lean proof · CantorFubini.source_main",
+          "url": "https://github.com/ChanYuxu/Recent-Progress-on--Domain-Theory/blob/8b007c2cffb80e7c02fa5553a4cb00ade25a74c4/papers/zfc-fubini-counterexamples/lean/cantor-ideal-zfc-fubini/CantorFubini/Main.lean"
+        },
+        {
+          "title": "Yuxu Chen · both counterexamples in Lean",
+          "url": "https://github.com/ChanYuxu/Fubini-Valuations-Lean/blob/66f549ef7d0cc0debf20ad8a9ae9a735f50e2bd1/Solution.lean#L44-L100"
+        },
+        {
+          "title": "Mechanical verification of both Lean proofs",
+          "url": "https://github.com/ChanYuxu/Fubini-Valuations-Lean/actions/runs/49001154969"
+        },
+        {
+          "title": "Wei Ji, Xiaoquan Xu and Chongyun Zhao · Theorem 2 on evaluation",
+          "url": "https://arxiv.org/pdf/2612.23893v1#page=4"
+        },
         {
           "title": "Is there any trouble with the probabilistic powerdomain monad?",
           "url": "https://topology.lmf.cnrs.fr/is-there-any-trouble-with-the-probabilistic-powerdomain-monad/"
@@ -12593,7 +12617,17 @@
         }
       ],
       "area_at_review": "Semantics, logic and verification",
-      "search_query": "Commutativity of the full probabilistic powerdomain monad new result theorem conjecture 2026"
+      "search_query": "Jones Plotkin commutativity continuous valuations Fubini Scott open counterexample Chen Ji Xu Zhao",
+      "public_date": "2026-10-16",
+      "date_basis": "Chen’s paper note lists October 16 as its publication date. The October 23 repository commit contains both manuscripts and both Lean projects. Ji, Xu and Zhao submitted their result to arXiv on December 15.",
+      "date_source": "https://chanyuxu.github.io/Recent-Progress-on--Domain-Theory/papers/zfc-fubini-counterexamples/",
+      "solution_url": "https://chanyuxu.github.io/domain-theory/zfc-fubini-counterexamples/",
+      "attribution": {
+        "group": "academic",
+        "credit": "Yuxu Chen with ChatGPT",
+        "basis": "Chen credits ChatGPT with the initial constructions and proofs. Chen maintains the revised papers and the AI-assisted Lean formalizations. Ji, Xu and Zhao give the more general range of values.",
+        "source_url": "https://chanyuxu.github.io/domain-theory/zfc-fubini-counterexamples/"
+      }
     },
     "TCS-7431": {
       "solved": false,

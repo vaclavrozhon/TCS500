@@ -425,5 +425,12 @@
     "date": "2026-12-30",
     "date_source": "https://prove2.me/submissions/e7b9d9c2-e60a-4818-8e1d-6475c4667a44",
     "note": "Prove2Me marks the original Atlas statement as Proved. The two remaining inputs to the public reduction, the table and band certificates, have both been accepted. The date is that of the last of these proofs. The paper also proves a stronger inequality that accounts for holding probabilities."
+  },
+  "TCS-7428": {
+    "statement_sha256": "216b9aa4db1b227f43475607f828b20630b9dc1ee025fd5c56812037ad38d292",
+    "url": "https://github.com/ChanYuxu/Fubini-Valuations-Lean/blob/66f549ef7d0cc0debf20ad8a9ae9a735f50e2bd1/Solution.lean#L44-L100",
+    "date": "2026-10-23",
+    "date_source": "https://github.com/ChanYuxu/Recent-Progress-on--Domain-Theory/commit/8b007c2cffb80e7c02fa5553a4cb00ade25a74c4",
+    "note": "The October 23 sources include CantorFubini.source_main. The linked December version proves filter_density and cantor_ideal in one interface. Both use probability valuations and a zero-one membership test. The strict levels are open, the masses are finite and levels above 1 are empty. Thus the real integral on [0,1] agrees with the Atlas integral. These are external Lean counterexamples to the universal equation. The positive Prove2Me target remains open."
   }
 }
