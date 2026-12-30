@@ -1481,14 +1481,14 @@
       "module": "Atlas500/GroupA/Streams.lean",
       "line": 109,
       "declaration": "AtlasA.Stream.TCS7400",
-      "status": "formalized",
-      "note": "Averages jointly over edge permutations and private randomness. Every run returns a valid matching after consuming the whole stream, and the final buffer counts toward space.",
+      "status": "adapted",
+      "note": "The Lean machine has one head on a tape containing the vertex count and the packed rational accuracy. It must output a matching on every run. Its space bound includes the final buffer.",
       "statement_sha256": "d0088f274efd0b0a641cb1655c9e3ef2ae1a0637713ba1e00517dcc534825c00",
       "prove2me_url": "https://prove2.me/theorems/7438d200-b78f-5237-8151-1fc833f96086",
       "semantic_review": {
-        "verdict": "aligned",
-        "check": "Worst-case space includes the output buffer; every permutation and coin execution must return a valid matching. The two-thirds approximation condition averages the algorithm’s success over all permutations for each graph, and one computable parameter factor works over rational accuracies.",
-        "fix": "Require the matching output to be emitted at the end of the one-way stream."
+        "verdict": "qualified",
+        "check": "Prove2Me verified a disproof on 30 December 2026 for this single-head machine. The question above gives the numerator and denominator on separate read-only inputs. With independent heads an algorithm can scan both integers together and count only the excess digits of the denominator. The disproof does not cover that model.",
+        "fix": "Represent the independent input positions explicitly when formalizing the question on this card."
       }
     },
     "TCS-0524": {

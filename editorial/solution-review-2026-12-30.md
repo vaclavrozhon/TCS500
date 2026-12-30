@@ -47,3 +47,11 @@ The [publication list](https://vaclavrozhon.github.io/TCS500/progress.html#publi
 For #277, the date and credit belong to [Yuichi Yoshida’s November 25 paper](https://hexagonmath.org/2611.01037v1). Hexagon lists ChatGPT as the tool used. The December 30 Lean proof uses a different argument. OpenAI Codex developed it in a project directed by Václav Rozhoň. The date of the later verification is recorded on the card.
 
 The Atlas now records 145 likely public solutions in 500 problems, including 64 documented Lean proofs.
+
+## Two ways of reading the accuracy in problem #395
+
+[Problem #395](https://vaclavrozhon.github.io/TCS500/#395) supplies the numerator and denominator on separate read-only inputs. The [Lean machine](https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupA/Streams.lean#L5-L57) uses a single head on a tape containing both. The [disproof accepted on 30 December](https://prove2.me/submissions/70c0cbc2-972c-4df0-b0e3-92343e7e2272) uses this restriction. OpenAI Codex developed the proof in a project directed by Václav Rozhoň.
+
+The difference appears even for fractions a/(2a+1). The space coefficient has argument three for all positive integers a, yet their binary representations can be arbitrarily long. Two independent heads can pass over the common length in parallel. The lower bound for the single head replays portions of a computation on longer runs of identical symbols. It relies on having just one position to align.
+
+[Farhadi, Hajiaghayi and Mahdavi, Theorem 1.1](https://arxiv.org/pdf/2611.17248v2#page=2) give an approximation scheme. Their exponent can depend on the accuracy. The Atlas links the formal disproof on the card and leaves the public solution count and publication timeline unchanged.
