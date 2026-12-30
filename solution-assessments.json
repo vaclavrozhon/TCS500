@@ -13341,14 +13341,18 @@
     "title": "One-pass approximation scheme for random-order streaming matching",
     "solved": false,
     "probability_solved": null,
-    "reviewed_on": "2026-11-23",
-    "reason": "The random-order result gives an improved approximation tradeoff. It does not give a one-pass near-optimal scheme for every fixed accuracy with the bits of memory specified here.",
+    "reviewed_on": "2026-12-30",
+    "reason": "The two input conventions matter here. Prove2Me verified a negative answer for the single parameter head in the linked Lean statement on 30 December 2026. The card gives the numerator and denominator on separate inputs, so that lower bound does not resolve the question on the card. Theorem 1.1 of Farhadi, Hajiaghayi and Mahdavi gives a one-pass approximation scheme with a logarithmic exponent that may depend on the accuracy. The question asks for one exponent that works at every accuracy.",
     "area_at_review": "Distributed, parallel and sublinear algorithms",
     "probability_solved_upper_bound": 0.05,
     "sources": [
       {
-        "title": "Matching in Random-Order Streams via Historical Deletion Bounds",
-        "url": "https://arxiv.org/abs/2611.17248"
+        "title": "Prove2Me · Disproof for a single parameter head, 30 December 2026",
+        "url": "https://prove2.me/submissions/70c0cbc2-972c-4df0-b0e3-92343e7e2272"
+      },
+      {
+        "title": "Farhadi, Hajiaghayi and Mahdavi · Maximum-Weight Matching in Random-Order Streams, Theorem 1.1",
+        "url": "https://arxiv.org/pdf/2611.17248v2#page=2"
       },
       {
         "title": "Beating Two-Thirds For Random-Order Streaming Matching",
