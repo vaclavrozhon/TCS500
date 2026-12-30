@@ -432,5 +432,12 @@
     "date": "2026-10-23",
     "date_source": "https://github.com/ChanYuxu/Recent-Progress-on--Domain-Theory/commit/8b007c2cffb80e7c02fa5553a4cb00ade25a74c4",
     "note": "The October 23 sources include CantorFubini.source_main. The linked December version proves filter_density and cantor_ideal in one interface. Both use probability valuations and a zero-one membership test. The strict levels are open, the masses are finite and levels above 1 are empty. Thus the real integral on [0,1] agrees with the Atlas integral. These are external Lean counterexamples to the universal equation. The positive Prove2Me target remains open."
+  },
+  "TCS-6621": {
+    "statement_sha256": "edb4f70de3f5c78e0113051526de417138ad25cb2ab5a1f84d3850fe2426941c",
+    "url": "https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Conclusion.lean#L10-L18",
+    "date": "2026-12-12",
+    "date_source": "https://github.com/KeShih/proper-coloring-rapid-mixing/commit/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c",
+    "note": "Endpoint.polynomial_mixing gives one positive integer exponent b for all graphs and palettes. At error 1/4, the integer time 3 · 2^b · n^b suffices. The formalization uses proper colourings only. Starting from a proper colouring the Atlas transition has zero probability of leaving this set. This is the authors’ external Lean proof."
   }
 }

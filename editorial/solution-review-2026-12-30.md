@@ -24,4 +24,12 @@ In [Problem #88](https://vaclavrozhon.github.io/TCS500/#88), a player starts at 
 
 The requests are convex hulls of nonempty finite sets and hence compact. The strategy sees the current set before choosing its point, with no advance notice of the horizon. The [result for nested requests](https://arxiv.org/abs/2612.21049) concerns a narrower class of sequences. The [first version](https://arxiv.org/abs/2610.32670v1) of Christianson’s paper already included the Euclidean case.
 
-The Atlas now records 143 likely public solutions in 500 problems, including 62 documented Lean proofs.
+## Recolouring one vertex at a time
+
+In [problem #20](https://vaclavrozhon.github.io/TCS500/#20) the ends of each edge must have different colours. Pick a vertex uniformly, then choose uniformly from the colours absent from its neighbours, including its current colour. How quickly does this procedure approach the uniform distribution on proper colourings?
+
+[Ke Shi and Shuai Shao, Theorem A](https://hexagonmath.org/pdf/2612.00325v3#page=4) give one polynomial bound for all graphs with n ≥ 1 vertices and at least two more colours than the maximum degree. Their chain P is the update above. Set the error to 1/4. The exponent and multiplicative constant are independent of the graph and palette. The [December 12 version](https://hexagonmath.org/2612.00325v2) already covers this range.
+
+The authors’ [Lean proof](https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Conclusion.lean#L10-L18) gives a [bound valid at every sufficiently large integer time](https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Statement.lean#L15-L36). For some positive integer b the threshold is (n+1)^b (1 + log 4). Since n ≥ 1, the integer 3 · 2^b · n^b suffices. This fits the Atlas statement with coefficient 3 · 2^b and exponent b. For each vertex, at most one colour can produce a given destination, exactly as in the [formal transition](https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/ColoringFiveQuarters/Consequences.lean#L1272-L1283). When the destination equals the start, every vertex contributes its probability of keeping its colour. From a proper start the chain stays proper, so summing over all intermediate assignments gives the same probabilities as summing over proper ones.
+
+The Atlas now records 144 likely public solutions in 500 problems, including 63 documented Lean proofs.
