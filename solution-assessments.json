@@ -5356,9 +5356,9 @@
     "id": "TCS-7480",
     "title": "Stationary-start cover-time lower bound",
     "solved": true,
-    "probability_solved": 0.98,
-    "reviewed_on": "2026-12-27",
-    "reason": "Yes. For an irreducible reversible chain started in stationarity, the paper gives E[C] ≥ (n−1) Hₙ₋₁ / W, where W is the stationary probability that a step changes state. Since 0 < W ≤ 1 this implies the requested bound. Section O.34 reports a full local Lean check. The public Prove2Me proof still has two outstanding numerical certificates.",
+    "probability_solved": 0.99,
+    "reviewed_on": "2026-12-30",
+    "reason": "Yes. For n ≥ 2 states let H be the sum of the reciprocals from 1 through n−1. For a finite irreducible reversible chain started in stationarity, the paper gives the lower bound (n−1) H / W on the expected cover time, where W is the stationary probability that a step changes state. Since 0 < W ≤ 1 this implies the requested bound. Prove2Me now verifies the Atlas bound for every n ≥ 2.",
     "area_at_review": "Randomized algorithms and sampling",
     "public_date": "2026-12-26",
     "date_basis": "The all-orders paper appeared on Hexagon on December 26. The earlier small- and large-order results leave an intermediate range.",
@@ -5370,8 +5370,16 @@
         "url": "https://hexagonmath.org/2612.08277v1"
       },
       {
-        "title": "Prove2Me · current status of the all-orders theorem",
+        "title": "Prove2Me · complete proof of the stationary bound for all orders",
         "url": "https://prove2.me/theorems/5c4a252c-659e-5212-96fa-19fcb0d1c2b7"
+      },
+      {
+        "title": "Prove2Me · two matrix tests and interval coverage for orders 27 through 59",
+        "url": "https://prove2.me/submissions/e7b9d9c2-e60a-4818-8e1d-6475c4667a44"
+      },
+      {
+        "title": "Prove2Me · numerical bounds on indices 42 through 147",
+        "url": "https://prove2.me/submissions/4379a030-042c-409f-9a89-57214ec1eaa1"
       },
       {
         "title": "Aquila · bounds at small and large orders",
@@ -5382,6 +5390,12 @@
         "url": "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch6.S6.html"
       }
     ],
+    "lean_proof": {
+      "url": "https://prove2.me/theorems/5c4a252c-659e-5212-96fa-19fcb0d1c2b7",
+      "date": "2026-12-30",
+      "note": "Prove2Me marks the original Atlas statement as Proved. The two remaining inputs to the public reduction, the table and band certificates, have both been accepted. The date is that of the last of these proofs. The paper also proves a stronger inequality that accounts for holding probabilities.",
+      "date_source": "https://prove2.me/submissions/e7b9d9c2-e60a-4818-8e1d-6475c4667a44"
+    },
     "attribution": {
       "group": "academic",
       "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
