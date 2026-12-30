@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -12883,17 +12883,25 @@
     },
     "TCS-7480": {
       "solved": true,
-      "probability_solved": 0.98,
-      "reviewed_on": "2026-12-27",
-      "reason": "Yes. For an irreducible reversible chain started in stationarity, the paper gives E[C] ≥ (n−1) Hₙ₋₁ / W, where W is the stationary probability that a step changes state. Since 0 < W ≤ 1 this implies the requested bound. Section O.34 reports a full local Lean check. The public Prove2Me proof still has two outstanding numerical certificates.",
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-30",
+      "reason": "Yes. For n ≥ 2 states let H be the sum of the reciprocals from 1 through n−1. For a finite irreducible reversible chain started in stationarity, the paper gives the lower bound (n−1) H / W on the expected cover time, where W is the stationary probability that a step changes state. Since 0 < W ≤ 1 this implies the requested bound. Prove2Me now verifies the Atlas bound for every n ≥ 2.",
       "sources": [
         {
           "title": "Rozhoň · The minimum stationary cover time of a reversible Markov chain",
           "url": "https://hexagonmath.org/2612.08277v1"
         },
         {
-          "title": "Prove2Me · current status of the all-orders theorem",
+          "title": "Prove2Me · complete proof of the stationary bound for all orders",
           "url": "https://prove2.me/theorems/5c4a252c-659e-5212-96fa-19fcb0d1c2b7"
+        },
+        {
+          "title": "Prove2Me · two matrix tests and interval coverage for orders 27 through 59",
+          "url": "https://prove2.me/submissions/e7b9d9c2-e60a-4818-8e1d-6475c4667a44"
+        },
+        {
+          "title": "Prove2Me · numerical bounds on indices 42 through 147",
+          "url": "https://prove2.me/submissions/4379a030-042c-409f-9a89-57214ec1eaa1"
         },
         {
           "title": "Aquila · bounds at small and large orders",

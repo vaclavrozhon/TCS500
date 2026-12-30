@@ -418,5 +418,12 @@
     "date": "2026-12-29",
     "date_source": "https://prove2.me/submissions/daf06784-69b9-48da-a5df-9133f82f6df7",
     "note": "Prove2Me accepted the theorem solution of type Atlas500.GroupC.TCS6851. The proof includes the deterministic machine, the polynomial bound for each fixed q, and the error bound from each starting vertex. The definitions of the cover-time expectation and simple random walk agree with the Atlas release."
+  },
+  "TCS-7480": {
+    "statement_sha256": "b8371ddbb167a64ede34c12508bdf4c7d8a03c3b7ee7eca579d641830bfaa777",
+    "url": "https://prove2.me/theorems/5c4a252c-659e-5212-96fa-19fcb0d1c2b7",
+    "date": "2026-12-30",
+    "date_source": "https://prove2.me/submissions/e7b9d9c2-e60a-4818-8e1d-6475c4667a44",
+    "note": "Prove2Me marks the original Atlas statement as Proved. The two remaining inputs to the public reduction, the table and band certificates, have both been accepted. The date is that of the last of these proofs. The paper also proves a stronger inequality that accounts for holding probabilities."
   }
 }
