@@ -8566,13 +8566,40 @@
         ]
       },
       "solution_assessment": {
-        "solved": false,
-        "probability_solved": null,
-        "reviewed_on": "2026-12-05",
-        "reason": "Shao and Shi prove rapid mixing on general graphs of sufficiently large maximum degree when q ≥ 1.1555Δ. Their triangle-free bound permits every fixed positive relative slack above Δ. The card asks for q = Δ + 2 on every graph, with uniform polynomial constants.",
+        "solved": true,
+        "probability_solved": 0.99,
+        "reviewed_on": "2026-12-30",
+        "reason": "Yes. Shi and Shao’s Theorem A covers the heat-bath chain on every finite simple graph when the number of colours is at least the maximum degree plus two. It takes at most A n^C log 4 single-vertex updates to reach total variation distance 1/4 from uniform from any proper colouring. Both constants are absolute. The stronger relative surplus in Theorem B is needed there for a faster bound.",
         "area_at_review": "Randomized algorithms and sampling",
-        "probability_solved_upper_bound": 0.05,
+        "public_date": "2026-12-12",
+        "date_basis": "The Hexagon history dates version 2, the first version covering two spare colours on every graph, to December 12. The public Lean proof dates to the same day. Version 3 states the result as Theorem A.",
+        "date_source": "https://hexagonmath.org/2612.00325v3",
+        "solution_url": "https://hexagonmath.org/2612.00325v3",
         "sources": [
+          {
+            "title": "Ke Shi and Shuai Shao · A Proof of Jerrum’s Conjecture on Graph Colorings, Theorem A",
+            "url": "https://hexagonmath.org/pdf/2612.00325v3#page=4"
+          },
+          {
+            "title": "Version history and author contributions",
+            "url": "https://hexagonmath.org/2612.00325v3"
+          },
+          {
+            "title": "First full degree range · version 2",
+            "url": "https://hexagonmath.org/2612.00325v2"
+          },
+          {
+            "title": "Lean proof · Endpoint.polynomial_mixing",
+            "url": "https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Conclusion.lean#L10-L18"
+          },
+          {
+            "title": "Uniform time bound and total variation in Lean",
+            "url": "https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Statement.lean#L15-L36"
+          },
+          {
+            "title": "Heat-bath transition probabilities",
+            "url": "https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/ColoringFiveQuarters/Consequences.lean#L1272-L1283"
+          },
           {
             "title": "Glauber Dynamics for Graph Colorings Near the Maximum Degree",
             "url": "https://hexagonmath.org/2612.00325v1"
@@ -8589,7 +8616,19 @@
             "title": "A Spectral Local-to-Global Principle for Spin Systems on Graphs with Girth At Least Five",
             "url": "https://arxiv.org/abs/2608.25491"
           }
-        ]
+        ],
+        "lean_proof": {
+          "url": "https://github.com/KeShih/proper-coloring-rapid-mixing/blob/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c/endpoint/lean/Endpoint/Conclusion.lean#L10-L18",
+          "date": "2026-12-12",
+          "note": "Endpoint.polynomial_mixing gives one positive integer exponent b for all graphs and palettes. At error 1/4, the integer time 3 · 2^b · n^b suffices. The formalization uses proper colourings only. Starting from a proper colouring the Atlas transition has zero probability of leaving this set. This is the authors’ external Lean proof.",
+          "date_source": "https://github.com/KeShih/proper-coloring-rapid-mixing/commit/fd8781fa590ceb9be215a4b2ae3584f6a49aa42c"
+        },
+        "attribution": {
+          "group": "academic",
+          "credit": "Ke Shi and Shuai Shao",
+          "basis": "The authors describe human direction and auditing of work by models from OpenAI, Anthropic and Google, including the mathematics, formalization and writing.",
+          "source_url": "https://hexagonmath.org/2612.00325v3"
+        }
       },
       "number": 20,
       "lean": {
