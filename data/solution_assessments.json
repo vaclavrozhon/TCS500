@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "selection_version": "51d36d40052ba55a76ff",
   "cohort_sha256": "b7bf3e5cd767347eb3f204e3d2fe2e5bf300c21a815c8e80e83c9a9f8c0804aa",
   "probability_definition": "Editorial probability that a publicly documented proof or refutation settles the exact card statement. True above 0.90, false below 0.10, null otherwise. A null probability means no numerical estimate was assigned.",
@@ -812,11 +812,23 @@
       "search_query": "Exponential complementation lower bounds for unambiguous automata new result theorem conjecture 2026"
     },
     "TCS-0136": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The published orbit-finite vector-space work provides stronger equivalence algorithms with guessing for equality atoms and the rational order. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-31",
+      "reason": "Yes. One deterministic machine decides whether every finite input word is accepted. Registers hold integers and guards may compare the input, constants, old registers and guessed new values. The unambiguity promise counts complete accepting runs, including their register values.",
       "sources": [
+        {
+          "title": "Universality over the integers · complete Lean proof",
+          "url": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe"
+        },
+        {
+          "title": "Prove2Me · proved TCS500 target #473",
+          "url": "https://prove2.me/theorems/fbaccd9e-d1b1-5031-93e7-03d1d0aa774a"
+        },
+        {
+          "title": "Formal statement and model in the Atlas release",
+          "url": "https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupA/Trees.lean#L107-L108"
+        },
         {
           "title": "Orbit-Finite-Dimensional Vector Spaces and Weighted Register Automata",
           "url": "https://arxiv.org/abs/2104.02438"
@@ -831,7 +843,17 @@
         }
       ],
       "area_at_review": "Automata and formal languages",
-      "search_query": "Universality of unambiguous register automata over ordered integers new result theorem conjecture 2026"
+      "search_query": "Universality of unambiguous register automata over ordered integers new result theorem conjecture 2026",
+      "public_date": "2026-12-31",
+      "solution_url": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe",
+      "date_source": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe",
+      "date_basis": "The first public solution located for the full question is the accepted Lean proof. The date comes from the verification record of the complete statement.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+        "basis": "Václav Rozhoň directed the project. OpenAI Codex developed the mathematical argument and the Lean proof.",
+        "source_url": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe"
+      }
     },
     "TCS-0138": {
       "solved": false,

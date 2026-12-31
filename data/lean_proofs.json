@@ -446,5 +446,12 @@
     "date": "2026-12-30",
     "date_source": "https://prove2.me/submissions/35e6a0ec-8a6f-4f8e-96ae-9c3789c80366",
     "note": "Prove2Me verified an alternative proof of the catalogue statement developed by OpenAI Codex in a project directed by Václav Rozhoň. It establishes a linear worst-case query bound for some constant limit on the number of ones per row and column. The reduction to three ones and the extension to expected cost are outside this formalization."
+  },
+  "TCS-0136": {
+    "statement_sha256": "fc8136b9431a29713f4643bc8b017ced9496c8322e8e9ff2a311cf1b6abade17",
+    "url": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe",
+    "date": "2026-12-31",
+    "date_source": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe",
+    "note": "Prove2Me accepted solution of type AtlasA.TCS0136. A single deterministic machine works for every nonempty alphabet and every promised automaton. The formal result proves decidability. It gives no polynomial space bound."
   }
 }
