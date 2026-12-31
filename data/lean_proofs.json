@@ -453,5 +453,12 @@
     "date": "2026-12-31",
     "date_source": "https://prove2.me/submissions/7b3f2cc5-891f-4f00-bef8-d849f343c1fe",
     "note": "Prove2Me accepted solution of type AtlasA.TCS0136. A single deterministic machine works for every nonempty alphabet and every promised automaton. The formal result proves decidability. It gives no polynomial space bound."
+  },
+  "TCS-6380": {
+    "statement_sha256": "1f311294eb812512fc7aed189ec846346cce8f42775e5dbe47875aeeed224443",
+    "url": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6",
+    "date": "2026-12-31",
+    "date_source": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6",
+    "note": "Prove2Me accepted the negation of TCS500.Full.D.JoinMPC.fullJoin. The proof covers randomized algorithms with arbitrary messages, any fixed number of rounds and a joint guarantee for the load and the exact output. Each received packet costs two words including the sender identifier."
   }
 }

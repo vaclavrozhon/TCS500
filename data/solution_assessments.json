@@ -4530,11 +4530,23 @@
       "search_query": "Decidability of contractibility for finite two-dimensional complexes new result theorem conjecture 2026"
     },
     "TCS-6380": {
-      "solved": false,
-      "probability_solved": 0.05,
-      "reviewed_on": "2026-11-23",
-      "reason": "The user selects unrestricted messages; the review fixes word, output, load and round conventions and preserves the restricted status of known lower bounds. The current search found no result settling the full statement.",
+      "solved": true,
+      "probability_solved": 0.99,
+      "reviewed_on": "2026-12-31",
+      "reason": "No. The five relations ABC, DEF, AD, BE and CF have fractional edge-cover number two. For infinitely many admissible input sizes m and machine counts p, any fixed number of rounds requires load Ω(m/p^(1/3)) even with arbitrary message contents. This exceeds the proposed m/√p bound with any fixed logarithmic factor.",
       "sources": [
+        {
+          "title": "A load lower bound for parallel joins with arbitrary messages · complete Lean proof",
+          "url": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6"
+        },
+        {
+          "title": "Prove2Me · disproved TCS500 target #349",
+          "url": "https://prove2.me/theorems/1ddd3f14-dce0-5bad-bcf2-21d53d98b1be"
+        },
+        {
+          "title": "Formal statement and model in the Atlas release",
+          "url": "https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupD/ParallelExtra.lean#L61-L75"
+        },
         {
           "title": "A Simple Parallel Algorithm for Natural Joins on Binary Relations",
           "url": "https://doi.org/10.4230/LIPIcs.ICDT.2020.25"
@@ -4549,7 +4561,17 @@
         }
       ],
       "area_at_review": "Database theory and finite model theory",
-      "search_query": "Fractional-edge-cover load for general-message parallel joins new result theorem conjecture 2026"
+      "search_query": "Fractional-edge-cover load for general-message parallel joins new result theorem conjecture 2026",
+      "public_date": "2026-12-31",
+      "solution_url": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6",
+      "date_source": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6",
+      "date_basis": "The first public solution located for the full question is the accepted Lean proof. The date comes from the verification record of the complete statement.",
+      "attribution": {
+        "group": "academic",
+        "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+        "basis": "Václav Rozhoň directed the project. OpenAI Codex developed the mathematical argument and the Lean proof.",
+        "source_url": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6"
+      }
     },
     "TCS-6446": {
       "solved": false,
