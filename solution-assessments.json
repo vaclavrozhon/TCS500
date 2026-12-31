@@ -5803,6 +5803,73 @@
     }
   },
   {
+    "id": "TCS-0056",
+    "title": "Universal maximin-share approximation for additive goods",
+    "solved": true,
+    "probability_solved": 0.99,
+    "reviewed_on": "2026-12-31",
+    "reason": "An integer coloring problem specifies an estimate within 0.01 for all finite populations and all nonnegative additive valuations. The estimate is one of 0, 0.01, …, 0.99. The proof leaves the decimal value unevaluated and allows arbitrarily large finite tables.",
+    "area_at_review": "Algorithmic game theory, mechanism design and fair division",
+    "public_date": "2026-12-31",
+    "date_basis": "First public proof located that verifies the required error for a separately specified estimate. The earlier existential theorem supplies no independent estimate.",
+    "date_source": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66",
+    "solution_url": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66",
+    "sources": [
+      {
+        "title": "An integer coloring estimate for the universal maximin-share ratio · complete Lean proof",
+        "url": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66"
+      },
+      {
+        "title": "Prove2Me · error bound for the specified coloring parameter",
+        "url": "https://prove2.me/theorems/60163df4-b991-5636-b308-df88a60ad407"
+      },
+      {
+        "title": "Prove2Me · independent integer formula for the estimate",
+        "url": "https://prove2.me/theorems/f01c1f5d-8928-5966-8700-2c55bdcb78d4"
+      },
+      {
+        "title": "Prove2Me · accuracy check for any proposed answer",
+        "url": "https://prove2.me/theorems/3d88c2a6-9fca-54d1-857b-6a218ab5b02b"
+      },
+      {
+        "title": "Formal statement and model in the Atlas release",
+        "url": "https://github.com/vaclavrozhon/TCS500/blob/f46fd7e97b10ae7f34ab572a10148357269018fe/Atlas500/GroupD/Games.lean#L11-L14"
+      },
+      {
+        "title": "Approximate MMS allocations for large number of agents",
+        "url": "https://arxiv.org/abs/2611.33051v1"
+      },
+      {
+        "title": "(1−ε)-MMS Allocations",
+        "url": "https://arxiv.org/abs/2611.33052v1"
+      },
+      {
+        "title": "An FPTAS for 7/9-Approximation to Maximin Share Allocations",
+        "url": "https://arxiv.org/abs/2511.13056v2"
+      },
+      {
+        "title": "Best α for α-MMS existence",
+        "url": "https://tcsopenproblems.com/problem/4"
+      },
+      {
+        "title": "Improved Maximin Share Guarantee for Additive Valuations",
+        "url": "https://arxiv.org/abs/2510.10423v1"
+      }
+    ],
+    "lean_proof": {
+      "url": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66",
+      "date": "2026-12-31",
+      "note": "Prove2Me verified the 0.01 error bound for the separately defined SliceCounts.answer. It did not check a finite cutoff on the number of agents or an exact value. The earlier AnswerExists proof only established existence by choosing the unknown quantity itself.",
+      "date_source": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66"
+    },
+    "attribution": {
+      "group": "academic",
+      "credit": "Václav Rozhoň with OpenAI Codex (GPT-6)",
+      "basis": "Václav Rozhoň directed the project. OpenAI Codex developed the mathematical argument and the Lean proof.",
+      "source_url": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66"
+    }
+  },
+  {
     "id": "TCS-0136",
     "title": "Universality of unambiguous register automata over ordered integers",
     "solved": true,
@@ -6248,38 +6315,6 @@
       {
         "title": "On the Order of Power Series and the Sum of Square Roots Problem",
         "url": "https://arxiv.org/abs/2304.13605v1"
-      }
-    ]
-  },
-  {
-    "id": "TCS-0056",
-    "title": "Universal maximin-share approximation for additive goods",
-    "solved": false,
-    "probability_solved": null,
-    "reviewed_on": "2026-11-27",
-    "reason": "Feige and Grinberg and, independently, Lin and coauthors show that the optimal guarantee tends to one as the number of agents grows. Smaller markets still enter the infimum over all agent counts. The universal constant remains undetermined to within 0.01.",
-    "area_at_review": "Algorithmic game theory, mechanism design and fair division",
-    "probability_solved_upper_bound": 0.05,
-    "sources": [
-      {
-        "title": "Approximate MMS allocations for large number of agents",
-        "url": "https://arxiv.org/abs/2611.33051v1"
-      },
-      {
-        "title": "(1−ε)-MMS Allocations",
-        "url": "https://arxiv.org/abs/2611.33052v1"
-      },
-      {
-        "title": "An FPTAS for 7/9-Approximation to Maximin Share Allocations",
-        "url": "https://arxiv.org/abs/2511.13056v2"
-      },
-      {
-        "title": "Best α for α-MMS existence",
-        "url": "https://tcsopenproblems.com/problem/4"
-      },
-      {
-        "title": "Improved Maximin Share Guarantee for Additive Valuations",
-        "url": "https://arxiv.org/abs/2510.10423v1"
       }
     ]
   },
