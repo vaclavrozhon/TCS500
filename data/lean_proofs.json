@@ -460,5 +460,12 @@
     "date": "2026-12-31",
     "date_source": "https://prove2.me/submissions/a191b723-ea80-4e18-8ffa-ac4546bb99b6",
     "note": "Prove2Me accepted the negation of TCS500.Full.D.JoinMPC.fullJoin. The proof covers randomized algorithms with arbitrary messages, any fixed number of rounds and a joint guarantee for the load and the exact output. Each received packet costs two words including the sender identifier."
+  },
+  "TCS-0056": {
+    "statement_sha256": "934d75af8fd76fe4daecf7db96978bd63449bdd66169294d2733d38703186485",
+    "url": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66",
+    "date": "2026-12-31",
+    "date_source": "https://prove2.me/submissions/53ef40ed-a17f-4933-93ff-4f2f25ed3d66",
+    "note": "Prove2Me verified the 0.01 error bound for the separately defined SliceCounts.answer. It did not check a finite cutoff on the number of agents or an exact value. The earlier AnswerExists proof only established existence by choosing the unknown quantity itself."
   }
 }
